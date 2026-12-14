@@ -1,0 +1,2133 @@
+
+
+|
+Contact reason
+|
+Definition and action
+|
+Workflow
+
+| Appealing an account suspension or removal |
+This contact reason (CR) applies when a suspended host or guest wants to appeal their suspension or ask about a restriction on their account.
+
+Do not use this CR for hosts or guests who don't have a suspended account but are contacting us about another account that's suspended.
+| Appeal account suspension
+
+| Login or password issues |
+
+- For Party Prevention or Holiday Defense Airlocks, you may transfer to Trust in certain instances. Refer to  Party Prevention/Holiday defense Airlock for more information.
+
+- For all other airlocks, a transfer to Trust depends on the Airlock type and status. Refer to the Account Airlock article to find a specific Airlock and its proper handling.
+
+|
+
+- Account Airlock
+
+- Party Prevention/Holiday defense Airlock
+
+| Being prevented from booking |
+There are situations where a guest or a host might be prevented from booking. Below are scenarios that might require a transfer to Trust. For more details, refer to the Being prevented from booking article.
+
+- If a guest cannot book due to an account airlock:
+
+- Do not offer workarounds
+
+- Refer to the Account Airlock article
+
+- If a guest cannot book because they haven't verified their identity:
+
+- Refer to the Identity verification article
+
+|
+
+- Being prevented from booking
+
+- Account Airlock
+
+-
+Identity verification
+
+| Reporting prohibited content | This applies when a guest or a host reports spam or inappropriate messages from a host or guest. | Spam or inappropriate messages
+
+| Report unauthorized changes to your account |
+When it applies: If a guest or a host experiences an ATO or reports unauthorized changes to their account, such as:
+
+- Their email is being used on another account
+
+- A new payout method was added
+
+- A phone number was added
+
+- Pictures were changed on their listing
+
+Non-malicious ATO: This occurs when a guest or a host logs into someone else's account because both accounts share the same phone number
+
+ATO with Personal Safety Issue: If an ATO case involves a personal safety issue (ex: an ATO'd guest reports an active, unauthorized reservation with a bad actor at a listing), select the contact reason: Safety, discrimination, and violations reports - Reporting a personal safety or privacy issue.
+| Account takeover (ATO)
+
+| Report phishing or a suspicious link |
+
+- Applies when a guest or a host reports phishing, which means they received online requests to click a link and provide personal information.
+
+- This does not include reports of spamming or soliciting to promote a third-party business
+
+| Phishing and suspicious links
+
+| Verifying your identity |
+This applies when a guest or a host has failed identity verification because their photos don't match due to a policy transfer reason (ex: facial disfigurement, gender changes, hair loss, religious clothing, or weight changes)
+
+or
+
+If a user cannot upload their ID due to accessibility issues (ex: blindness).
+
+This does not include general questions about identity verification or users who fail the identity flow without a policy transfer reason.
+| Identity verification
+
+| Verifying your identity |
+This CR is used proactively to verify hosts from India in relation to their unique verification flow.
+
+India hosts are identified by the flag India Screening: Failed, Listings Deactivated. This flag is visible under the Overview tab > Flags section of the host’s Atrium profile.
+
+This doesn't apply to:
+
+- General identity verification
+
+- Users who fail the identity verification without a policy transfer reason. Any verification questions for a user who isn't based in India
+
+| Identity verification
+
+| Your coupons and credits |
+This applies to cases of potential coupon or referral fraud. Transfer to Trust if any of these conditions are met:
+
+- The case involves travel bloggers or influencers
+
+- There's evidence of coupon and referral program collusion fraud, where a host and guest exploit system loopholes
+
+- The violation is confirmed by actions such as:
+
+-
+Coupon cashout from a reservation (fake reservation to cash out credits)
+
+- Rebooking coupons from a host's cancellation (booking and canceling a fake reservation for rebooking coupons)
+
+| Incentive abuse
+
+| Select the most applicable contact reason | Underage User Policy: This applies to cases where you need to inform a user about our policy regarding underage users and how it might impact their ability to use the platform. | Identity verification
+
+| Host is requesting money outside of Airbnb |
+This is used when a host has been informed about our policy on offsite payments but continues to request them.
+
+- To transfer to Trust, apply macro:
+
+Trust:: Escalations:: Escalate - Offsite payment
+
+If the host doesn't meet the criteria for transferring to Trust, refer to the Report of a payment scam article.
+|
+
+| Select the most applicable contact reason (ex: Changing the time or date(s) of a reservation, Other changes to existing reservations) when transferring to Trust |
+Applies to cases where you encounter this error message: "This action requires TnS review due to fraud risk." The error occurs only when a user asks for help to change or cancel a reservation or process a resolution.
+
+- High-risk reservations block CS action with the note: “There was an error processing this request. This cancellation requires aTrust review."
+
+- A host or guest is blocked from completing a reservation change with the note: "Guest (USER_ID) tried to accept Alteration (ALTERATION_ID) but got negative balance fraud error."
+
+Transfer flow:
+
+- For ongoing reservations or accepted reservations that begin within 48 hours, use the urgent escalation path
+
+- Create a case for review purposes, and apply macro:
+
+| Refer to the Resolutions 1 tab of Changing a reservation for homes article
+
+| Child exploitation imagery review |
+Used to report any online contents that depict
+
+- A minor who is nude or nearly nude and/or
+
+- An adult engaging in sexual activity with a minor
+
+Ex: depictions of real people or other art mediums (sculptures, paintings, sketches, etc.).
+
+A minor is defined as someone who appears to be younger than 18 years old at the time of the offense.
+
+Do not do the following if you come across potential child exploitative imagery (CEI):
+
+-
+Do not download, store, or distribute the violating contents via any communication channel (ex: Slack, email, Nova Case AirWave, etc.). Delete any downloaded images from your computer. Empty the trash can on your computer. Ensure that the image is no longer stored anywhere.
+
+- Do not request visual confirmation of the violating contents.
+
+To transfer potential CEI for review:
+
+- Apply macro:
+
+- Update the auto-populated notes
+
+- Unassign yourself, and update the case
+
+- If you have an open case because another user reported the violating contents:
+
+- Apply macro:  and solve the case under your name
+
+- Do not transfer the reporter’s case to Trust
+
+|
+
+| Appealing a listing suspension, denial, or removal |
+
+- If a host uses an inaccurate address because their actual address is blocked from creating listings (known as address dodging), the listing will be marked as Cannot Be Activated (CBA'd)
+
+- If the host contacts us about the inability to activate their listing and the flag Cannot Be Activated - User is address dodging is applied by Trust, refer to Ground rules for homes hosts - overview and appeals.
+
+- Specialists not from RSE Internal must not redact the suspension or flag.
+
+- If a host was asked to provide additional documentation to list their home listing, but after multiple tries they are still not able to do so, refer to Ground rules for homes hosts - overview and appeals.
+
+-
+If a host has a Fake inventory rav action restriction on their account, refer to Appeal listing removal due to Fake Inventory RAV action.
+
+|
+
+- Ground rules for homes hosts - overview and appeals
+
+- Appeal listing removal due to Fake Inventory RAV action
+
+| Reporting someone's criminal record |   |
+If a report includes online or offline public evidence of a criminal record, or a third-party report includes an Airbnb user's profile or listing information and potential criminal record evidence, transfer to Trust User Knowledge Operations (UKO)
+
+Evidence Includes:
+
+- Arrest/court record.
+
+- Mugshot.
+
+- News article or publicly published information.
+
+- The reported user is found on sites like mugshots.com or the National Sex Offender Registry
+
+Do not transfer if the report is based on:
+
+- An active arrest during a reservation
+
+- Refer toCriminal record report
+
+- Reports must include online evidence and there must be no mention of police involvement during the Airbnb reservation
+
+- Ex: The reported Host is found on the National Sex Offender Registry
+
+-
+Lifestyle choices on social media (ec: photos of guns, parties)
+
+- A host/guest claiming a user is a criminal but providing no evidence of a criminal record (like an arrest or court record)
+
+- Third-party reports that do not include the Airbnb user's account or listing information
+
+- A report based only on discrimination (race, sex, religion, etc.) or personality conflicts
+
+- Trust UKO-suspended users, unless they have Under Investigation suspensions or Blocked From Making Reservations flags
+
+Transfer process:
+
+- Gather the relevant information from the reporter
+
+-
+If on a phone call: Ask for the reported person's email, reason for reporting, evidence of a criminal record (arrest record, mugshot, etc.), and a link to the listing/Airbnb profile (if available).
+
+- If in a message, apply macro:
+
+- If the reporter responds with the information, apply macro:
+
+- To transfer to UKO:
+
+-
+Apply contact reason: Reporting someone's criminal record
+
+- Set group: Trust
+
+- Apply macro:
+
+- Include the gathered information in the notes
+
+| Criminal record report |
+
+| Home doesn't match online description |
+If a Host commits a bait and switch" violation, meaning they:
+
+Move a guest to a different listing, or offer one, with accompanying issues (e.g., listing inaccuracy, cleanliness, vermin, quality).
+
+Ask the guest for additional payment to use amenities or the advertised listing.
+
+Their account or listing will be flagged as Blocked from making reservations (BFMR) or Cannot Be Activated (CBA).
+
+To determine if an account is BFMR’d or a listing is CBA’d for a bait and switch, check the flags on the user’s Nova Case profile and on the CBA’d listing.
+
+- BFMR flag:
+
+- Reviewed for bait and switch
+
+- Final warning and cure and confirm sent
+
+- Strike added to the account
+
+- Violation category: [__VIOLATION_CATEGORY__]
+
+- Reservation: [__RESERVATION_LINK__]
+
+- Transfer to the RSE team if the Host contacts us about a BFMR flag on their profile
+
+- Specialists who aren't trained on bait and switch: Do not redact the flag
+
+- CBA flag:
+
+- Listing removal for bait and switch
+
+- Transfer to the RSE team if the Host contacts us about a CBA flag on their listing
+
+- Specialists who aren't trained in bait and switch: Do not redact the flag
+
+If a host contacts us because either flag appears on their account or listing(s), transfer to Trust.
+
+Transfer flow:
+
+- Apply macro:
+
+- Change Group to Trust
+
+- Unassign yourself
+
+| On Trip Support
+
+| Party content enforcement |
+
+- Transfer to RSE if the host asks about a CBA flag on their listing related to Attractive nuisance
+
+- To identify Attractive nuisance:
+
+- Navigate to the Quality tab on the listing page
+
+- Check if there's a CBA flag with the note: "Actioned as part of Attractive nuisance workflow."
+
+- Confirm that the Trust RSE team placed CBA flag before transferring
+
+- Go to the user's Nova Case profile
+
+- Check if there's a strike flag with the note: "Actioned as part of Attractive nuisance workflow."
+
+Transfer flow:
+
+- Apply macro:
+
+- Set Group to Trust
+
+-
+Complete transfer flow
+
+| Community disturbance
+
+| Reporting a listing that violates Airbnb's standards |
+Reports of Stays and Experiences listings that are either subject to restrictions or entirely prohibited on the Airbnb platform.
+
+The goal of investigating is to:
+
+- Ensure the violation is addressed via the relevant contact reason workflow (ex:, illegal drugs, sexual assault)
+
+- Evaluate the listing against the restricted and prohibited workflow
+
+Note:
+
+- Any safety risks (like user harm or sexual assault exploitation) must be directed to the Safety team, not Trust
+
+-
+Safety risk categories can be found in Restricted & prohibited listings article > General information tab > Violation categories
+
+- All other potential listing violations must be transferred to Trust Regulatory and Standards Enforcement (RSE) for review
+
+-
+The Trust Account Content Integrity (ACI) team reviews listings flagged on Airbnb.com that pose a user harm or sexual assault exploitation risk
+
+Transfer flow:
+
+- Create a host case
+
+- Apply macro:
+
+- Apply contact reason: Reporting a listing that violates Airbnb’s standards
+
+- Set these fields:
+
+- Who: Host
+
+- Group: Trust
+
+- TnS Tier: Any
+
+- Reporter: Guest
+
+- Update the notes
+
+- Reservation Link:
+
+- Summary (3 sentences or less):
+
+- Any related links:
+
+- Complete the transfer flow
+
+| Restricted & prohibited listings
+
+| Setting up a payout method |
+Host is unable to add a payout method on the account because Add Payout Method is restricted by Trust team
+
+Transfer flow:
+
+- Apply contact reason: Setting up a payout method
+
+- Apply macro:
+
+- Set these fields:
+
+- Who: Host
+
+- Group: Trust
+
+- TnS Tier: Any
+
+- Reporter: Host
+
+- Update the notes
+
+- Reservation Link:
+
+- Summary (3 sentences or less):
+
+- Any related links:
+
+- Complete the transfer flow
+
+| Adding a payout method
+
+| Verifying your listing location |
+
+- If the host is appealing the listing location verification decision due to a denial, there must be at least one denial reason under listing’s Location tab
+
+- CS Support Specialists handle all listing verification appeal inquiries
+
+- Ex:
+
+- Why was I denied?
+
+- How can I complete the submission?
+
+- What am I doing wrong?, etc
+
+- Transfer appeals to the Trust only when the host disagrees with the initial verification decision, believing they followed the rules or that the policy was wrongly applied
+
+Only use transfer modal to transfer the cases not the Atrium case transfer.
+| Homes listing location verification
+
+| Confirming your business details | If the Host is appealing a failed business verification flag, refer to the Business verification article. | Business verification
+
+| Requesting to reinstate a review |
+
+- Reviews with a conflict of interest where there may be a coordinated effort to manipulate the review system, such as:
+
+- Reviews left by a recipient from a duplicate account
+
+- Strongly connected individuals
+
+- Fake Review Ring
+
+- If a guest or host appeals or pushes back on the removal of a review that either:
+
+- Was identified by our proactive Trust defenses as likely fake or conflict of interest
+
+- Had any enforcement action taken by Trust against the account
+
+| How review removal requests work
+
+
+
+=====
+
+
+
+|
+List of Worktypes
+|
+Description
+
+|
+Account Takeover
+|
+An Account Takeover (ATO) happens when someone accesses an account without permission, using the correct login details.
+
+- This can involve a password and email combination, phone number and One-time password (OTP) combination, or an active social media session linked to the Airbnb account.
+
+- Fraudsters often get these login details through methods like phishing, malware, or password dumps.
+
+If a host or a guest suspects their account has been accessed without their permission, direct them to the Help Center article: Unauthorized account access
+
+|
+Fake Inventory
+|
+Fake inventory refers to fake listings created on Airbnb for bad reasons. Hosts who create these listings are always malicious. Such listings are used for scams or collusion. The malicious host could be a new bad actor or a legitimate host whose account has been taken over.
+
+A new bad host shows malicious behavior from the start, while an Account Takeover (ATO) host is usually legitimate but acts maliciously due to unauthorized access.
+
+There are three types of malicious fake inventory:
+
+- Host or guest collusion: This is when hosts and guests work together fraudulently to get money from compromised payment methods, referrals, or coupons. A new bad host listing often does this, extracting funds through coupon cashouts, chargebacks, and negative balance fraud.
+
+- Offsite scam: A bad host tricks a good guest into paying for a fake reservation outside of Airbnb. Content promoting this can be found on listing pages, message threads, or host profiles.
+
+- Unknown cashout method: If the scam doesn't fit into the above two categories, it's considered an unknown cashout method.
+
+If a host or a guest needs to report a fake listing, direct them to the Help Center article: Report a listing
+
+|
+Offsite Payments
+|
+
+- Offsite payments are made outside Airbnb's system to avoid fees or for fraudulent purposes.
+
+- Airbnb's Terms of Service prohibit offsite payments, but guests or hosts scammed by fake inventory linked to Airbnb will be compensated.
+
+- Types of Payments:
+
+- Malicious Payment: A fraudulent payment linked to fake listings.
+
+- Non-Malicious Payment: A legitimate payment made outside Airbnb's system, such as hosts requesting direct payment, payment through another platform, or cash deposits.
+
+Educate users engaging in persistent non-malicious off-platform behavior using Offsite payment requests article; non-compliant users may be removed.
+
+|
+Fake Accounts
+|
+
+- Fake accounts are fraudulent accounts created in bulk by professional fraudsters using automated methods to commit fraud
+
+- These accounts contribute significantly to fraud and queued reviews on Airbnb
+
+- To combat this, Airbnb introduced an Airlock feature called Account Create, which locks suspicious fake accounts
+
+- A guest or host must verify their identity by replying with a code sent to their signup email or phone to unlock their account
+
+- If the correct code is provided, Airbnb unlocks the account
+
+- A "ghosting" reason for Fake Accounts has also been created
+
+|
+Fake Reviews
+|
+
+- Duplicate Account Reviews: Reviews from the same person who would benefit from them, identified by account connection signals
+
+- Connected Individual Reviews: Reviews from closely connected individuals (ex: Co-hosts, family members, property co-owners) deemed biased
+
+- Off-Platform Transaction Reviews: Reviews made as part of an off-site agreement to falsely boost scores, possibly involving payment or other benefits to the reviewer
+
+|
+Fake Experiences
+| The Fake Experiences Queue (FEQ) identifies and flags experiences that the system determines to be at high risk of being fake. These potentially risky experiences are then reviewed before they are activated.
+
+|
+Hateful Content
+| Content that is flagged by the community as discriminatory or containing hate speech. This includes both homes and experiences listings.
+
+|
+Inappropriate Content
+|
+Inappropriate content, which potentially violates Airbnb's policies, can be flagged by the community or detected through internal processes. This covers a wide range of content, including:
+
+- Sexual Content: This includes suspected exploitation or sex work, child exploitation concerns, sexual objects, near-nude or nude images, and sexually suggestive or explicit language and images
+
+- Violent or Graphic Content: This involves content displaying moderate to extreme violence, threats of violence, or graphic imagery, with context assessments to evaluate severity
+
+- Bullying and Harassment: This evaluates acts of bullying and harassment, whether pervasive (repeated over time) or severe (sufficient in a single instance)
+
+- Suicide or Self-Harm: This refers to content about threats or plans of self-harm, eating disorders, or behaviors indicating potential self-mutilation
+
+- Other Violations: This includes criminal activity (both violent and non-violent), hate speech and harassment (including threats based on protected categories, dehumanizing language, and hate group symbols), and privacy violations and other intellectual property infringements
+
+
+
+=====
+
+
+
+|
+Work type
+|
+Attached notes
+|
+Friction applied
+|
+Transfer path
+
+| Inappropriate content | Notes related to Inappropriate content, Offensive content |
+Applied during one of the following steps:
+
+- Account removal > ongoing reservation as a guest
+
+Or
+
+Applied during this step:
+
+- Account removal > ongoing reservation as a host as applicable.
+
+- Sexual, nude, or violent graphic content for final warning
+
+- Bullying or harassment for final warning
+
+- Insinuated for non-literal threats for final warning
+
+|
+
+- Set group: Trust
+
+- Apply macro:
+
+- Complete the transfer flow
+
+|
+
+|
+
+|
+
+| Inappropriate Content Offline Review - UKO | UKO to investigate for possible offline risk relating to Sexual or nude content flagged in inappropriate content queue, after review and transfer from ACI - Refer to __CASE_LINK__ | Applied during this step: Escalate > Escalate to UKO |
+
+- Set group: Trust
+
+- Apple macro:
+
+- Complete the transfer flow
+
+| Third-party solicitation | __PARTNER_SITE__ - User needs to agree to TOS regarding third party solicitation - __CASE_LINK__ | Applied during this step: Contact the user - non-suspended -- requesting user acknowledge and abide by TOS | No transfer required. For instructions, read the admin flag notes
+
+| Fake reviews | Do not remove the flag. Fake review threshold met + aggravating factors. Transfer questions to internal ACI. | Applied during this step: Remove account |
+
+- Apply contact reason: Appealing an account suspension or removal
+
+- Set group: Trust
+
+- Apply macro:
+
+- Update the case
+
+| __PARTNER_SITE__ [Fake Reviews] Host must respond to the email sent on the day this flag was applied before the BFMR flag is removed. If the user writes regarding their account status, transfer to Trust with macro:  | Applied during this step: Action: Requesting user acknowledge warning macro sent by investigator
+
+| Offsite payments | __PARTNER_SITE__ Non-malicious offsite payment - Strike limit reached - internal transfer: __CASE_ID__ |
+Applied during this step: Escalate: Escalate to internal ACI if one of the following groups of conditions is met:
+
+- The Host has 6 or more active listings and has received 6 or more non-malicious offsite payment strikes within 6 months
+Or
+
+- The Host has fewer than 6 active listings and has received 3 or more non-malicious offsite payment strikes within 6 months,
+but they have ongoing reservations or reservations that start within 48 hours
+
+|
+
+- Go to Trust Ops Service Desk
+
+- Select Escalate a Case to Account & Content Integrity
+
+- Category: Fraudulent Offsite Payments
+
+- Include a link to the case or user profile and all relevant investigation information
+
+- Pend the case until Trust ACI responds with next steps
+
+| Duplicate listings/accounts | __PARTNER_SITE__: Suspended State: RAV - __REASONING__ | Applied during this step: Submit to Request Additional Verification RAV if the reported Host doesn't have accepted reservations, or there are accepted reservations within more than 48 hours | No transfer required. For instructions, read the admin flag notes
+
+| Text review queue | [INTERNAL] Text review queue - DO NOT REMOVE FLAG - user will be suspended by TNS for __VIOLATION_TEXT_LABEL__ once the reservation __RESO_CODE__ ends. If the user contacts CX, please update __CASE_LINK__ |
+This workflow is for internal specialists who are handling transferred Text review queues (TRQ) from partners. Partners transfer TRQ reviews when reservations need to be canceled after the Host has been removed from the platform. This is applied during this step: User is a Host > Ongoing reservation as a Host
+
+Or
+
+This workflow is for internal specialists who are handling transferred Text review queues (TRQ) from partners. Partners transfer TRQ reviews when reservations need to be canceled after the guest has been removed from the platform. This is applied during this step: User is a guest > Ongoing reservation as a guest
+| No transfer required. For instructions, read the admin flag notes
+
+
+
+=====
+
+
+
+|
+Worktype
+|
+Notes attached
+|
+Friction applied
+|
+Transfer path
+
+| Attractive nuisance | Actioned as part of the Attractive nuisance workflow | Applied during Attractive nuisance cure and confirms or suspensions |
+
+- Apply contact reason: Appealing a listing suspension, denial, or removal
+
+- Set group: Trust
+
+- Apply macro:
+
+- Complete the transfer flow
+
+| Bait and switch | Listing removal for bait and switch | Applied during bait and switch listing removals |
+
+- Apply contact reason: Listing doesn't match online description
+
+- Set group: Trust
+
+- Apply macro:
+
+- Complete the transfer flow
+
+| Address dodging |
+One of the following notes:
+
+- User is Address Dodging
+
+- Reviewed for Address Dodging
+
+- Reviewed for Resident Hosting Program address dodging
+
+| Applied during Address Dodging investigations |
+
+- Apply macro:
+
+- Apply contact reason: Appealing a listing suspension, denial, or removal
+
+- Set group: Trust
+
+- Complete the transfer flow
+
+The transfer would not be possible if the flag does not exist on the user’s account or listing
+
+| Listing safety | Actioned as part of the Listing safety workflow | Applied during Listing safety investigations |
+
+- Apply macro:
+
+- Apply contact reason: Other listing safety concern
+
+- Set group: Trust
+
+- Update the case
+
+| Under investigation RSE | Transfer to internal RSE that doesn't fall into one of the other categories | Applied during internal RSE investigations |
+
+- Go to Trust Ops Service Desk
+
+- Select Escalate a Case to Regulatory and Standards Proactive Enforcement
+
+- Category: Others
+
+- Include a link to the case or user profile and all relevant investigation information
+
+- Pend the case until RSE responds with the next steps
+
+| Restricted & prohibited listings | Actioned as part of the Restricted and prohibited listings workflow | Applied during Restricted and prohibited listings investigations |
+
+- Apply macro:
+
+- Apply contact reason: Reporting a listing that violates Airbnb's standards
+
+- Set group: Trust
+
+- Update the case
+
+
+
+=====
+
+
+
+|
+Work type
+|
+Attached notes
+|
+Friction applied
+|
+Transfer path
+
+| Bait and switch | Reviewed for Bait and switch. Final warning and cure and confirm sent | Applied during the bait and switch Cure and Confirms. The user must respond and agree to Airbnb Standards before reinstatement. |
+
+- Apply macro:
+
+- Apply contact reason: Home doesn't match online description
+
+- Set group: Trust
+
+- Update the case
+
+| Listing safety | Do not remove the flag. Listing safety. Transfer questions to internal RSE. | Applied during Account Removal for Listing safety in cases of ongoing reservations or reservations that start within 24 hours |
+
+- Apply macro:
+
+- Apply contact reason: Other listing safety concern
+
+- Set group: Trust
+
+- Update the case
+
+| Restricted & prohibited listings | Do not remove the flag. Restricted or prohibited listing. Transfer questions to internal RSE | Applied during account removal for Prohibited & Restricted Listing in cases of ongoing reservations or reservations that start within 24 hours. |
+
+- Apply macro:
+
+- Apply contact reason: Reporting a listing that violates Airbnb's standards
+
+- Set group: Trust
+
+- Update the case
+
+| Attractive nuisance | Actioned as part of the Attractive nuisance workflow | Applied during pro host cure and confirms for recurring attractive nuisance cases |
+
+-
+Apply contact reason: Appealing an account suspension or removal
+
+-
+Set group: Trust
+
+- Apply macro:
+
+-
+Update the case
+
+| Under investigation RSE | Transfer to internal RSE that doesn't fall into one of the other categories. | Applied during investigation periods or before account suspensions to prevent additional reservations. |
+
+- Go to Trust Ops Service Desk
+
+- Select Escalate a Case to Regulatory and Standards Proactive Enforcement
+
+- Category: Others
+
+- Include a link to the case or reported person’s profile and all relevant investigation information
+
+- Pend the case until Trust RSE responds with next steps
+
+
+
+=====
+
+
+
+| Change log | Published date
+
+| Asana: Inbox Deprecation project- Macro deprecated: Escalations:: Escalate - TNS - Listing cannot be activated due to address dodging | Dec 3, 2026
+
+| Archived macros removed | Nov 26, 2026
+
+| Asana: Inbox Deprecation project- Macro deprecated: Escalations:: Trust escalation:: Listing safety | Nov 25, 2026
+
+| TU-19232 | Tune-up: Set default Translation/Publishing values – Transfers | AM | Nov 2, 2026
+
+| Trust specific transfer steps | Tower deprecation Phase 3 for macros | Palak Vora | Oct 29, 2026
+
+| PN-4089 | CS to FSI Trust transfer updates | All teams tab | Bonnie C | Oct 13, 2026
+
+| KM-46253 | All Teams tab > When to transfer to Trust section | Replaced the CR from "Requesting to edit a review" to "Requesting to reinstate a review" for correct routing | Sagar Basnate | Oct 9, 2026
+
+| PN-3886 | Added CS to Trust transfer modal | All Teams tab | Bonnie C | Jun 16, 2026
+
+| PN-3378 | Added "Requesting to edit a review" row to the When to Transfer to Trust table in the All Teams tab | Kelsey Sigle | Jun 12, 2026
+
+| Inbox Deprecation Phase 3: Updates made under Transfer scenarios to User Knowledge Operations (UKO) | Jun 2, 2026
+
+| CS to FSI Transfer; Phase 3: Updates made live in ADQ  | May 15, 2026
+
+| PN-3157 | Updated Transfer scenarios to Identity Operations (IDO) section > All teams tab | Bonnie C | May 12, 2026
+
+| Safetyhub deprecation: Removed Urgent related article| Janki | Apr 30, 2026
+
+| KM-45301 | All teams tab > Cannot be activated (CBA) flags section + Transfer scenarios to Regulatory and Standards Proactive Enforcement (RSE) subsection | Updated CR from "Reporting a listing safety concern" to "Other listing safety concern" | Aabha Nath | Apr 22, 2026
+
+| PP-33907 | All Teams  tab > Transfer scenarios to Monetary Risk (MR) Or Payment Fraud (PF) section | Updated new contact reason as "Appealing an account suspension or removal" in the table for "Coupon abuse" | Sagar Basnate | Feb 17, 2026
+
+| OCM-6601| Article simplified under Project Crystal Clear| Sayan Chatterjee | Jan 22, 2026
+
+| KM-43590 | Transfers to Trust | Multiple formatting corrections | Sarthak Kumar Agarwal | Jan 9, 2026
+
+| KM-44073 | Most common incorrect transfers to Trust Section | Added the first row with HRRQ info | Aabha Nath | Dec 8, 2025
+
+| OCM-8585 | Added cancellation scam in the Regulatory and Standards Proactive Enforcement (RSE) section of table | Kelsey Sigle | Nov 3, 2025
+
+| OCM-8394 | Updated “Most common incorrect transfers to Trust” section and removed the transfer steps from “Your account and reviews > Login, verification, and security > Verify your identity or account” row | Oct 21, 2025
+
+| OCM-8394 | Added another row to "Most common incorrect transfers to Trust" section | Oct 7, 2025
+
+
+
+=====
+
+
+
+|
+Issue
+|
+Correct action
+
+| High Risk Reservation Queue (HRRQ) cassette review decision close call high restriction | Refer to the Reservation status article.
+
+| Fraudulent duplicate listing | Refer to the Fraudulent Listings & Behavior  article.
+
+| User suspended by the Collections team | If users are suspended with the flag "Tier X: Collections", refer to the Collections team article.
+
+| Offensive language or images confined in the listing | If a user reports offensive images in the listing or profile, refer to the Reporting a listing, message, or profile article.
+
+| Police law enforcement involvement |
+
+- If a police officer calls Airbnb asking for information on a host, guest, or case, refer to the
+
+Law Enforcement contact workflow
+
+- If an active arrest at the listing during a reservation is reported, refer to the Transfers to Safety workflow
+
+If a user reports that the police has been involved during an Airbnb reservation, transfer to Safety.
+
+| Missing keys and lock changes | If the host reports missing keys and has changed one or more locks, refer to the (AirCare) Host Damage Protection requests article.
+
+| Reports of community disturbance | Refer to the Community disturbance article.
+
+| Report of unauthorized charge on their payment method from Airbnb | Refer to the Unauthorized charges article.
+
+| Contact Us Form Chargeback Airlock | Refer to the Trouble making payment article.
+
+|
+Data Privacy Incident:
+
+The user is unable to verify their phone number as the same number is verified on another user's account
+
+Applies to cases where a user tried to log in to their Airbnb account with their new phone number, but they ended up in someone else’s account. The other user had the same phone number in their Airbnb account. This situation is known as a non-malicious ATO.
+| Refer to the Data privacy incident article.
+
+
+
+=====
+
+
+
+|
+Worktypes
+|
+Description
+
+| Fraudulent Refund Request and Negative Balance Fraud |
+
+- This involves identifying and addressing fraudulent activities where individuals try to recover initial payments after payouts have been issued.
+
+- Investigations focus on reservations that might be canceled, altered, or refunded through the Resolution Center after hosts have already received their payouts.
+
+- Host Infringement Queue is a Trust tool used by Payment Fraud Operations to proactively review Airbnb hosts and guests who may pose a risk of financial fraud via negative balance fraud. If found guilty, they will be suspended for Tier 1: Fraudulent bad debt.
+
+| Coupon Abuse |
+Coupon abuse is the exploitation of Airbnb referral programs and coupon campaigns to gain personal travel credit or cash out credit for financial gain.
+
+Airbnb has combined referral abuse and coupon abuse under the single label of coupon abuse.
+
+Treat and review Tier 1: Referral Abuse and referral abuse notes as Tier 1: Coupon Abuse.
+
+Coupon abuse includes activities such as:
+
+- Posting referral links on websites solely to share and obtain travel credit (ex: on Reddit, Google Ads, or coupon sites), but not on social media or personal blogs
+
+- Using coupon codes outside their intended market or for reasons other than their intended purpose
+
+- Buying ads to gain referral credit
+
+- Selling Airbnb accounts that have coupons.
+
+- Obtaining travel credit through self-referral or by creating multiple accounts.
+
+- Making a reservation with the user who referred you or someone closely connected (ex: a guest cannot use travel credit for a reservation with a host who sent them a referral link)
+
+| Incentive Abuse |
+
+- Individuals may exploit Airbnb's incentive programs for financial gain
+
+- Managing incentive abuse involves proactive investigation and identification
+
+- Incentive programs can include cash payouts to hosts or guests and coupons for guests when booking a reservation
+
+
+
+=====
+
+
+
+|
+Worktypes
+|
+Description
+
+| Background Check Queue |
+
+- The Background queue reviews information from the third-party consumer reporting agency, Inflection, to identify users who may have a criminal record
+
+- Airbnb investigates these reports against our Background Check Policy to determine if the reviewed user has an actionable criminal record
+
+| Crime Queue (Ineligible Accounts) |
+
+- Airbnb checks backgrounds and monitors platform behaviors to determine if someone is ineligible for an account.
+
+- If Airbnb finds external information (ex: reports from users or third parties) suggesting a user may have committed a crime, it investigates to verify the claims
+
+- If reliable sources confirm the user's involvement in a criminal offense, Airbnb removes the user
+
+| Red Light Queue (Sex Work) |
+
+- This queue reviews cases of sex work and sexual exploitation
+
+- It often involves examining social media profiles
+
+- Accurately identifying these cases is crucial for maintaining the platform's safety and integrity
+
+| High Risk Reservation Queue |
+
+- The high-risk reservations strategy aims to review guests planning unapproved events or parties
+
+- The main goal is to identify users who are being deceptive about their trip or reservation purpose
+
+- This queue's purpose is to prevent problematic reservations
+
+| Connected Accounts Policy Queue |
+
+- This queue addresses users who create duplicate accounts or use closely connected accounts to bypass community policies.
+
+- The goal is to ensure safety by carefully reviewing these potential connections
+
+
+
+=====
+
+
+
+|
+Worktypes
+|
+Description
+
+| Address Dodging |
+
+- Address dodging occurs when a host uses a false listing address to avoid identification and enforcement related to the listing address
+
+- It can be detected in message threads where the host instructs a guest to go to a different address than the one listed
+
+- A host may list an address different from the actual location to evade detection by their landlord or building owner
+
+- Reasons for address dodging may include avoiding detection by Airbnb systems or circumventing listing restrictions set by their landlord
+
+| Bait and Switch |
+
+- Bait and switch happens when a host advertises a space or feature that is not available upon the guest's arrival
+
+- The host provides an inferior space instead, or may request extra payments for features that were supposed to be included in the listing
+
+| Cancellation Scam |
+
+- A cancellation scam is a type of fraudulent activity when hosts mislead guests about a listing, then change details after the cancellation deadline and before check-in date
+
+- Guests cancel, but strict policies mean hosts keep the payout and guests get little or no refund
+
+| Restricted and Prohibited Listings |
+
+- This involves removing or revising listings that are either restricted or entirely prohibited on the Airbnb
+
+- This is part of Airbnb's commitment to maintaining the standards and safety of the community
+
+
+
+=====
+
+
+
+|
+Work type
+|
+Notes attached
+|
+Friction applied
+|
+Transfer path
+
+| Under investigation RSE | Transfer to internal RSE that doesn't fall into one of the other categories | Applied during investigation periods or before account suspensions to prevent additional listings from being activated |
+
+- Go to Trust Ops Service Desk
+
+- Select Escalate a Case to Regulatory and Standards Proactive Enforcement
+
+- Category: Others
+
+- Include a link to the case or user profile and all relevant investigation information
+
+- Pend the case until RSE responds with the next steps
+
+| Address dodging | User is Address Dodging or Reviewed for Address Dodging | Applied during Address Dodging investigations to prevent the activation of new listings |
+
+- Apply macro:
+
+- Apply contact reason: Appealing a listing suspension, denial, or removal
+
+- Set group: Trust
+
+- Complete the transfer flow
+
+Note: The transfer would not be possible if the flag does not exist on the user’s account or listing
+
+
+
+=====
+
+>Trust Ops Service Desk
+
+- Select Escalate a Case to Account & Content Integrity
+
+- Category: Fraudulent Offsite Payments
+
+- Include a link to the case or user profile and all relevant investigation information
+
+- Pend the case until Trust ACI responds with next steps
+
+| Duplicate listings/accounts | __PARTNER_SITE__: Suspended State: RAV - __REASONING__ | Applied during this step: Submit to Request Additional Verification RAV if the reported Host doesn't have accepted reservations, or there are accepted reservations within more than 48 hours | No transfer required. For instructions, read the admin flag notes
+
+| Text review queue | [INTERNAL] Text review queue - DO NOT REMOVE FLAG - user will be suspended by TNS for __VIOLATION_TEXT_LABEL__ once the reservation __RESO_CODE__ ends. If the user contacts CX, please update __CASE_LINK__ |
+This workflow is for internal specialists who are handling transferred Text review queues (TRQ) from partners. Partners transfer TRQ reviews when reservations need to be canceled after the Host has been removed from the platform. This is applied during this step: User is a Host > Ongoing reservation as a Host
+
+Or
+
+This workflow is for internal specialists who are handling transferred Text review queues (TRQ) from partners. Partners transfer TRQ reviews when reservations need to be canceled after the guest has been removed from the platform. This is applied during this step: User is a guest > Ongoing reservation as a guest
+| No transfer required. For instructions, read the admin flag notes
+
+
+
+=====
+
+
+
+|
+Worktypes
+|
+Description
+
+| IVE and MAR | Manually verify & exempt users from ID verification under special circumstances (ex: redacted IDs, disability, accessibility).
+
+| Identity Misuse |
+
+- Bad actors may misuse identity assets like Government IDs or selfies to gain identity verification on Airbnb
+
+- Users who receive 'Approved' Identity Verification statuses using these misused identity elements undermine community trust
+
+- This often leads to negative incidents on the platform and violates our Identity Misuse policy
+
+| Underage User |
+
+- This involves handling accounts of users who are under 18 years old
+
+- Multiple workflows exist to ensure compliance with Airbnb's Terms of Service and to manage reservations, safety, and payouts concerning underage users
+
+| Face Match Queue |
+Certain groups of users will be selected to go through a Face match queue (FMQ) review to verify their profiles.
+
+FMQ review involves comparing a selfie taken at the time of booking with a vendor-processed ID.
+
+It is assumed that all vendor-processed IDs are valid, and therefore the goal of this work is only to match faces between the selfie taken at the time of booking and the vendor-processed ID.
+
+
+
+=====
+
+violation, meaning they:
+
+Move a guest to a different listing, or offer one, with accompanying issues (e.g., listing inaccuracy, cleanliness, vermin, quality).
+
+Ask the guest for additional payment to use amenities or the advertised listing.
+
+Their account or listing will be flagged as Blocked from making reservations (BFMR) or Cannot Be Activated (CBA).
+
+To determine if an account is BFMR’d or a listing is CBA’d for a bait and switch, check the flags on the user’s Nova Case profile and on the CBA’d listing.
+
+- BFMR flag:
+
+- Reviewed for bait and switch
+
+- Final warning and cure and confirm sent
+
+- Strike added to the account
+
+- Violation category: [__VIOLATION_CATEGORY__]
+
+- Reservation: [__RESERVATION_LINK__]
+
+- Transfer to the RSE team if the Host contacts us about a BFMR flag on their profile
+
+- Specialists who aren't trained on bait and switch: Do not redact the flag
+
+- CBA flag:
+
+- Listing removal for bait and switch
+
+- Transfer to the RSE team if the Host contacts us about a CBA flag on their listing
+
+- Specialists who aren't trained in bait and switch: Do not redact the flag
+
+If a host contacts us because either flag appears on their account or listing(s), transfer to Trust.
+
+Transfer flow:
+
+- Apply macro:
+
+=====
+
+>Changing a reservation for homes article
+
+| Child exploitation imagery review |
+Used to report any online contents that depict
+
+- A minor who is nude or nearly nude and/or
+
+- An adult engaging in sexual activity with a minor
+
+Ex: depictions of real people or other art mediums (sculptures, paintings, sketches, etc.).
+
+A minor is defined as someone who appears to be younger than 18 years old at the time of the offense.
+
+Do not do the following if you come across potential child exploitative imagery (CEI):
+
+-
+Do not download, store, or distribute the violating contents via any communication channel (ex: Slack, email, Nova Case AirWave, etc.). Delete any downloaded images from your computer. Empty the trash can on your computer. Ensure that the image is no longer stored anywhere.
+
+- Do not request visual confirmation of the violating contents.
+
+To transfer potential CEI for review:
+
+- Apply macro:
+
+=====
+
+>UKO workflows |
+Notes related to one of the following:
+
+- Under UKO investigation
+
+- Pending UKO investigation
+
+- Adverse action
+
+- Background Screening
+
+- BGCR
+
+- BGQ
+
+- BGSS
+
+- BGCSS
+
+- Background Check
+
+- Red Light Removal
+
+- CR/RSO confirmed
+
+- Red Light
+
+- Project Stockholm
+
+- RLQ
+
+- HT/SW Trends
+
+- Crime Queue Removal
+
+- Trooly – Ineligible Accounts
+
+Notes relating to users pending removal:
+
+User to be removed upon completion of the reservation __RESO_CODE__; do not assist the user with extending reservation
+
+Any other notes with reference to User Knowledge Operations or UKO
+| Flag applied during a UKO review when required |
+Transfer to UKO:
+
+- Apply contact reason: Appealing an account suspension or removal
+
+- Set group: Trust
+
+- Apply macro:
+
+=====
+
+>National Sex Offender Registry
+
+-
+Lifestyle choices on social media (ec: photos of guns, parties)
+
+- A host/guest claiming a user is a criminal but providing no evidence of a criminal record (like an arrest or court record)
+
+- Third-party reports that do not include the Airbnb user's account or listing information
+
+- A report based only on discrimination (race, sex, religion, etc.) or personality conflicts
+
+- Trust UKO-suspended users, unless they have Under Investigation suspensions or Blocked From Making Reservations flags
+
+Transfer process:
+
+- Gather the relevant information from the reporter
+
+-
+If on a phone call: Ask for the reported person's email, reason for reporting, evidence of a criminal record (arrest record, mugshot, etc.), and a link to the listing/Airbnb profile (if available).
+
+- If in a message, apply macro:
+
+=====
+
+>Spam or inappropriate messages
+
+| Report unauthorized changes to your account |
+When it applies: If a guest or a host experiences an ATO or reports unauthorized changes to their account, such as:
+
+- Their email is being used on another account
+
+- A new payout method was added
+
+- A phone number was added
+
+- Pictures were changed on their listing
+
+Non-malicious ATO: This occurs when a guest or a host logs into someone else's account because both accounts share the same phone number
+
+ATO with Personal Safety Issue: If an ATO case involves a personal safety issue (ex: an ATO'd guest reports an active, unauthorized reservation with a bad actor at a listing), select the contact reason: Safety, discrimination, and violations reports - Reporting a personal safety or privacy issue.
+|
+
+=====
+
+>Transfer path
+
+| Underage user |
+__PARTNER_SITE__: Blocked from making reservation flag added; will be of age at time of reservation
+
+__PARTNER_SITE__: Blocked from making reservation flag added; user is underage, allowing reso to pass
+
+__PARTNER_SITE__: User RAV’d. Unable to confirm user’s age
+
+Underage host has a pending payout. Reapplying suspension once payout has been processed
+
+Notes related to Blocked from reservations due to underage from Jumio
+
+Any other notes making reference to Underage user
+| Flag applied during a partner Underage User review when required |
+Transfer to Trust Identity Operations (IDO):
+
+-
+Apply contact reason: Appealing an account suspension or removal
+
+-
+Set group: Trust
+
+-
+Apply macro:
+
+=====
+
+
+
+-
+The Trust team communicates with users via email, not message thread.
+
+- Do not assign cases directly to Trust specialists.
+
+- Do not promise a phone call from Trust specialists.
+
+-
+If needed, refer to the Trust specialist as the Case manager, without disclosing their name to the user.
+
+- Ensure a valid Trust contact reason is selected for successful case transfer. Otherwise, it will return to your inbox as open.
+
+- If a user reaches out to know the reason of their reservation cancellation and other user i.e, the Host or Guest they booked with is under Safety investigation, Refer to the Reservation status workflow > Canceled by Trust or Safety section
+
+
+
+=====
+
+>Adding a payout method
+
+| Verifying your listing location |
+
+- If the host is appealing the listing location verification decision due to a denial, there must be at least one denial reason under listing’s Location tab
+
+- CS Support Specialists handle all listing verification appeal inquiries
+
+- Ex:
+
+- Why was I denied?
+
+- How can I complete the submission?
+
+- What am I doing wrong?, etc
+
+- Transfer appeals to the Trust only when the host disagrees with the initial verification decision, believing they followed the rules or that the policy was wrongly applied
+
+Only use transfer modal to transfer the cases not the Atrium case transfer.
+|
+
+=====
+
+> | Applied during this step: Action: Requesting user acknowledge warning macro sent by investigator
+
+| Offsite payments | __PARTNER_SITE__ Non-malicious offsite payment - Strike limit reached - internal transfer: __CASE_ID__ |
+Applied during this step: Escalate: Escalate to internal ACI if one of the following groups of conditions is met:
+
+- The Host has 6 or more active listings and has received 6 or more non-malicious offsite payment strikes within 6 months
+Or
+
+- The Host has fewer than 6 active listings and has received 3 or more non-malicious offsite payment strikes within 6 months,
+but they have ongoing reservations or reservations that start within 48 hours
+
+|
+
+- Go to
+
+=====
+
+>Appeal listing removal due to Fake Inventory RAV action
+
+| Reporting someone's criminal record |   |
+If a report includes online or offline public evidence of a criminal record, or a third-party report includes an Airbnb user's profile or listing information and potential criminal record evidence, transfer to Trust User Knowledge Operations (UKO)
+
+Evidence Includes:
+
+- Arrest/court record.
+
+- Mugshot.
+
+- News article or publicly published information.
+
+- The reported user is found on sites like mugshots.com or the National Sex Offender Registry
+
+Do not transfer if the report is based on:
+
+- An active arrest during a reservation
+
+- Refer to
+
+=====
+
+>Community disturbance
+
+| Reporting a listing that violates Airbnb's standards |
+Reports of Stays and Experiences listings that are either subject to restrictions or entirely prohibited on the Airbnb platform.
+
+The goal of investigating is to:
+
+- Ensure the violation is addressed via the relevant contact reason workflow (ex:, illegal drugs, sexual assault)
+
+- Evaluate the listing against the restricted and prohibited workflow
+
+Note:
+
+- Any safety risks (like user harm or sexual assault exploitation) must be directed to the Safety team, not Trust
+
+-
+Safety risk categories can be found in
+
+=====
+
+>Identity verification
+
+| Your coupons and credits |
+This applies to cases of potential coupon or referral fraud. Transfer to Trust if any of these conditions are met:
+
+- The case involves travel bloggers or influencers
+
+- There's evidence of coupon and referral program collusion fraud, where a host and guest exploit system loopholes
+
+- The violation is confirmed by actions such as:
+
+-
+Coupon cashout from a reservation (fake reservation to cash out credits)
+
+- Rebooking coupons from a host's cancellation (booking and canceling a fake reservation for rebooking coupons)
+
+|
+
+=====
+
+>Identity verification
+
+| Verifying your identity |
+This CR is used proactively to verify hosts from India in relation to their unique verification flow.
+
+India hosts are identified by the flag India Screening: Failed, Listings Deactivated. This flag is visible under the Overview tab > Flags section of the host’s Atrium profile.
+
+This doesn't apply to:
+
+- General identity verification
+
+- Users who fail the identity verification without a policy transfer reason. Any verification questions for a user who isn't based in India
+
+|
+
+=====
+
+>Business verification
+
+| Requesting to reinstate a review |
+
+- Reviews with a conflict of interest where there may be a coordinated effort to manipulate the review system, such as:
+
+- Reviews left by a recipient from a duplicate account
+
+- Strongly connected individuals
+
+- Fake Review Ring
+
+- If a guest or host appeals or pushes back on the removal of a review that either:
+
+- Was identified by our proactive Trust defenses as likely fake or conflict of interest
+
+- Had any enforcement action taken by Trust against the account
+
+|
+
+=====
+
+>
+
+- Apply contact reason: Appealing an account suspension or removal
+
+- Set group: Trust
+
+- Update the case
+
+| Notes related to High Risk Reservations queue denied | Flag applied during a UKO review when required |
+
+- Apply macro: Escalate to UKO for HRRQ:: HRRQ flag present on account
+
+- Apply contact reason: Appealing an account suspension or removal
+
+- Set group: Trust
+
+- Update the case
+
+
+
+=====
+
+> and solve the case under your name
+
+- Do not transfer the reporter’s case to Trust
+
+|
+
+| Appealing a listing suspension, denial, or removal |
+
+- If a host uses an inaccurate address because their actual address is blocked from creating listings (known as address dodging), the listing will be marked as Cannot Be Activated (CBA'd)
+
+- If the host contacts us about the inability to activate their listing and the flag Cannot Be Activated - User is address dodging is applied by Trust, refer to
+
+=====
+
+>Phishing and suspicious links
+
+| Verifying your identity |
+This applies when a guest or a host has failed identity verification because their photos don't match due to a policy transfer reason (ex: facial disfigurement, gender changes, hair loss, religious clothing, or weight changes)
+
+or
+
+If a user cannot upload their ID due to accessibility issues (ex: blindness).
+
+This does not include general questions about identity verification or users who fail the identity flow without a policy transfer reason.
+|
+
+=====
+
+>Trust Ops Service Desk
+
+- Select Escalate a Case to Regulatory and Standards Proactive Enforcement
+
+- Category: Others
+
+- Include a link to the case or user profile and all relevant investigation information
+
+- Pend the case until RSE responds with the next steps
+
+| Restricted & prohibited listings | Actioned as part of the Restricted and prohibited listings workflow | Applied during Restricted and prohibited listings investigations |
+
+- Apply macro:
+
+=====
+
+>
+
+- Complete the transfer flow
+
+|
+
+|
+
+|
+
+| Inappropriate Content Offline Review - UKO | UKO to investigate for possible offline risk relating to Sexual or nude content flagged in inappropriate content queue, after review and transfer from ACI - Refer to __CASE_LINK__ | Applied during this step: Escalate > Escalate to UKO |
+
+- Set group: Trust
+
+- Apple macro:
+
+=====
+
+>
+
+- Apply contact reason: Reporting a listing that violates Airbnb's standards
+
+- Set group: Trust
+
+- Update the case
+
+| Attractive nuisance | Actioned as part of the Attractive nuisance workflow | Applied during pro host cure and confirms for recurring attractive nuisance cases |
+
+-
+Apply contact reason: Appealing an account suspension or removal
+
+-
+Set group: Trust
+
+- Apply macro:
+
+=====
+
+>
+
+- Apply contact reason: Reporting a listing that violates Airbnb’s standards
+
+- Set these fields:
+
+- Who: Host
+
+- Group: Trust
+
+- TnS Tier: Any
+
+- Reporter: Guest
+
+- Update the notes
+
+- Reservation Link:
+
+- Summary (3 sentences or less):
+
+- Any related links:
+
+- Complete the transfer flow
+
+|
+
+=====
+
+>
+
+- Apply contact reason: Other listing safety concern
+
+- Set group: Trust
+
+- Update the case
+
+| Restricted & prohibited listings | Do not remove the flag. Restricted or prohibited listing. Transfer questions to internal RSE | Applied during account removal for Prohibited & Restricted Listing in cases of ongoing reservations or reservations that start within 24 hours. |
+
+- Apply macro:
+
+=====
+
+
+The Platform Integrity Operations (PIO) and Investigations & Insights (I&I) teams handle the daily operations of Trust
+
+- PIO reviews users and reservations for risks on the Airbnb platform
+
+- I&I defends and enhances Airbnb’s integrity by addressing critical weakness and opportunities
+
+Go to the Trust Ops Info Hub for a deeper understanding of the Trust Operations team
+
+
+=====
+
+>Restricted & prohibited listings article > General information tab > Violation categories
+
+- All other potential listing violations must be transferred to Trust Regulatory and Standards Enforcement (RSE) for review
+
+-
+The Trust Account Content Integrity (ACI) team reviews listings flagged on Airbnb.com that pose a user harm or sexual assault exploitation risk
+
+Transfer flow:
+
+- Create a host case
+
+- Apply macro:
+
+=====
+
+>Trouble making payment article.
+
+|
+Data Privacy Incident:
+
+The user is unable to verify their phone number as the same number is verified on another user's account
+
+Applies to cases where a user tried to log in to their Airbnb account with their new phone number, but they ended up in someone else’s account. The other user had the same phone number in their Airbnb account. This situation is known as a non-malicious ATO.
+| Refer to the
+
+=====
+
+>
+
+- Update the case
+
+|
+
+- Identity misuse
+
+- Identity verification transfers and manual review
+
+| Notes related to IDO or IDOps | Flag applied for users experiencing ID verification issues when required |
+Transfer to Identity:
+
+-
+Apply contact reason: Appealing an account suspension or removal
+
+-
+Set group: Trust
+
+-
+Apply macro:
+
+=====
+
+>
+
+- Apply contact reason: Appealing a listing suspension, denial, or removal
+
+- Set group: Trust
+
+- Complete the transfer flow
+
+The transfer would not be possible if the flag does not exist on the user’s account or listing
+
+| Listing safety | Actioned as part of the Listing safety workflow | Applied during Listing safety investigations |
+
+- Apply macro:
+
+=====
+
+>
+
+- Apply contact reason: Home doesn't match online description
+
+- Set group: Trust
+
+- Update the case
+
+| Listing safety | Do not remove the flag. Listing safety. Transfer questions to internal RSE. | Applied during Account Removal for Listing safety in cases of ongoing reservations or reservations that start within 24 hours |
+
+- Apply macro:
+
+=====
+
+>
+
+- Set these fields:
+
+- Who: Host
+
+- Group: Trust
+
+- TnS Tier: Any
+
+- Reporter: Host
+
+- Update the notes
+
+- Reservation Link:
+
+- Summary (3 sentences or less):
+
+- Any related links:
+
+- Complete the transfer flow
+
+|
+
+=====
+
+>
+Applied during one of the following steps:
+
+- Account removal > ongoing reservation as a guest
+
+Or
+
+Applied during this step:
+
+- Account removal > ongoing reservation as a host as applicable.
+
+- Sexual, nude, or violent graphic content for final warning
+
+- Bullying or harassment for final warning
+
+- Insinuated for non-literal threats for final warning
+
+
+
+=====
+
+>Workflow
+
+| Appealing an account suspension or removal |
+This contact reason (CR) applies when a suspended host or guest wants to appeal their suspension or ask about a restriction on their account.
+
+Do not use this CR for hosts or guests who don't have a suspended account but are contacting us about another account that's suspended.
+|
+
+=====
+
+>Identity verification
+
+| Host is requesting money outside of Airbnb |
+This is used when a host has been informed about our policy on offsite payments but continues to request them.
+
+- To transfer to Trust, apply macro:
+
+Trust:: Escalations:: Escalate - Offsite payment
+
+If the host doesn't meet the criteria for transferring to Trust, refer to the
+
+=====
+
+>
+
+- Complete the transfer flow
+
+| Third-party solicitation | __PARTNER_SITE__ - User needs to agree to TOS regarding third party solicitation - __CASE_LINK__ | Applied during this step: Contact the user - non-suspended -- requesting user acknowledge and abide by TOS | No transfer required. For instructions, read the admin flag notes
+
+
+
+=====
+
+>
+
+- Apply contact reason: Appealing a listing suspension, denial, or removal
+
+- Set group: Trust
+
+- Complete the transfer flow
+
+Note: The transfer would not be possible if the flag does not exist on the user’s account or listing
+
+
+
+=====
+
+>Transfer path
+
+| Attractive nuisance | Actioned as part of the Attractive nuisance workflow | Applied during Attractive nuisance cure and confirms or suspensions |
+
+- Apply contact reason: Appealing a listing suspension, denial, or removal
+
+- Set group: Trust
+
+- Apply macro:
+
+=====
+
+>Account takeover (ATO)
+
+| Report phishing or a suspicious link |
+
+- Applies when a guest or a host reports phishing, which means they received online requests to click a link and provide personal information.
+
+- This does not include reports of spamming or soliciting to promote a third-party business
+
+|
+
+=====
+
+>
+
+- Apply contact reason: Other listing safety concern
+
+- Set group: Trust
+
+- Update the case
+
+| Under investigation RSE | Transfer to internal RSE that doesn't fall into one of the other categories | Applied during internal RSE investigations |
+
+- Go to
+
+=====
+
+>
+Flag is applied during the Coupon Abuse workflow in the following scenarios:
+
+- Starter account remediation: account was purchased using initial credit
+
+- Referral abuse remediation: user engaged in referral abuse
+
+- Referral abuse remediation (unresponsive user): same as above, but applied only when the user is unresponsive
+
+
+
+=====
+
+>On Trip Support
+
+| Party content enforcement |
+
+- Transfer to RSE if the host asks about a CBA flag on their listing related to Attractive nuisance
+
+- To identify Attractive nuisance:
+
+- Navigate to the Quality tab on the listing page
+
+- Check if there's a CBA flag with the note:
+
+=====
+
+>Restricted & prohibited listings
+
+| Setting up a payout method |
+Host is unable to add a payout method on the account because Add Payout Method is restricted by Trust team
+
+Transfer flow:
+
+- Apply contact reason: Setting up a payout method
+
+- Apply macro:
+
+=====
+
+>
+
+- Complete the transfer flow
+
+| Bait and switch | Listing removal for bait and switch | Applied during bait and switch listing removals |
+
+- Apply contact reason: Listing doesn't match online description
+
+- Set group: Trust
+
+- Apply macro:
+
+=====
+
+>
+
+- Complete the transfer flow
+
+| Address dodging |
+One of the following notes:
+
+- User is Address Dodging
+
+- Reviewed for Address Dodging
+
+- Reviewed for Resident Hosting Program address dodging
+
+| Applied during Address Dodging investigations |
+
+- Apply macro:
+
+=====
+
+
+The BFMR flag reflects an error message that only the admin can read on the product display page (PDP). For non-admins, the flag makes listings read-only and searchable. The message is Unavailable Reason: UnavailabilityReason{value=SheriffRestrictionReason{restorationFlows=[]}, id=37, name=sheriffRestrictionReason, type=SheriffRestrictionReason}
+
+
+=====
+
+>Transfer path
+
+| Bait and switch | Reviewed for Bait and switch. Final warning and cure and confirm sent | Applied during the bait and switch Cure and Confirms. The user must respond and agree to Airbnb Standards before reinstatement. |
+
+- Apply macro:
+
+=====
+
+>Transfer path
+
+| Under investigation RSE | Transfer to internal RSE that doesn't fall into one of the other categories | Applied during investigation periods or before account suspensions to prevent additional listings from being activated |
+
+- Go to
+
+=====
+
+>Report of a payment scam article.
+|
+
+| Select the most applicable contact reason (ex: Changing the time or date(s) of a reservation, Other changes to existing reservations) when transferring to Trust |
+Applies to cases where you encounter this error message:
+
+=====
+
+>
+
+- Apply contact reason: Reporting a listing that violates Airbnb's standards
+
+- Set group: Trust
+
+- Update the case
+
+
+
+=====
+
+>Ground rules for homes hosts - overview and appeals.
+
+- Specialists not from RSE Internal must not redact the suspension or flag.
+
+- If a host was asked to provide additional documentation to list their home listing, but after multiple tries they are still not able to do so, refer to
+
+=====
+
+>
+
+-
+Update the case
+
+| Under investigation RSE | Transfer to internal RSE that doesn't fall into one of the other categories. | Applied during investigation periods or before account suspensions to prevent additional reservations. |
+
+- Go to
+
+=====
+
+>Party Prevention/Holiday defense Airlock
+
+| Being prevented from booking |
+There are situations where a guest or a host might be prevented from booking. Below are scenarios that might require a transfer to Trust. For more details, refer to the
+
+=====
+
+>Transfers to Safety workflow
+
+If a user reports that the police has been involved during an Airbnb reservation, transfer to Safety.
+
+| Missing keys and lock changes | If the host reports missing keys and has changed one or more locks, refer to the
+
+=====
+
+>Incentive abuse
+
+| Select the most applicable contact reason | Underage User Policy: This applies to cases where you need to inform a user about our policy regarding underage users and how it might impact their ability to use the platform. |
+
+=====
+
+>Suggestions will show after typing in the search input. Use the up and down arrows to review. Use enter to select. If the selection is a phrase, that phrase will be submitted to search. If the suggestion is a link, the browser will navigate to that page.
+
+
+
+=====
+
+>
+
+- Update the case
+
+| __PARTNER_SITE__ [Fake Reviews] Host must respond to the email sent on the day this flag was applied before the BFMR flag is removed. If the user writes regarding their account status, transfer to Trust with macro:
+
+=====
+
+The error occurs only when a user asks for help to change or cancel a reservation or process a resolution.
+
+- High-risk reservations block CS action with the note: “There was an error processing this request. This cancellation requires aTrust review.
+
+=====
+
+>Reporting a listing, message, or profile article.
+
+| Police law enforcement involvement |
+
+- If a police officer calls Airbnb asking for information on a host, guest, or case, refer to the
+
+
+
+=====
+
+>Appeal account suspension
+
+| Login or password issues |
+
+- For Party Prevention or Holiday Defense Airlocks, you may transfer to Trust in certain instances. Refer to
+
+=====
+
+
+
+Transfer flow:
+
+- For ongoing reservations or accepted reservations that begin within 48 hours, use the urgent escalation path
+
+- Create a case for review purposes, and apply macro:
+
+=====
+
+>Identity verification
+
+| Reporting prohibited content | This applies when a guest or a host reports spam or inappropriate messages from a host or guest. |
+
+=====
+
+>Flag applied during a UKO review when required |
+
+- Apply contact reason: Appealing an account suspension or removal
+
+- Set group: Trust
+
+- Apply macro:
+
+=====
+
+>
+
+- Complete the transfer flow
+
+|
+Notes related to the following:
+
+- Under investigation for Connected User Policy review
+
+|
+
+- Apply macro:
+
+=====
+
+>
+
+- To transfer to UKO:
+
+-
+Apply contact reason: Reporting someone's criminal record
+
+- Set group: Trust
+
+- Apply macro:
+
+=====
+
+>
+
+- Update the auto-populated notes
+
+- Unassign yourself, and update the case
+
+- If you have an open case because another user reported the violating contents:
+
+- Apply macro:
+
+=====
+
+>Criminal record report
+
+- Reports must include online evidence and there must be no mention of police involvement during the Airbnb reservation
+
+- Ex: The reported Host is found on the
+
+=====
+
+
+The Trust team handles the protection of our user's online data that extends to screening, payments, and the use of credit and coupons. In some circumstances, these cases require an urgent transfer.

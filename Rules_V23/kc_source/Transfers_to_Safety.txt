@@ -1,0 +1,2533 @@
+
+
+| Change log | Published date
+
+| PP-32887 | Suicide and self-harm policy launch alignment | Quilla | Dec 9, 2026
+
+| PN-4097 | All teams tab > Security cameras and recording devices > Updated guidance to include that private indoor space camera reports are Tier 3 eligible | Lisa S | Nov 26, 2026
+
+| PN-4177: Removed China-only handling restriction > Safety tab| Srishti | Nov 18, 2026
+
+| PN-4097 | Major reorganization to create sections for each contact reason and added content specific to Dispatch team | Lisa S | Nov 3, 2026
+
+| TU-19232 | Tune-up: Set default Translation/Publishing values – Transfers | Srishti | Nov 2, 2026
+
+| PP-32937: Changed Abuse of vulnerable populations to Neglect and endangerment in When to transfer to Safety table | Quilla | Sep 30, 2026
+
+| PN-3159 | Replaced Vetting process for new Service and Experience listings workflow with License/insurance issues in services and experiences workflow | Shivam | Aug 26, 2026
+
+| TU-16703 | Updated Transfer headings for style | Sarah Miller | Aug 3, 2026
+
+| Updated list of reasons to transfer for 'Security Cameras and recording devices' and 'Hidden camera in listing' to align with guidance in Security cameras and recording devices article | Lisa S | Jul 31, 2026
+
+| PP-34046| When to transfer to safety| Removed mention of FIFA| Aakansha  | Jun 15, 2026
+
+| Tier3 changes| Janki | Jun 11, 2026
+
+| PP-32840 | When to transfer to Safety > Physical violence and Abuse of vulnerable populations definitions updates to align with Physical violence policy launch | Quilla | Jun 10, 2026
+
+| PP-31835: China Safety Migration 2.0 - China Tier 1 Safety CR from China Internal to Partner | Srishti  | Jun 3, 2026
+
+| PP-34046| When to transfer to Safety | FIFA callout| Aakansha  | Jun 2, 2026
+
+| KM-45756: Safety user issue in a Claims-related case > When to transfer to Safety > Updated the definition of Community disturbance: Party in listing | Srishti | May 28, 2026
+
+| CIP-257 | When to transfer to Safety| Clarification added on Safety transfer for Lock related scenarios  |Yuvraj Thakur | May 20, 2026
+
+| FIFA updates | When to transfer to Safety| Trafficking or Exploitation |Aakansha  | May 1, 2026
+
+| Safetyhub deprecation| Archived Urgent tab| Janki | Apr 17, 2026
+
+| Project MICO| Transfers to Safety section | Removed Olympics and paralympics | Aakansha  | Apr 3, 2026
+
+| KM-43586: Updated formatting issues |Srishti  | Mar 31, 2026
+
+| PP-32091: Neighbor Support Optimization > Policy revamp| Janki | Mar 5, 2026
+
+| PP-33528 | When to transfer to Safety section > Added row for 'Unlicensed service or experience host' | Lisa S | Feb 26, 2026
+
+| KM-43665: Removed Covid-19 reference> When to transfer to Safety| Srishti | Feb 16, 2026
+
+| Project MiCo| When to transfer to Safety | Added mention of Olympics/Paralympics | Aakansha  | Jan 30, 2026
+
+| KM-43789| Updated,urgent transfers section, point number 2.b.iv | Snedden Buthello | Dec 15, 2025
+
+| OCM-8295: Implementation of Human Trafficking, Sex Work, Exploitation policy|Janki | Nov 25, 2025
+
+| KM-43587 Updated all hyperlink mentioned to KC under Safety tab> When to transfer to Safety table | Osden Mascarenhas  | Nov 19, 2025
+
+| PP-33346: Updated routing to internal for security cameras|Janki | Nov 18, 2025
+
+| OCM-8554: Moved guest missed checkout and dangerous animals to internal|Janki | Nov 5, 2025
+
+| OCM-8225 | Call out section at the top | Added note for reservations canceled for Safety reasons | Prateek Goyal | Sep 12, 2025
+
+
+
+=====
+
+
+
+|
+Scenario
+|
+Action
+
+|
+Immediate or imminent threat that could result in death or serious physical harm to a person within hours
+
+OR
+
+Ongoing risk to a person’s physical safety in connection with using the Airbnb platform, where Airbnb can influence the outcome
+|
+
+- Refer to the workflow Emergency in progress
+
+- Transfer case urgently:
+
+- Phone contacts: Warm Transfers to Safety Tier 1 (urgent phone cases)
+
+- Non-phone contacts: Urgent transfer to Safety Tier 2
+
+| A user was arrested during an active Airbnb reservation |
+
+- Proceed to the section When to transfer to Safety.
+
+- Transfer the case as urgent using the relevant contact reason.
+
+- If the report details do not align with a contact reason in the section When to transfer to Safety:
+
+- Transfer using the contact reason Physical violence.
+
+|
+A user reports police involvement due to a safety incident or due to a severe injury in the listing because of unknown reasons.
+
+Note: If the police are  involved in a case without any reported safety incident:
+
+- Do not transfer to Safety unless the user has been arrested.
+
+|
+
+- Refer to the workflow Law Enforcement contact
+
+- Proceed to the section When to transfer to Safety
+
+- Transfer the case as urgent using the relevant contact reason.
+
+- If the report details do not align with a contact reason in the section When to transfer to Safety:
+
+- Transfer using the contact reason Physical violence.
+
+| Lock change request due to an inactive or closed safety issue, where the lock isn’t physically damaged |
+Transfer to Safety for discretionary loss review:
+
+- Proceed to the section When to transfer to Safety.
+
+- Transfer the case using the relevant contact reason.
+
+| None of the above apply |
+
+- Proceed to the section When to transfer to Safety.
+
+- Transfer the case using the relevant contact reason.
+
+
+
+=====
+
+
+
+| Knowledge Center: Listing safety
+
+| When to transfer to Safety: | Do NOT transfer to Safety if:
+
+|
+Reports of:
+
+- Safety hazards at listings  (including safety hazards related to amenities or common spaces that are part of the reservation) resulting in an incident (non-injury or injury) and an injury has occurred.
+
+Ex:
+
+- Fire hazard
+
+- Risk of an electric shock (ex. Exposed electrical wires)
+
+- Structural hazard
+
+- Risk of drowning
+
+- High heights
+
+- Break-in
+
+- Toxic poisoning hazards (ex. Pesticide exposure, Fumes)
+
+- Excluding gas leaks. Proceed to the section Listing safety - Gas leaks instead.
+
+- Severe contamination hazards (ex. Water supply contamination; Black mold contamination)
+
+- Faulty furniture or objects (ex: Pressure cooker with faulty seal; Unsecured rug on slippery floors; Sharp edge exposure)
+
+For detailed definitions:
+
+- Refer to Listing safety > Definitions
+
+|
+
+- A user proactively reports a listing for a safety risk or unsafe feature, that did not result in an incident (non-injury or injury).
+
+- Refer to the workflow Transfers to Trust
+
+- Severe Injury or death of a user, co-traveler, or third party in an inactive or completed reservation.
+
+- Dispatch: Refer to the workflow Transfers to Claims> Dispatch
+
+- A guest is reporting an on-trip issue related to a homes reservation, cleanliness, broken or missing amenities
+
+- Refer to the workflow On Trip Support
+
+- Contacts from users who are suspended with a Safety ghosting reason.
+
+- Refer to the workflow Appeal account suspension
+
+| Boundaries
+
+|
+Proceed to the section Listing safety - Gas leaks if:
+
+- A report of Gas leaks or smell of gas in the listing during an active or an inactive reservation.
+
+Proceed to the section Hosting safety for services and experiences if:
+
+- A host acting recklessly or endangering guests during a service or an experience.
+
+- A host using unsanitary or broken equipment, or not providing adequate safety instructions.
+
+- Undisclosed assistants (someone brought along by the host as an assistant to the service or experience, without the host having disclosed this to guests prior to the free cancellation window closing).
+
+- An undisclosed provider (someone who is neither a host nor co-host on the listing) shows up to deliver an Experience or Service.
+
+
+
+=====
+
+
+
+Dispatch and Non-Safety Teams must check proper disclosure of each reported device before transfer to safety.
+
+- Disclosure can permit the following:
+
+- A security camera or recording device monitoring a general outdoor space (i.e., a shared exterior) and in plain sight with no expectation of privacy such as an outdoor camera viewing a driveway, entrance, yard, parking, an open, shared pool or patio, or building exterior.
+
+- A noise decibel monitor in a common space whose presence is disclosed and that is not in a bedroom, bathroom, or sleeping area.
+
+- Disclosure never cures the following reports, all of which transfer to Safety:
+
+- Indoor cameras and recording devices, including an indoor smart device or electronics with a camera (ex: indoor Ring or Nest, an alarm panel, a smart display or speaker, a fitness mirror, a webcam, a game console).
+
+- An enclosed garage counts as indoor
+
+- A camera in, or pointed into (from indoor or outdoor), a private space (bedroom or bathroom) or a camera pointed into an indoor common area or interior entryway (foyer, hallway, lobby), even one mounted outside but angled to capture the interior (e.x: through a glass door)
+
+- A private outdoor space (an enclosed shower or sauna, a private hot-tub enclosure)
+
+- An exterior camera that is not in plain sight (ex: a camera placed in a bird’s nest or with an obstructed vantage)
+
+- A hidden camera
+
+- A noise decibel monitor in a private space (bedroom, bathroom, or sleeping area)
+
+For reported device(s), check:
+
+Location:
+
+- Cameras: The device only monitors a general outdoor space and what it is monitoring. Anything on the list above transfers to Safety.
+
+- Noise Decibel Monitors: The presence of the monitor, and that it is only in a common space (not a bedroom, bathroom, or sleeping area). The specific room or location is not required, unlike cameras
+
+Where it is disclosed:
+
+Review whether the listing is software-connected (Nova Listings > Software-connected listing).
+
+- Cameras:
+
+- Standard hosts: Disclosure must be in Listing editor › Guest safety › Safety devices › "Exterior security camera present," with the device's location. Disclosure in the listing description alone is incomplete.
+
+- Software-connected hosts: Disclosure must be in the listing description, clearly stating the camera(s), their location, and whether they record. A welcome message, chat, or in-stay note never counts.
+
+- Noise decibel monitors:
+
+- Standard hosts: Disclosure must be in Listing editor › Guest safety › Safety devices › "Noise decibel monitor present."
+
+- Software-connected hosts: Disclosure must be in the listing description.
+
+Specificity:
+
+The disclosure must name the device's general location and what it monitors (for example, "camera over the pool"). A vague "cameras outside" is not properly disclosed.
+
+If all three are met, it is not a violation and does not transfer to Safety. If any reported device check is unmet or unclear, or the device is on the list above, transfer to Safety.
+
+
+=====
+
+
+
+| Knowledge Center: Security cameras and recording devices
+
+| When to transfer to Safety: | Do NOT transfer to Safety if:
+
+|
+Any report or alleged camera/recording device in or around a listing that is not described as concealed, including:
+
+- The report is unclear about details such as whether or not the device records, may or may not belong to the host, or may be a sensor.
+
+- The reporter believes or suspects that there is a recording device in the listing but is uncertain.
+
+- Indoor cameras
+
+-
+Private space (ex: bedroom, bathroom) cameras
+
+- Private outdoor cameras
+
+- A camera monitoring a private outdoor space where people have a reasonable expectation of privacy (ex: an enclosed yard, hot tub, or outdoor shower area).
+
+- Non-consensual sharing of recordings
+
+- Ex: someone shared, distributed, or threatened to share footage/audio of a guest without consent.
+
+- Decibel/noise monitors
+
+- Ex: sound-level sensors such as NoiseAware or Minut even if they don’t capture audio
+
+- A visible household device with suspected/unconfirmed recording capability (ex: smoke detector, alarm, motion sensor, or smart device) that the reporter suspects may but record but is not disguised.
+
+For detailed definitions:
+
+- Refer to Security cameras and recording devices > Definitions
+
+|
+
+- The case can be handled by Resolutions 2:
+
+- A user has general inquiries about security cameras and recording devices.
+
+- The reported device is not prohibited.
+
+- Ex: A security camera in a general outdoor space that is properly disclosed.
+
+- Contact from users who are suspended with a Safety ghosting reason.
+
+- Refer to the workflow Appeal account suspension
+
+| Boundaries
+
+|
+Proceed to the section Hidden camera in a listing if:
+
+A report describes, or a provided photo/video shows, a recording device that is intentionally either:
+
+- Disguised as another object
+
+- The report names a concealment feature the reporter states they saw, or that is visible in a photo/video already in the report.
+
+- Ex: A lens/aperture where the object shouldn’t have one; exposed wires; a recording light; or that the object is actually a working camera.
+
+- Physically concealed
+
+- Only the lens (or nothing) is visible.
+
+- Ex: Embedded in a vent/wall/mirror; inside a fixture; taped or painted over.
+
+
+
+=====
+
+
+
+|
+Term
+|
+Definition
+
+|
+Life Safety incident
+| Any situation where we have reason to believe that a human being presents an ongoing risk to the physical safety of another human being in connection with using the Airbnb platform.
+
+|
+Ongoing Life Safety incident
+|
+Any life safety situation that is currently happening, continuing to exist, or with the potential to happen or develop, where Airbnb has an opportunity to influence the outcome.
+
+|
+Inactive Life Safety incident
+|
+Any situation where the risk of life safety is no longer present and there is no indication of future physical harm.
+
+|
+Urgent
+|
+
+- Active reservations or reservations that have been cancelled by admin
+
+- If there is an emergency in progress
+
+- If the user issue is related to (reservation may be active or inactive):
+
+- Sexual misconduct
+
+- Sex work
+
+- Death of a user
+
+- Gas leak
+
+- Intimate partner violence
+
+- Violent threats
+
+- Suicide and self harm
+
+- Trafficking
+
+- All Service and Experience reservations
+
+|
+Active reservation
+|
+A reservation is considered active starting from [00:00 AM of check-in date minus 1 day] to [23:59 PM of checkout date plus 1 day] based on listing's local time
+
+- Ex:
+
+- Check-in date is 30 April 2026 at 5:00 pm
+
+- Reservation will be considered active starting 00:00 AM on 29 April 2026 till 23:59 PM on 1 May 2026
+
+- Check-out date is 5 May at 11:00 AM
+
+- Reservation will be considered active starting 00:00 AM on 4 May 2026 till 23:59 PM on 6 May 2026
+
+Note: For reservations that have been cancelled after the check in, the reservation is considered active starting from 00:00 AM of check-in date minus 1 day to 23:59 PM of *cancellation* date plus 1 day based on listing's local time.
+
+|
+Non-urgent
+|
+Any report that does not fall under urgent scenarios
+
+| Severe injury |
+Injury generally requires an overnight hospital stay.
+
+Examples:
+
+- Deep open wounds
+
+- Dismemberment
+
+- Crushing
+
+- Multiple bone fractures
+
+- Fractured spine, hip, or pelvis
+
+- Open / compound fractures or fractures requiring surgery
+
+- Suffocation / poisoning resulting in loss of consciousness
+
+- Brain bleeding / hemorrhaging
+
+- Severe burns (third / fourth degree)
+
+
+
+=====
+
+
+
+Tier 3 eligible:
+
+If the report references Distribution/Trafficking or Production/Manufacture of Cannabis or Illicit Drugs (Refer to Drugs > Definitions)
+
+- Phone contacts: Warm transfer to Safety Tier 1 (urgent phone cases)
+
+- Non-phone contacts: Transfer to Safety Tier 3
+
+Note: Do not send cases for the following to Tier 3:
+
+- Possession
+
+- Cultivation
+
+- Drug use / consumption
+
+- Offering of drugs to a user
+
+Premium Support, Services, or Experiences cases:
+
+- Active reservations (transfer urgently):
+
+- Phone contacts: Warm transfer to Safety Tier 1 (urgent phone cases)
+
+- Non-phone contacts: Urgent transfer to Safety Tier 2 ESC
+
+- Inactive reservations: Non-urgent transfer to Safety Tier 2
+
+All other cases:
+
+- Active reservations (transfer urgently):
+
+- Phone contacts: Warm transfer to Safety Tier 1 (urgent phone cases)
+
+- Non-phone contacts: Urgent transfer to Safety Tier 1
+
+- Inactive reservations: Non-urgent transfer to Safety Tier 1
+
+
+
+=====
+
+
+
+| Knowledge Center: Animals
+
+| When to transfer to Safety: | Do NOT transfer to Safety if:
+
+|
+Reports of:
+
+- An animal (wild or domesticated) attacked or injured a person, pet, or farm animal at an Airbnb Reservation as per Animals Policy
+
+- A wild or domesticated (i.e. pet) Dangerous Animal (i.e. animal capable of causing Severe Injury to humans or other animals) is present at an Airbnb Reservation as per Animals Policy
+
+- A host’s or guest’s animal is illegal under applicable law.
+
+- A vermin/pest causing an injury (excluding bed bugs)
+
+For detailed definitions:
+
+- Refer to the workflow Animals > Definitions
+
+|
+
+- Reports of vermin, including bed-bugs or High Health Risk Pests that did not result in an injury
+
+-
+If the user is reporting the presence of pests and vermin, follow the workflow On Trip Support
+
+-
+If the user is reporting the presence of bed bugs, follow the workflow Bed bugs
+
+- Report of a pet behaving in a manner (ex:  barking, movement, noise, hissing) that is causing concern or fear among passers-by. No injury or aggressive behaviour is reported.
+
+- The user mentions that they are allergic to the animal present at an Airbnb Reservation as per Animals Policy or in the neighborhood.
+
+If the report is not eligible for Safety transfer and is not covered by any other workflow mentioned, refer to the workflow Personality conflicts
+
+| Boundaries
+
+|
+Do not use this contact reason if:
+
+-
+There is a report of abuse of an animal.
+
+- Proceed to the section Physical violence.
+
+-
+There is a report of cruelty or neglect of an animal.
+
+- Proceed to the section Neglect and Endangerment.
+
+
+
+=====
+
+
+
+| Knowledge Center: Weapons and Dangerous Objects
+
+| When to transfer to Safety: | Do NOT transfer to Safety if:
+
+|
+Reports of the presence of any of the following in a listing:
+
+- Firearms
+
+- Non-Lethal Self-Defense Devices
+
+- Dangerous Objects
+
+For detailed definitions:
+
+- Refer to Weapons and Dangerous Objects > Definitions
+
+|
+Contact from users who are suspended with a Safety ghosting reason.
+
+- Refer to the workflow Appeal account suspension
+
+| Boundaries
+
+|
+Proceed to the section Physical violence if:
+
+- A user or third party is reporting physical violence or attempted physical violence with a weapon towards a person or animal during a reservation.
+
+- If unsure whether the weapon was fired at someone or we have a report that the weapon was fired at someone.
+
+Proceed to the section Violent threats if:
+
+- The report is of a threat involving a weapon with no physical contact or attempt to make contact.
+
+- Examples:
+
+- Host says “I’m going to bash your head in if you don’t get off my property” while holding a bat by their side, but never swinging the bat.
+
+- Someone says “I’m going to shoot you if you say another word” while having a gun holstered at the hip but never removed from the holster.
+
+
+
+=====
+
+
+
+|
+Team
+|
+Guidance
+
+| Dispatch |
+
+- Review the General information tab > Boundaries section.
+
+- Review the relevant contact reason's transfer criteria in the section When to transfer to Safety.
+
+- Follow the transfer steps in the relevant contact reason's Dispatch transfer mapping section.
+
+- Note that all Premium Support cases are handled by Tier 2. For guidance on identifying if a case is a Premium Support case, refer to the workflow Premium Support team
+
+| Claims |
+
+- Advise the user that you'll be transferring the case to a Safety Support Specialist to handle their Safety issue as priority.
+
+- Apply macro:
+
+- Create a new case and transfer the new case to Safety according to the section When to transfer to Safety.
+
+| All other non-Safety teams |
+
+- Review the General information tab > Boundaries section.
+
+- Review the relevant contact reason's transfer criteria in the section When to transfer to Safety.
+
+- Follow the transfer steps in the relevant contact reason's Non-safety teams to Safety transfer mapping section.
+
+|
+Safety teams
+
+(Tier 1, Tier 2)
+| Follow the relevant Safety workflow for the contact reason for when to transfer a case to another Safety team.
+
+
+
+=====
+
+
+
+| Knowledge Center: Suicide and self-harm
+
+| When to transfer to Safety:
+
+|
+Reports of:
+
+- A person attempting or signaling intent to commit Suicide or harm themselves
+
+Ex:
+
+-
+A user calls in and says “I’m going to kill myself today” or “I'm going to swallow this whole bottle of pills and see what happens”
+
+-
+A guest reports that a co-traveler said, “I’ve been having a really hard time lately and sometimes I think about ending my life.”
+
+-
+A host reports that their guest said “I don’t see the point in anything anymore, I’d be better off not being here.”
+
+For detailed definitions:
+
+-
+Refer to Suicide and self-harm > Definitions
+
+| Boundaries
+
+|
+Do not use this contact reason if:
+
+- A user or a third party is reporting a missing person.
+
+- Proceed to the section Missing person
+
+-
+A user is deceased
+
+-
+Proceed to the section Death of a user
+
+
+
+=====
+
+
+
+| Knowledge Center: Community disturbance
+
+| When to transfer to Safety: | Do NOT transfer to Safety if:
+
+|
+A neighbor, a third party, or an Airbnb user reporting:
+
+-
+A neighborhood disturbance unrelated to a party, event, or gathering
+
+For detailed definitions:
+
+- Refer to the workflow Community disturbance> Definitions
+
+|
+
+- The reporter is making an allegation that a host's listing is illegal.
+
+- Proceed to the workflow Transfers to Regulatory Response
+
+-
+The report relates to host property damage, but isn't related to a community or neighborhood disturbance or a disruptive gathering.
+
+- Proceed to the workflow (AirCare) Host Damage Protection requests
+
+- Contact from users who are suspended with a Safety suspension reason
+
+- Refer to the workflow Appeal account suspension
+
+| Boundaries
+
+|
+Do not use this contact reason if:
+
+- A neighbor, host, or guest reports a disruptive gathering or event during an active reservation, or a party currently taking place or having recently occurred at the listing.
+
+- Proceed to the section Community disturbance - Reporting a party or event in an Airbnb listing
+
+- A neighbor, third party or an Airbnb user reports a gun being fired during a reservation or in the listing.
+
+- Proceed to the section Physical violence
+
+
+
+=====
+
+
+
+Premium Support, Services, or Experiences cases:
+
+- Active reservations (transfer urgently):
+
+-
+A reservation is considered active from the issue date on the Neighbour Complaint form, plus 24 hours.
+
+(Ex.: If the report was issued on 22 Sept, the case is considered active until 23 Sept, 23:59.)
+
+- Phone contacts: Warm transfer to Safety Tier 1 (urgent phone cases)
+
+- Non-phone contacts: Urgent transfer to Safety Tier 2 ESC
+
+- Inactive reservations: Non-urgent transfer to Safety Tier 2
+
+-
+A reservation is considered inactive if it is more than 24 hours from 23:59 of the issue date on the Neighbour Complaint form.
+
+All other cases:
+
+- Active reservations (transfer urgently):
+
+-
+A reservation is considered active from the issue date on the Neighbour Complaint form, plus 24 hours.
+
+(Ex.: If the report was issued on 22 Sept, the case is considered active until 23 Sept, 23:59)
+
+- Phone contacts: Warm transfer to Safety Tier 1 (urgent phone cases)
+
+- Non-phone contacts: Urgent transfer to Safety Tier 1
+
+- Inactive reservations:
+
+-
+A reservation is considered inactive if it is more than 24 hours from 23:59 of the issue date on the Neighbour Complaint form.
+
+- Non-urgent transfer to Safety Tier 1
+
+
+
+=====
+
+
+
+| Knowledge Center: Community disturbance
+
+| When to transfer: | Do NOT transfer to Safety if:
+
+|
+A neighbor, a host or a guest reporting:
+
+- A disruptive gathering or event during an active reservation.
+
+- A report of a party currently taking place or having recently occurred at the listing.
+
+-  host reports that a party is about to happen (ex: a reservation is active or it's the day of check-in) and they’re able to present substantive evidence that a party will happen anytime soon.
+
+For detailed definitions:
+
+- Refer to the workflow Community disturbance> Definitions
+
+|
+
+- The report relates to host property damage, but isn't related to a community or neighborhood disturbance or a disruptive gathering.
+
+- Proceed to the workflow (AirCare) Host Damage Protection requests
+
+- Contact from users who are suspended with a Safety suspension reason
+
+- Refer to the workflow Appeal account suspension
+
+| Boundaries
+
+|
+Do not use this contact reason if:
+
+- A neighbor, third party or an Airbnb user reports neighborhood disturbance unrelated to a party, event or gathering.
+
+- Proceed to the section Community disturbance - Neighbor complaint
+
+- A neighbor, third party or an Airbnb user reports a gun being fired during a reservation or in the listing.
+
+- Proceed to the section Physical violence
+
+
+
+=====
+
+
+
+| Knowledge Center: Restricted and Prohibited Services and Experiences
+
+| When to transfer to Safety: | Do NOT transfer to Safety if:
+
+|
+Reports of:
+
+-
+Services and experiences listings that are either subject to restrictions or entirely prohibited on the Airbnb platform.
+
+Ex:
+
+-
+Listing types that are entirely prohibited because they either directly violate or pose too great a risk of violation of a zero tolerance policy such as human trafficking, sexual misconduct, de facto animal cruelty, or hard drug use.
+
+-
+Listing types that are subject to restrictions in order to mitigate against the policy violation risks that they pose.
+
+- NOTE: these listing types are permitted, but only if they comply (cure and confirm) with certain requirements.
+
+For detailed definitions:
+
+-  Refer to Restricted and Prohibited Services and Experiences > Definitions
+
+|
+Offensive objects (listings with discriminatory themes or decor).
+
+- Refer to the workflow  Transfers to Regulatory Response
+
+| Boundaries
+
+|
+Do not use this contact reason if:
+
+- Report of homes listings that are either subject to restrictions or entirely prohibited on the Airbnb platform.
+
+-
+Proceed to the section Restricted or prohibited listings
+
+
+
+=====
+
+
+
+| Knowledge Center: Physical violence
+
+| When to transfer to Safety: | Do NOT transfer to Safety if:
+
+|
+Reports of:
+
+- A user or third party is reporting physical violence or attempted physical violence with a person or animal during a reservation.
+
+- Kidnapping of an adult, child, or vulnerable adult by someone other than a Caregiver.
+
+- Terrorism-related acts.
+
+Note: Physical violence can occur with or without a weapon. It also includes the following:
+
+- Forcible restraint
+
+- Confinement
+
+- Poisoning
+
+- Drugging
+
+- Spitting
+
+For detailed definitions:
+
+- Refer to Physical violence > Definitions
+
+|
+Contact from users who are suspended with a Safety ghosting reason.
+
+- Refer to the workflow Appeal account suspension
+
+| Boundaries
+
+|
+Do not use this contact reason if:
+
+-
+Reports of threats of violence without physical contact.
+
+-
+Proceed to the section Violent threats
+
+-
+Kidnapping of a Child or vulnerable adult by a Caregiver.
+
+-
+Proceed to the section Neglect and endangerment
+
+
+
+=====
+
+
+
+| Knowledge Center: Restricted & prohibited listings
+
+| When to transfer to Safety: | Do NOT transfer to Safety if:
+
+|
+Reports of:
+
+-
+Homes listings that are either subject to restrictions or entirely prohibited on the Airbnb platform.
+
+Ex:
+
+-
+Listing types that are entirely prohibited because they either directly violate or pose too great a risk of violation of a zero tolerance policy such as human trafficking, sexual misconduct, de facto animal cruelty, or hard drug use.
+
+-
+Listing types that are subject to restrictions in order to mitigate against the policy violation risks that they pose.
+
+- NOTE: these listing types are permitted, but only if they comply (cure and confirm) with certain requirements.
+
+For detailed definitions:
+
+-  Refer to Restricted & prohibited listings > Definitions
+
+|
+Offensive objects (listings with discriminatory themes or decor).
+
+- Refer to the workflow  Transfers to Regulatory Response
+
+| Boundaries
+
+|
+Do not use this contact reason if:
+
+- Report of services and experiences listings that are either subject to restrictions or entirely prohibited on the Airbnb platform.
+
+-
+Proceed to the section Restricted or prohibited service or experience
+
+
+
+=====
+
+
+
+| Knowledge Center: Appeal account suspension
+
+| When to transfer to Safety: | Do NOT transfer to Safety if:
+
+|
+
+- Contact from users who are suspended with a Safety ghosting reason:
+
+- Tier 4: Irate/Abusive Caller
+
+- Tier 4: Overstay Guest - Reactive
+
+- Tier 4: Other
+
+- Tier 4: Restricted/Prohibited Listings: Prohibited Listings
+
+- Tier 4: Restricted/Prohibited Listings: Restricted Listing
+
+- Tier 4: Restricted/Prohibited Listings: Home on Public Lands
+
+- Tier 4: Restricted/Prohibited Listings: Animal Welfare
+
+-
+If there are any outstanding account-related requests such as the following examples:
+
+- Ongoing Safety investigation
+
+- Pending payouts
+
+- Active listing
+
+- Upcoming or active reservations that were not canceled prior to the account suspension
+
+|
+Contact from users who are suspended with any of the following Safety ghosting reasons:
+
+- Tier 4: Abuse of Vulnerable Population: Animal Abuse
+
+- Tier 4: Abuse of Vulnerable Population: Child Abuse
+
+- Tier 4: Abuse of Vulnerable Population: Vulnerable Adult Abuse
+
+- Tier 4: Domestic violence
+
+- Tier 4: Bullying/Harassment
+
+- Tier 4: Dangerous Animal Violation
+
+- Tier 4: Illegal Drugs
+
+- Tier 4: Party And Events Violation
+
+- Tier 4: Privacy Violation
+
+- Tier 4: Sex Work - Reactive Report
+
+- Tier 4: Sexual misconduct
+
+- Tier 4: Surveillance Violation
+
+- Tier 4: Unsafe Listing
+
+- Tier 4: Violent Threat
+
+- Tier 4: Weapons Violation
+
+- Tier 4: Physical assault
+
+- Tier 4: Exploitation and human trafficking
+
+- Tier 4: Child exploitation
+
+- Tier X: Discrimination
+
+- Tier 1: Resource abuse:: Untrustworthy reports
+
+Transfer to the Safety Appeals team according to the workflow Appeal account suspension
+
+| Boundaries
+
+|
+If a user has a BFMR flag, is ghosted under investigation, or has an active investigation ongoing:
+
+- Refer to the workflow Appeal account suspension
+
+
+
+=====
+
+
+
+| Knowledge Center: Hosting Safety for services and experiences
+
+| When to transfer to Safety: | Do NOT transfer to Safety if:
+
+|
+Reports of:
+
+- A host acting recklessly or endangering guests during a service or an experience.
+
+- A host using unsanitary or broken equipment, or not providing adequate safety instructions.
+
+-
+Undisclosed providers or assistants during a service or an experience hosted by an individual (does not apply to business-hosted experiences):
+
+- Individuals who are neither registered hosts nor co-hosts on the Airbnb platform showing up to deliver an Experience or Service.
+
+- Someone brought by the host as an assistant and host did not disclose this to guests before the free cancellation window closing
+
+For detailed definitions:
+
+-
+Refer to Hosting Safety for services and experiences> Definitions
+
+|
+
+- Reports of undisclosed providers or assistants when the listing is a business-hosted experience with the PDP disclosure "This experience is offered by a business. Airbnb relies on the business to select, qualify, and vet its individual hosts.”
+
+- Contact from users who are suspended with a Safety ghosting reason
+
+- Refer to the workflow Appeal account suspension
+
+| Boundaries
+
+|
+Do not use this contact reason if:
+
+- Reports of safety hazards at listings (including safety hazards related to amenities or common spaces that are part of the reservation) resulting in an incident (non-injury or injury).
+
+- Proceed to the section Listing safety
+
+
+
+=====
+
+
+
+| Knowledge Center: Sexual assault and misconduct
+
+| When to transfer to Safety: | Do NOT transfer to Safety if:
+
+|
+Reports of a user experiencing or witnessing any of the following:
+
+- Unwanted sexualized contact
+
+- Sexual misconduct (rape or intentional exposure)
+
+- Sexual harassment (including lewd comments, invitations to engage in sexual, or intimate acts)
+
+- Indecent observation(s), or any behavior the reporter characterizes as sexual and unwanted.
+
+For detailed definitions:
+
+-
+Refer to Sexual assault and misconduct > Definitions
+
+|
+Contact from users who are suspended with a Safety ghosting reason.
+
+- Refer to the workflow Appeal account suspension
+
+| Boundaries
+
+|
+Do not use this contact reason if:
+
+- Allegations of suspected prostitution.
+
+- Proceed to the section Sex work
+
+- A user or third party reports physical or sexual violence, or threats of physical violence, towards a spouse or intimate partner, even if the incident did not happen during an ongoing reservation.
+
+- Proceed to the section Intimate partner violence
+
+
+
+=====
+
+
+
+| Knowledge Center: Intimate partner violence
+
+| When to transfer to Safety: | Do NOT transfer to Safety if:
+
+|
+Reports of:
+
+-
+A user or third party reports physical or sexual violence, or threats of physical violence towards a spouse or intimate partner, even if the incident did not happen during an ongoing reservation.
+
+For detailed definitions:
+
+-  Refer to Intimate partner violence> Definitions
+
+|
+Contact from users who are suspended with a Safety ghosting reason
+
+- Refer to the workflow Appeal account suspension
+
+| Boundaries
+
+|
+Do not use this contact reason if:
+
+- Report of verbal arguments with threats of violence towards an individual who is not an intimate partner.
+
+- Proceed to the section Violent threats.
+
+- A user who is not an intimate partner, reporting that they are experiencing or witnessing any unwanted sexualized contact, sexual misconduct or sexual harassment.
+
+- Proceed to the section Sexual assault and misconduct.
+
+
+
+=====
+
+
+
+| Knowledge Center: Harassment and threats
+
+| When to transfer to Safety: | Do NOT transfer to Safety if:
+
+|
+Reports of:
+
+-
+Harassing behavior that could reasonably cause psychological or emotional harm
+
+-
+Insulting, demeaning, or abusive language directed at another user, or Airbnb employee or partner
+
+For detailed definitions:
+
+- Refer to Harassment and threats > Definitions
+
+|
+
+- Threats of legal action or media exposure.
+
+- Proceed to the workflow Legal or media threat or contact
+
+-  Threats to leave negative reviews.
+
+- Proceed to the workflow How reviews work
+
+- Contact from users who are suspended with a Safety ghosting reason.
+
+- Refer to the workflow Appeal account suspension
+
+| Boundaries
+
+|
+Do not use this contact reason if:
+
+-
+There are signs of threats or stalking directed towards a user, employee or office location
+
+-
+Proceed to the Threatening Behavior and Stalking section
+
+
+
+=====
+
+
+
+| Knowledge Center: Death of a user
+
+| When to transfer to Safety: | Do NOT transfer to Safety if:
+
+|
+Reports of:
+
+- Hosts or guests who have died or become incapacitated during active reservations through accidental causes.
+
+- User witnessing an accidental death or incapacitation of another user.
+
+For detailed definitions:
+
+- Refer to the workflow Death of a user > Definitions
+
+|
+Report of a user’s death or an injury/illness that has left the user unconscious (ex: user is in a coma) or unable to communicate or make decisions, and the report is NOT in relation to an active reservation.
+
+- Proceed to the workflow Death of a user > section Death or report of an unconscious user, not during a reservation
+
+| Boundaries
+
+|
+Do not use this contact reason if:
+
+- The cause of death was due to an issue that falls under another contact reason (ex. the user's death was the outcome of physical violence, or related to an unsafe listing).
+
+- Proceed to the section for the contact reason most closely related to the cause of death.
+
+- A user or 3rd party is threatening to hurt or kill themselves, or are reporting that someone else has threatened to hurt or kill themselves.
+
+- Proceed to the section Suicide or self-harm.
+
+
+
+=====
+
+
+
+Premium Support, Services, or Experiences cases with a ghosting reason that meets Safety transfer criteria:
+
+- Active reservations (transfer urgently):
+
+- Phone contacts: Warm transfer to Safety Tier 1 (urgent phone cases)
+
+- Non-phone contacts: Urgent transfer to Safety Tier 2
+
+- Inactive reservations: Non-urgent transfer to Safety Tier 2
+
+All other cases with a ghosting reason that meets Safety transfer criteria:
+
+- Active reservations (transfer urgently):
+
+- Phone contacts: Warm transfer to Safety Tier 1 (urgent phone cases)
+
+- Non-phone contacts: Urgent transfer to Safety Tier 1
+
+- Inactive reservations: Non-urgent transfer to Safety Tier 1
+
+All cases with a ghosting reason that does NOT meet Safety transfer criteria:
+
+- Transfer to Safety Appeals according to the workflow Appeal account suspension
+
+
+
+=====
+
+
+
+| Knowledge Center: Trafficking or exploitation
+
+| When to transfer to Safety: | Do NOT transfer to Safety if:
+
+|
+A user or non-Airbnb user reports trafficking or exploitation, including cases where the victim is a minor, or signals of trafficking or exploitation are recognised.
+
+This includes but is not limited to:
+
+- Human Trafficking, including forced labor and sex trafficking
+
+- Pimping, pandering, or procuring
+
+- Child Labor
+
+- Child Sexual Exploitation
+
+- Human Smuggling
+
+For detailed definitions:
+
+- Refer to Trafficking or exploitation > Definitions
+
+|
+Contact from users who are suspended with a Safety ghosting reason.
+
+- Refer to the workflow Appeal account suspension
+
+| Boundaries
+
+|
+Do not use this contact reason if:
+
+- There are reports of the following (if so, proceed to the section Sex work):
+
+- Sex Work and Solicitation
+
+- Commercial Pornography
+
+- Commercial Sex-Related Activities and Solicitation
+
+- Report is related to drug trafficking.
+
+- Proceed to the section Drugs
+
+
+
+=====
+
+
+
+All cases (including Premium Support, Services, or Experiences cases)
+
+Transfer all reservations urgently:
+
+-
+Phone contacts:Do not warm transfer calls to Tier 1
+
+-
+Follow Suicide and self-harm >All Teams to disengage the call
+
+-
+Then transfer per the Non-phone contacts below
+
+-
+Non-phone contacts:Do not ask probing questions to the reporter
+
+-
+Follow Urgent transfer to Safety Tier 2 ESC
+
+
+
+=====
+
+
+
+| Knowledge Center: Physical privacy intrusions
+
+| When to transfer to Safety: | Do NOT transfer to Safety if:
+
+|
+A host, guest, or third party reports that:
+
+- A non-shared space in a listing (ex: the entire apartment, the bedroom, or a bed booked) has been entered without consent or prior notice.
+
+- Their personal items have been accessed without their consent.
+
+- Spying on another who is in a non-shared space and has a reasonable expectation of privacy.
+
+- Unintentional violations of privacy.
+
+- Ex:
+
+- Cleaning service enters before the guest has left.
+
+- Host enters thinking the guest has not arrived yet.
+
+For detailed definitions:
+
+- Refer to Physical privacy intrusions > Definitions
+
+|
+Contact from users who are suspended with a Safety ghosting reason
+
+- Refer to the workflow Appeal account suspension
+
+| Boundaries
+
+|
+Do not use this contact reason if:
+
+-
+A user or third party is reporting surveillance with a recording or electronic device (video or sound).
+
+- Proceed to the section Security camera or recording device in listing
+
+
+
+=====
+
+
+
+|
+If the report is about
+|
+Use instead
+
+| If a guest or host inquires about their reservation cancellation and the person whom they booked with is under Safety investigation | Proceed to the workflow Reservation status > section Canceled by Trust or Safety
+
+| Fraudulent listing | Fraudulent Listings & Behavior
+
+| Offensive language or images confined in a listing or in an Airbnb travel story | Reporting a listing, message, or profile
+
+| A law enforcement officer contacts Airbnb asking for information about a host, a guest, or a case |
+Proceed to the article Law Enforcement contact
+
+-
+If the police are involved in a case without any reported safety incident, do not transfer to Safety unless the guest has been arrested.
+
+| Missing keys and lock changes |
+If a host is reporting missing keys and lock changes, proceed to the relevant article:
+
+- Guest violation of listing access rules
+
+- (AirCare) Host Damage Protection requests
+
+Note:
+
+Standard Host Damage Protection claims involving physically damaged locks, broken entry systems, or standard missing keys should continue to be handled through Claims/HDP workflows.
+
+- Proceed to the workflow Transfers to Claims
+
+
+
+=====
+
+
+
+| Knowledge Center: Guest violation of listing access rules
+
+| When to transfer to Safety: | Do NOT transfer to Safety if:
+
+|
+Reports of:
+
+- A guest has explicitly stated that they plan to remain in the listing.
+
+- The guest has remained in the listing for 36 hours or more after the checkout time.
+
+For detailed definitions:
+
+-  Refer to Guest violation of listing access rules > Definitions
+
+|
+
+- The user does not explicitly state they intend to stay, or the reservation ended less than 36 hours ago.
+
+- Proceed to the workflow Guest violation of listing access rules
+
+- The reservation was altered by Resolutions 1 or 2 without the guest’s consent, and it is still within the original reservation dates.
+
+- Proceed to the workflow On Trip Support
+
+- The reservation was mistakenly canceled by the guest during their stay.
+
+- Proceed to the workflow Reinstating a canceled reservation
+
+
+
+=====
+
+
+
+| Knowledge Center: Listing safety
+
+| When to transfer to Safety: | Do NOT transfer to Safety if:
+
+|
+Reports of:
+
+- Gas leaks, smell of gas, or faulty gas appliances (unless guest-caused or disproven).
+
+For detailed definitions:
+
+- Refer to Listing safety > Definitions
+
+|
+
+- A user indicates that the listing smells funny or like cigarette smoke.
+
+- Proceed to the relevant workflow:
+
+- Guest cleanliness issue
+
+- Guest standard house rule violations
+
+- Contacts from users who are suspended with a Safety ghosting reason.
+
+- Refer to the workflow Appeal account suspension
+
+| Boundaries
+
+|
+Do not use this contact reason if:
+
+- Safety hazards at listings (including safety hazards related to amenities or common spaces that are part of the reservation) resulting in an incident (non-injury or injury).
+
+- Proceed to the section Listing safety - Other listing safety concern
+
+
+
+=====
+
+
+
+Premium Support, Services, or Experiences cases:
+
+- Active reservations (transfer urgently):
+
+- Phone contacts: Warm transfer to Safety Tier 1 (urgent phone cases)
+
+- Non-phone contacts: Urgent transfer to Safety Tier 2 ESC
+
+- Inactive reservations: Non-urgent transfer to Safety Tier 2
+
+All other cases:
+
+- Active reservations (transfer urgently):
+
+- Phone contacts: Warm transfer to Safety Tier 1 (urgent phone cases)
+
+- Non-phone contacts: Urgent transfer to Safety Tier 1
+
+- Inactive reservations: Non-urgent transfer to Safety Tier 1
+
+
+
+=====
+
+
+
+| Knowledge Center: Missing person
+
+| When to transfer to Safety: | Do NOT transfer to Safety if:
+
+|
+Reports of:
+
+-
+A user or a third party reporting a missing person.
+
+For detailed definitions:
+
+- Refer to Missing person> Definitions
+
+|
+A host, third-party or guest are just having trouble contacting each other
+
+- Refer to the relevant workflow:
+
+- Guest not responding
+
+- Host is late or unresponsive
+
+| Boundaries
+
+|
+Do not use this contact reason if:
+
+-
+A user or third party is threatening to hurt or kill themselves, or are reporting that someone else has threatened to hurt or kill themselves.
+
+- Process to the section Suicide or self harm.
+
+
+
+=====
+
+
+
+| Knowledge Center: Sex work
+
+| When to transfer to Safety: | Do NOT transfer to Safety if:
+
+|
+Reports of the following in a listing:
+
+- Sex Work and Solicitation
+
+- Commercial Pornography
+
+- Commercial Sex-Related Activities and Solicitation
+
+For detailed definitions:
+
+-
+Refer to Sex work > Definitions
+
+|
+Contact from users who are suspended with a Safety ghosting reason.
+
+- Refer to the workflow Appeal account suspension
+
+| Boundaries
+
+|
+Do not use this contact reason if:
+
+-
+A user or non-Airbnb user reports trafficking or exploitation, including cases where the victim is a minor, or signals of trafficking or exploitation are recognised.
+
+-
+Proceed to the section Trafficking or Exploitation
+
+
+
+=====
+
+
+
+| Knowledge Center: Drugs
+
+| When to transfer to Safety: | Do NOT transfer to Safety if:
+
+|
+Reports of:
+
+- Cannabis or Illicit Drugs
+
+- Possession,
+
+- Cultivation,
+
+- Manufacture/Production,
+
+- Distribution/Trafficking
+
+For detailed definitions:
+
+- Refer to the workflow Drugs > Definitions
+
+|
+
+- A user is asking questions regarding Airbnb's drug policy.
+
+- Reports of alcohol consumption or possession.
+
+- Refer to the workflow Managing host contacts for house rules
+
+- Contact from account holders who are suspended with a Safety ghosting reason.
+
+- Refer to the workflow Appeal account suspension
+
+| Boundaries
+
+|
+Do not use this contact reason if:
+
+- The report relates to a user drugging another human or animal.
+
+- Proceed to the section Physical violence.
+
+
+
+=====
+
+
+
+Follow the workflow Nova Case handbook > Warm transfers on how to transfer case
+
+Available support hours：
+
+- Warm transfer is available 24/7 in English
+
+Prepare key information for the Safety SupportSpecialist:
+
+- Confirm you’ve completed account authentication
+
+- Case ID
+
+- Reservation code
+
+- Brief answers to:
+
+- What is the issue?
+
+- Is the guest/host safe?
+
+- Is the reservation ongoing?
+
+- Complete case notes with:
+
+- Call summary
+
+- Relevant links
+
+- Contact reason
+
+- Any updates to the case
+
+If connected with a Safety Support Specialist:
+
+- Assign the case directly to that Safety Support Specialist.
+
+- If using an interpreter follow the Language interpreter service workflow
+
+- Dispatch will ask interpreter to hang up
+
+- Warm Transfer the call to Safety
+
+- Safety will engage interpreter once again
+
+If a warm transfer is not available, supported or fails:
+
+- Follow the When to transfer to Safety section for the appropriate contact reason and transfer as per Non-phone contacts steps.
+
+
+
+=====
+
+
+
+| Knowledge Center: Neglect and endangerment
+
+| When to transfer: | Do NOT transfer to Safety if:
+
+|
+Reports of:
+
+- Neglect or endangerment of a vulnerable adult, child, or animal by a Caregiver
+
+For detailed definitions:
+
+- Refer to Neglect and endangerment> General Information > Definitions
+
+|
+Contact from users who are suspended with a Safety ghosting reason.
+
+- Refer to the workflow Appeal account suspension
+
+| Boundaries
+
+|
+Do not use this contact reason if:
+
+- Reports of physical abuse or violence towards a child, vulnerable adult, or animal
+
+- Proceed to the section Physical violence.
+
+
+
+=====
+
+
+
+Transfer all reservations urgently:
+
+-
+Phone contacts: Do not warm transfer calls to Safety
+
+-
+Follow Suicide and self-harm > All Teams to disengage the call
+
+-
+Then transfer per the Non-phone contacts below
+
+-
+Non-phone contacts: Urgent transfer to Safety Tier 1
+
+
+
+=====
+
+
+
+Tier 3 eligible:
+
+All private space (ex: bedroom, bathroom) security camera reports:
+
+- Phone contacts: Warm transfer to Safety Tier 1 (urgent phone cases)
+
+- Non-phone contacts: Transfer to Safety Tier 3
+
+All other cases (including Premium Support, Services, or Experiences cases)
+
+- Active reservations (transfer urgently):
+
+- Phone contacts: Warm transfer to Safety Tier 1 (urgent phone cases)
+
+- Non-phone contacts: Urgent transfer to Safety Tier 2 ESC
+
+- Inactive reservations: Non-urgent transfer to Safety Tier 2
+
+
+
+=====
+
+
+
+Case routing guidance:
+
+-
+Before you decide if triage is possible, review all of the following related to the case:
+
+- The user's communication to Airbnb, the message, the email, or the call notes.
+
+- The case admin notes.
+
+- The message thread between host and guest.
+
+- Related cases.
+
+- Listing description/disclosure.
+
+- Ensure you have reviewed all available information before you decide. Do not triage from the case subject line or the first sentence alone.
+
+- Ensure the correct reservation code has been added.
+
+- If the report is unclear,  ask clarifying questions to the reporter.
+
+- If multiple Safety violations apply, route the case to the team that owns the highest-tier contact reason involved.
+
+- Ex: If the report has violations for Community disturbance and Physical violence, transfer to Tier 2 as Physical violence is the highest tier for the reported violations.
+
+- If there are multiple violations across services (ex: Regulatory Response, Trust), create separate cases for each service using their relevant transfer articles.
+
+
+
+=====
+
+>
+
+Case routing guidance:
+
+-
+Before you decide if triage is possible, review all of the following related to the case:
+
+- The user's communication to Airbnb, the message, the email, or the call notes.
+
+- The case admin notes.
+
+- The message thread between host and guest.
+
+- Related cases.
+
+- Listing description/disclosure.
+
+- Ensure you have reviewed all available information before you decide. Do not triage from the case subject line or the first sentence alone.
+
+- Ensure the correct reservation code has been added.
+
+- If the report is unclear,  ask clarifying questions to the reporter.
+
+- If multiple Safety violations apply, route the case to the team that owns the highest-tier contact reason involved.
+
+- Ex: If the report has violations for Community disturbance and Physical violence, transfer to Tier 2 as Physical violence is the highest tier for the reported violations.
+
+- If there are multiple violations across services (ex: Regulatory Response, Trust), create separate cases for each service using their relevant transfer articles.
+
+
+
+=====
+
+
+
+- Active reservations (transfer urgently):
+
+-
+A reservation is considered active from the issue date on the Neighbour Complaint form, plus 24 hours.
+
+(Ex.: If the report was issued on 22 Sept, the case is considered active until 23 Sept, 23:59.)
+
+- Phone contacts: Warm transfer to Safety Tier 1 (urgent phone cases)
+
+- Non-phone contacts: Urgent transfer to Safety Tier 1
+
+- Inactive reservations:
+
+-
+A reservation is considered inactive if it is more than 24 hours from 23:59 of the issue date on the Neighbour Complaint form.
+
+- Non-urgent transfer to Safety Tier 1
+
+
+
+=====
+
+
+
+All cases (including Premium Support, Services, or Experiences cases)
+
+- Active reservations and inactive reservations when there is an injury (transfer urgently):
+
+- Phone contacts: Warm transfer to Safety Tier 1 (urgent phone cases)
+
+- Non-phone contacts: Urgent transfer to Safety Tier 2 ESC
+
+- Inactive reservations when there is no injury: Non-urgent transfer to Safety Tier 2
+
+
+
+=====
+
+
+
+- Non-Safety teams will only have the option to set the group as Safety Tier 1.
+
+-
+The transfer tool may change the final group depending on the questions answered.
+
+- The final group selection should be as per transfer tool only.
+
+- If a case is already assigned to the Safety team:
+
+-
+Update the case with any relevant information and the case ID of the duplicate contact.
+
+- Inform the user that a Safety Support Specialist will contact them as soon as possible.
+
+- If the report is from a non-Airbnb user:
+
+- Create a case according to the workflow Creating a ticket for non-Airbnb users
+
+
+
+=====
+
+
+
+All cases (including Premium Support, Services, or Experiences cases)
+
+- Active reservations (transfer urgently):
+
+- Phone contacts: Warm transfer to Safety Tier 1 (urgent phone cases)
+
+- Non-phone contacts: Urgent transfer to Safety Tier 2 ESC
+
+- Inactive reservations: Non-urgent transfer to Safety Tier 2
+
+
+
+=====
+
+
+
+- Active reservations and inactive reservations when there is an injury (transfer urgently):
+
+- Phone contacts: Warm transfer to Safety Tier 1 (urgent phone cases)
+
+- Non-phone contacts: Urgent transfer to Safety Tier 1
+
+- Inactive reservations when there is no injury:
+
+- Non-urgent transfer to Safety Tier 1
+
+
+
+=====
+
+
+
+- Appealing an account suspension or removal
+
+- Harassment and insults
+
+- Dangerous animal
+
+- Death of a user
+
+- Domestic violence
+
+- Drugs
+
+- Gas leaks
+
+- Guest refuses to check out
+
+- Hidden camera in a listing
+
+- Missing person
+
+- Neglect and endangerment
+
+- Neighbor complaint
+
+- Other listing safety concern
+
+- Physical assault
+
+- Privacy violation
+
+- Reporting a listing that violates Airbnb's standards
+
+- Reporting a party or event in an Airbnb listing
+
+- Reporting unsafe practices by service or experience host
+
+- Security camera or recording device in listing
+
+- Suicide and self-harm
+
+- Sex work
+
+- Sexual misconduct
+
+- Trafficking or exploitation
+
+- Threatening behavior and stalking
+
+- Weapon(s) reported
+
+
+
+=====
+
+
+
+- Harassment and insults
+
+- Neighbor complaint
+
+- Reporting a party or event in an Airbnb listing
+
+- Dangerous animal
+
+- Death of a user
+
+- Drugs
+
+- Guest refuses to check out
+
+- Reporting unsafe practices by service or experience host
+
+- Domestic violence
+
+- Gas leaks
+
+- Other listing safety concern
+
+- Missing person
+
+- Neglect and endangerment
+
+- Privacy violation
+
+- Physical assault
+
+- Reporting a listing that violates Airbnb's standards
+
+- Hidden camera in a listing
+
+- Security camera or recording device in listing
+
+- Sex work
+
+- Sexual misconduct
+
+- Suicide and self-harm
+
+- Appealing an account suspension or removal
+
+- Trafficking or exploitation
+
+- Threatening behavior and stalking
+
+- Weapon(s) reported
+
+
+
+=====
+
+
+
+- Active reservations (transfer urgently):
+
+- Phone contacts: Warm transfer to Safety Tier 1 (urgent phone cases)
+
+- Non-phone contacts: Urgent transfer to Safety Tier 1
+
+- Inactive reservations: Non-urgent transfer to Safety Tier 1
+
+
+
+=====
+
+
+The Safety team handles cases where personal safety issues are reported by guests, hosts, or third parties relating to homes, experiences, or services reservations or listings. These reports are sensitive in nature and in some circumstances may be urgent.
+
+Transferring Safety cases correctly (including correct Contact Reason and group selection):
+
+- Ensures the case reaches the right Safety team at the right urgency on the first transfer.
+
+- Prevents case bounce-backs and delays for issues where a fast response can affect the outcome.
+
+
+
+=====
+
+
+
+All cases (including Premium Support, Services, or Experiences cases)
+
+Transfer all reservations urgently:
+
+- Phone contacts: Warm transfer to Safety Tier 1 (urgent phone cases)
+
+- Non-phone contacts: Urgent transfer to Safety Tier 2 ESC
+
+
+
+=====
+
+
+
+- Do not disclose the name of the assigned Safety Support Specialist to the user.
+
+- Refer to them as ‘the Safety Support Specialist.’
+
+- Do not promise a phone call from a Safety Support Specialist.
+
+- If a user is currently suspended or under investigation for a Safety-related issue:
+
+- Do not disclose any case specific details mentioned in the specialist notes.
+
+- Ex: why the user may be removed or under investigation.
+
+- Do not close the message thread when you transfer a case to Safety.
+
+
+
+=====
+
+
+
+Tier 3 eligible:
+
+All cases:
+
+- Phone contacts: Warm transfer to Safety Tier 1 (urgent phone cases)
+
+- Non-phone contacts: Transfer to Safety Tier 3
+
+
+
+=====
+
+
+
+- Open the Transfer tool.
+
+- Apply macro:  .
+
+- Update the contact reason as per the When to transfer to Safety section
+
+- Add a relevant reservation code.
+
+- Set group: SAFETY_TIER3_ESC
+
+- Add notes and complete the transfer flow.
+
+
+
+=====
+
+
+
+- Open the Transfer tool.
+
+- Apply macro:
+
+- Update the contact reason as per the When to transfer to Safety section
+
+- Add a relevant reservation code.
+
+- Set group: SAFETY_TIER2
+
+- Add notes and complete the transfer flow.
+
+
+
+=====
+
+
+
+Transfer all reservations urgently:
+
+- Phone contacts: Warm transfer to Safety Tier 1 (urgent phone cases)
+
+- Non-phone contacts: Urgent transfer to Safety Tier 1
+
+
+
+=====
+
+
+
+- Open the Transfer tool
+
+- Apply macro:
+
+- Update the contact reason as per the the When to transfer to Safety section
+
+- Add a relevant reservation code
+
+- Set group: SAFETY_TIER1_ESC
+
+- Add notes and complete the transfer flow
+
+
+
+=====
+
+
+
+- Open the Transfer tool
+
+- Apply macro:
+
+- Update the contact reason as per the the When to transfer to Safety section
+
+- Add a relevant reservation code
+
+- Set group: SAFETY_TIER2_ESC
+
+- Add notes and complete the transfer flow
+
+
+
+=====
+
+
+
+- Open the Transfer tool
+
+- Apply macro:
+
+- Update the contact reason as per the the When to transfer to Safety section
+
+- Add a relevant reservation code
+
+- Set group: Safety Tier1
+
+- Add notes and complete the transfer flow
+
+
+
+=====
+
+>Physical violence.
+
+|
+A user reports police involvement due to a safety incident or due to a severe injury in the listing because of unknown reasons.
+
+Note: If the police are  involved in a case without any reported safety incident:
+
+- Do not transfer to Safety unless the user has been arrested.
+
+|
+
+- Refer to the workflow
+
+=====
+
+>When to transfer to Safety.
+
+- Follow the transfer steps in the relevant contact reason's Non-safety teams to Safety transfer mapping section.
+
+|
+Safety teams
+
+(Tier 1, Tier 2)
+| Follow the relevant Safety workflow for the contact reason for when to transfer a case to another Safety team.
+
+
+
+=====
+
+
+
+All cases (including Premium Support, Services, or Experiences cases)
+
+Transfer all cases as non-urgent:
+
+- All contacts: Non-urgent transfer to Safety Tier 2
+
+
+
+=====
+
+> Action
+
+|
+Immediate or imminent threat that could result in death or serious physical harm to a person within hours
+
+OR
+
+Ongoing risk to a person’s physical safety in connection with using the Airbnb platform, where Airbnb can influence the outcome
+|
+
+- Refer to the workflow
+
+=====
+
+
+
+
+
+=====
+
+
+Dispatch is Safety's first line of defense. Dispatch reviews and triages incoming cases, routing them quickly to Safety (primary) or to other relevant teams.
+
+Speed is the priority. Dispatch is not expected to complete a full investigation; only enough of a review to identify a clear Safety contact reason.
+
+
+=====
+
+
+
+
+
+=====
+
+>When to transfer to Safety.
+
+- Follow the transfer steps in the relevant contact reason's Dispatch transfer mapping section.
+
+- Note that all Premium Support cases are handled by Tier 2. For guidance on identifying if a case is a Premium Support case, refer to the workflow
+
+=====
+
+
+
+
+
+=====
+
+
+
+
+
+=====
+
+
+
+
+
+=====
+
+
+
+
+
+=====
+
+
+
+
+
+=====
+
+
+
+
+
+=====
+
+
+
+
+
+=====
+
+
+
+
+
+=====
+
+
+
+
+
+=====
+
+
+
+
+
+=====
+
+
+
+
+
+=====
+
+
+
+
+
+=====
+
+
+
+
+
+=====
+
+
+
+
+
+=====
+
+
+
+
+
+=====
+
+
+
+
+
+=====
+
+
+
+
+
+=====
+
+>Suggestions will show after typing in the search input. Use the up and down arrows to review. Use enter to select. If the selection is a phrase, that phrase will be submitted to search. If the suggestion is a link, the browser will navigate to that page.
+
+
+
+=====
+
+>Physical violence.
+
+| Lock change request due to an inactive or closed safety issue, where the lock isn’t physically damaged |
+Transfer to Safety for discretionary loss review:
+
+- Proceed to the section
+
+=====
+
+>Premium Support team
+
+| Claims |
+
+- Advise the user that you'll be transferring the case to a Safety Support Specialist to handle their Safety issue as priority.
+
+- Apply macro:
+
+=====
+
+
+
+Transfer all cases as non-urgent: Non-urgent transfer to Safety Tier 1
+
+
+=====
+
+
+
+
+
+=====
+
+
+
+
+
+=====
+
+
+
+
+
+=====
+
+
+
+
+
+=====
+
+
+
+
+
+=====
+
+
+
+
+
+=====
+
+
+
+
+
+=====
+
+>When to transfer to Safety.
+
+- Transfer the case using the relevant contact reason.
+

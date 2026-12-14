@@ -1,0 +1,4059 @@
+
+
+|
+Violation severity
+|
+Violation type
+|
+Description
+|
+Standard of proof met
+|
+Standard of proof not met
+
+|
+Severe
+|
+Non-shared spaces
+
+(Occupied or unoccupied)
+|
+
+- Intruding into a non-shared space in a manner that exhibits clear disregard for the privacy of another.
+
+- Ex:
+
+- A user opens a door by force to enter a bedroom.
+
+- A user picks the lock to a bathroom that is clearly occupied.
+
+- A user enters a bathroom when someone is showering.
+
+-
+Note: This violation category refers to the circumvention of security measures within a listing, not from outside to the inside of the listing. If a forced or attempted entry into the listing is from the outside to the inside of the listing, refer to the Listing safety article.
+
+- Spying on another who: (i) is in a non-shared space and (ii) has a reasonable expectation of privacy.
+
+- Ex: A user deliberately looks through the window of a closed room to observe someone in their private space.
+
+|
+Account removal
+
+Pro Hosts: Permanent listing removal, refer to Pro Host Guidelines
+|
+Educate both accounts and note accused account
+
+|
+Personal items
+|
+
+- Accessing the personal items of others by circumventing security measures or engaging in conduct that demonstrates a clear disregard for the privacy of another.
+
+-
+Circumventing security measures
+
+- Ex: A guest picks the lock to a cabinet holding financial records or a Host obtains the passcode to a guest’s phone and unlocks it.
+
+- Clear disregard
+
+- Ex: A guest steals a Host’s prescription medication from a Host’s locked bathroom cabinet.
+
+- Report of an object in the listing that is intended to aid in the private observation of another’s non-shared space:
+
+- Peepholes, two-way or one-way mirrors, etc.
+
+- Report of an object in the listing that is intended to aid in the private observation of another’s non-shared space:
+
+- Peepholes, two-way or one-way mirrors, etc.
+
+|
+Account removal
+
+Pro Hosts: Permanent listing removal, refer to Pro Host Guidelines
+|
+Educate both accounts and note accused account
+
+|
+Moderate
+|
+Non-shared spaces
+|
+
+- Intruding into a non-shared space in a way that fails to show appropriate respect for privacy, even if the user believed there was a legitimate reason for entry into the space.
+
+- Ex:
+
+- A Host enters a guest’s unoccupied bedroom in a rooms listing to check if the guest was keeping their room clean.
+
+- A Host brings a property agent to view the interior of an entire place listing during a guest’s reservation.
+
+- A guest knocking on the door of the Host's bedroom and entering without permission to ask how to operate an appliance.
+
+- If someone unintentionally entered the private room while other party is engaged in sexual act/naked actions
+
+|
+First offense:
+
+- Final warning and educate
+
+Second offense:
+
+- For hosts and guests: Account removal
+
+- For Pro Hosts: Permanent listing removal, refer to Pro Host Guidelines
+
+|
+Educate both accounts and note accused account
+
+|
+Personal items
+|
+
+- Accessing the personal items of others in an incidental or non-intrusive manner.
+
+- Ex:
+
+- A Host goes through the pockets of a guest’s laundry in a laundry basket.
+
+- A guest enters the basement of a listing to look at what is stored there even though the space and items are identified by the Host as off-limits to guests.
+
+|
+First offense:
+
+- Final warning and educate
+
+Second offense:
+
+- For hosts and guests: Account removal
+
+- For Pro Hosts: Permanent listing removal, refer to Pro Host Guidelines
+
+|
+Educate both accounts and note accused account
+
+|
+Minor
+|
+Non-shared spaces
+|
+
+- Unintentionally violating the rules set forth in this policy or violating them for innocent reasons.
+
+- The burden is on the accused to demonstrate that they didn’t intend to intrude on someone’s privacy.
+
+- Ex:
+
+- Innocent:
+
+- A Host enters an Entire Place Listing, believing the guests had not yet checked in, to retrieve a personal item they left there.
+
+- Cleaning service enters an Entire Place Listing before the end of the reservation, believing the guests had already checked out.
+
+- Unintentional:
+
+- A Host is mowing the lawn outside of a Listing and through a window incidentally observes a guest changing in a bedroom.
+
+- Guest in a shared listing enters an occupied bathroom and can demonstrate that they were unaware that another guest was in the bathroom.
+
+-
+Guest reported that another guest entered their Airbnb listing using a code. Host apologized that they mistakenly gave the same code to the other Guest. (Enforce on host account)
+
+-
+Guest reported that another guest entered their Airbnb listing. Host informed that they mistakenly allowed early check in for the next Guest. (Enforce on host account)
+
+- Within 1 hour after check-in, written communication shows that check-in was agreed at a specific date and time but the guest checked in earlier.
+
+- Host check-In procedure.
+
+- Any report of the Host arriving at the listing within an hour of check-in to greet the guest, show them the property, or finish preparing the listing.
+
+- Ex: The Host arrives 30 minutes after check-in time to say hello to the guest and show them how to use the finicky appliances.
+
+|
+First, second and third offense: Warn and educate
+
+Fourth offense: Consult Community and Product Policy
+|
+Educate both accounts and note accused account
+
+
+
+=====
+
+
+
+|
+Standard of proof
+|
+Evidence strength
+
+|
+All cases
+|
+
+- The standard of proof is met “more likely than not.”
+
+- This means violation of the policy occurred if the totality of the evidence demonstrates that it is more likely than not that a violation occurred.
+
+- Before deciding if the accused violated this policy, communicate with the parties involved to obtain their version of the facts and ask for any relevant evidence.
+
+- Weigh all information provided, including the user histories of the Host and guest, credibility of statements made by the reporter, witnesses, and the accused, and any available documentary, corroborating, and conflicting evidence.
+
+|
+Met
+|
+
+- Documented proof of violation:
+
+- If a reporter alleges a violation of this policy, review all information and evidence provided by the reporter and determine whether there is clear evidence documenting a violation such as:
+
+- A picture, video, or document establishing the violation.
+
+- Ex: A picture or video depicting the violative behavior or a written admission from the accused (such as the accused admitting to the violation in a message thread with the reporter).
+
+- A credible accusation, denial by the accused, and prior bad conduct by the accused (whether accusations or substantiated policy violation) that is consistent with the current accusation.
+
+- Ex:
+
+- Non-shared space: A Host is accused of staring at a guest while using the bathroom. Though the Host denies this accusation, the Host has been accused of similar conduct before but we determined that there wasn’t enough evidence (in that prior instance) to establish a violation of policy.
+
+- Personal items: A Host is accused of inspecting the luggage of guests, without their consent. Though the Host denies this accusation, the Host has been accused of similar conduct before but we determined that there wasn’t enough evidence (in that prior instance) to establish a violation of policy.
+
+- Testimony from an independent third-party (ex: not a Co-Host or co-traveller of the reporter or accused) corroborating the accusation.
+
+- Ex:
+
+- Non-shared space: A Host is accused of walking into the bathroom when a guest was using it and another guest (that is not a co-traveller) corroborates that this occurred.
+
+- If a Co-Host or co-traveller or other involved party corroborates evidence of a violation, the matter should be considered with the totality of all available evidence in a manner consistent with the guidance in evidence weighs in favor of violation vs insufficient evidence to find a violation section below.
+
+- Even when the reporter provides clear evidence of a violation, contact the accused and request them to provide evidence before we make a final determination.
+
+- If the accused does not reply or cannot provide conclusive evidence establishing that the violation did not occur, determine that the accused violated the policy.
+
+- Evidence weighs in favor of violation vs insufficient evidence to find a violation:
+
+- If there is evidence that seems to document a violation, contact the accused and request that the accused provide information before making a final determination.
+
+- If the accused submits concrete evidence that the alleged violation did not occur, determine that there has been no violation.
+
+- If the accused submits evidence that lowers the likelihood of a violation, consider the totality of the evidence as per the guidance on unintentional and innocent violations.
+
+- When there is no concrete evidence establishing whether or not a violation occurred, weigh the totality of the evidence, by assessing the following (and any other relevant information):
+
+- The nature, consistency and believability of the statements provided by the reporter and the accused.
+
+- The tenure, reviews, message threads, and other relevant account history details of both parties.
+
+- Ex:
+
+- An accused with a good track record (ex: no prior Community and Commercial Policy violations, extensive history and usage of the platform, consistent reviews, healthy message thread communications, and a high rating) indicates a lesser likelihood that they violated the policy.
+
+- An accused with a poor track record (ex: prior Community and Commercial Policy violations, limited history and usage of the platform, inconsistent reviews, and a low rating) indicates a likelihood that they violated the policy.
+
+- Prior CS cases, admin flags, and the user profiles for both parties.
+
+- Past reports against the Host or guest or past reports made by the Host or guest.
+
+- Third party testimony.
+
+- Any additional information that helps corroborate the facts or assess the credibility of the reporter and the accused.
+
+- Additional guidance on unintentional and innocent violations:
+
+- As a general rule, if a cleaning person, repair-person, or other hired help is alleged to have engaged in a physical privacy intrusion, presume that the violation was innocent or unintentional.
+
+- If the accused is a user, the burden is on them to demonstrate that they didn’t intend to intrude on the reporter’s privacy.
+
+- Presume that it was innocent or unintentional if the accused admits they did intrude on someone’s privacy but, (i) they state it was unintentional, incidental, or for innocent reasons; (ii) the explanation from the accused is credible; (iii) the accused does not have a track record of past privacy violations, or accusations or dishonest behavior; and (iv) there is no evidence presented that establishes that it was not innocent or unintentional
+
+- If the accused admits they did intrude on someone’s privacy but they state it was by unintentional, incidental, or for innocent reasons but there is evidence indicating that it may not have been innocent, incidental, or unintentional, we weigh the totality of the evidence as per the above guidance.
+
+- These same principles apply when an accused claims that there was no intrusion because the reservation had ended, it was an emergency situation, or there was consent.
+
+|
+Not met
+|
+
+- Clearly no violation:
+
+- When the reporter alleges conduct that, even when taken as true, does not violate our policy, determine that no violation occurred and don't investigate further.
+
+- Ex:
+
+- Non-shared space: A guest alleges that a Host violated their privacy solely because they were present in a shared kitchen.
+
+- Personal items: A Host alleges that a guest accessed personal items in the kitchen by opening a drawer that the Host previously stated was accessible to guests.
+
+- If a reporter makes a claim that potentially violates our policy but presents no physical evidence or corroborating testimony of the violation, ask the reporter if they have any corroborating evidence.
+
+- If the reporter does not have any corroborating evidence, assess the reason for the reporter not being able to provide physical evidence or corroborating testimony.
+
+- If the reporter is not able to provide a facially valid reason for why they do not have physical evidence or corroborating testimony, the accusation should be investigated.
+
+- However, if the accused credibly denies the allegations, the accusation should not be substantiated (but it should be internally noted in the accused’s account) and should not be considered as a violation.
+
+- Ex:
+
+- A reporter claims that the Host walked into their private room without consent. The accused credibly denies this allegation and the reporter provides no evidence but their accusation. The reporter provides no response when asked to either provide physical evidence or corroborating testimony.
+
+- Personal items: A guest reviews items in a listing that are identified by the Host as off-limits to guests but we can see in the message thread that the Host gave the guest permission to do so.
+
+- If the reporter does provide a facially valid reason for why they do not have physical evidence or corroborating testimony, the matter should be considered as per the evidence weighs in favor of violation vs insufficient evidence to find a violation section above.
+
+- Ex: A reporter claims that the Host walked into their private room without consent. The reporter provides no evidence other than their accusation. When the reporter is asked either to provide physical evidence or corroborating testimony, they explain that they cannot because they were the only other person present.
+
+
+
+=====
+
+>
+|
+Standard of proof
+|
+Evidence strength
+
+|
+All cases
+|
+
+- The standard of proof is met “more likely than not.”
+
+- This means violation of the policy occurred if the totality of the evidence demonstrates that it is more likely than not that a violation occurred.
+
+- Before deciding if the accused violated this policy, communicate with the parties involved to obtain their version of the facts and ask for any relevant evidence.
+
+- Weigh all information provided, including the user histories of the Host and guest, credibility of statements made by the reporter, witnesses, and the accused, and any available documentary, corroborating, and conflicting evidence.
+
+|
+Met
+|
+
+- Documented proof of violation:
+
+- If a reporter alleges a violation of this policy, review all information and evidence provided by the reporter and determine whether there is clear evidence documenting a violation such as:
+
+- A picture, video, or document establishing the violation.
+
+- Ex: A picture or video depicting the violative behavior or a written admission from the accused (such as the accused admitting to the violation in a message thread with the reporter).
+
+- A credible accusation, denial by the accused, and prior bad conduct by the accused (whether accusations or substantiated policy violation) that is consistent with the current accusation.
+
+- Ex:
+
+- Non-shared space: A Host is accused of staring at a guest while using the bathroom. Though the Host denies this accusation, the Host has been accused of similar conduct before but we determined that there wasn’t enough evidence (in that prior instance) to establish a violation of policy.
+
+- Personal items: A Host is accused of inspecting the luggage of guests, without their consent. Though the Host denies this accusation, the Host has been accused of similar conduct before but we determined that there wasn’t enough evidence (in that prior instance) to establish a violation of policy.
+
+- Testimony from an independent third-party (ex: not a Co-Host or co-traveller of the reporter or accused) corroborating the accusation.
+
+- Ex:
+
+- Non-shared space: A Host is accused of walking into the bathroom when a guest was using it and another guest (that is not a co-traveller) corroborates that this occurred.
+
+- If a Co-Host or co-traveller or other involved party corroborates evidence of a violation, the matter should be considered with the totality of all available evidence in a manner consistent with the guidance in evidence weighs in favor of violation vs insufficient evidence to find a violation section below.
+
+- Even when the reporter provides clear evidence of a violation, contact the accused and request them to provide evidence before we make a final determination.
+
+- If the accused does not reply or cannot provide conclusive evidence establishing that the violation did not occur, determine that the accused violated the policy.
+
+- Evidence weighs in favor of violation vs insufficient evidence to find a violation:
+
+- If there is evidence that seems to document a violation, contact the accused and request that the accused provide information before making a final determination.
+
+- If the accused submits concrete evidence that the alleged violation did not occur, determine that there has been no violation.
+
+- If the accused submits evidence that lowers the likelihood of a violation, consider the totality of the evidence as per the guidance on unintentional and innocent violations.
+
+- When there is no concrete evidence establishing whether or not a violation occurred, weigh the totality of the evidence, by assessing the following (and any other relevant information):
+
+- The nature, consistency and believability of the statements provided by the reporter and the accused.
+
+- The tenure, reviews, message threads, and other relevant account history details of both parties.
+
+- Ex:
+
+- An accused with a good track record (ex: no prior Community and Commercial Policy violations, extensive history and usage of the platform, consistent reviews, healthy message thread communications, and a high rating) indicates a lesser likelihood that they violated the policy.
+
+- An accused with a poor track record (ex: prior Community and Commercial Policy violations, limited history and usage of the platform, inconsistent reviews, and a low rating) indicates a likelihood that they violated the policy.
+
+- Prior CS cases, admin flags, and the user profiles for both parties.
+
+- Past reports against the Host or guest or past reports made by the Host or guest.
+
+- Third party testimony.
+
+- Any additional information that helps corroborate the facts or assess the credibility of the reporter and the accused.
+
+- Additional guidance on unintentional and innocent violations:
+
+- As a general rule, if a cleaning person, repair-person, or other hired help is alleged to have engaged in a physical privacy intrusion, presume that the violation was innocent or unintentional.
+
+- If the accused is a user, the burden is on them to demonstrate that they didn’t intend to intrude on the reporter’s privacy.
+
+- Presume that it was innocent or unintentional if the accused admits they did intrude on someone’s privacy but, (i) they state it was unintentional, incidental, or for innocent reasons; (ii) the explanation from the accused is credible; (iii) the accused does not have a track record of past privacy violations, or accusations or dishonest behavior; and (iv) there is no evidence presented that establishes that it was not innocent or unintentional
+
+- If the accused admits they did intrude on someone’s privacy but they state it was by unintentional, incidental, or for innocent reasons but there is evidence indicating that it may not have been innocent, incidental, or unintentional, we weigh the totality of the evidence as per the above guidance.
+
+- These same principles apply when an accused claims that there was no intrusion because the reservation had ended, it was an emergency situation, or there was consent.
+
+|
+Not met
+|
+
+- Clearly no violation:
+
+- When the reporter alleges conduct that, even when taken as true, does not violate our policy, determine that no violation occurred and don't investigate further.
+
+- Ex:
+
+- Non-shared space: A guest alleges that a Host violated their privacy solely because they were present in a shared kitchen.
+
+- Personal items: A Host alleges that a guest accessed personal items in the kitchen by opening a drawer that the Host previously stated was accessible to guests.
+
+- If a reporter makes a claim that potentially violates our policy but presents no physical evidence or corroborating testimony of the violation, ask the reporter if they have any corroborating evidence.
+
+- If the reporter does not have any corroborating evidence, assess the reason for the reporter not being able to provide physical evidence or corroborating testimony.
+
+- If the reporter is not able to provide a facially valid reason for why they do not have physical evidence or corroborating testimony, the accusation should be investigated.
+
+- However, if the accused credibly denies the allegations, the accusation should not be substantiated (but it should be internally noted in the accused’s account) and should not be considered as a violation.
+
+- Ex:
+
+- A reporter claims that the Host walked into their private room without consent. The accused credibly denies this allegation and the reporter provides no evidence but their accusation. The reporter provides no response when asked to either provide physical evidence or corroborating testimony.
+
+- Personal items: A guest reviews items in a listing that are identified by the Host as off-limits to guests but we can see in the message thread that the Host gave the guest permission to do so.
+
+- If the reporter does provide a facially valid reason for why they do not have physical evidence or corroborating testimony, the matter should be considered as per the evidence weighs in favor of violation vs insufficient evidence to find a violation section above.
+
+- Ex: A reporter claims that the Host walked into their private room without consent. The reporter provides no evidence other than their accusation. When the reporter is asked either to provide physical evidence or corroborating testimony, they explain that they cannot because they were the only other person present.
+
+
+
+=====
+
+
+
+- Check if there are any other cases open related to this case:
+
+- Refer to the Nova Case handbook> Case Handling tab > Case ownership and duplicate cases section
+
+- If an appeal has already been submitted and the user was unsuccessful in their appeal, the appeal case will have the Final decision banner attached to it.
+
+- Review user’s repeat appeal for a possible new information and/or change in circumstances
+
+- If information provided qualifies for an appeal, proceed as per normal appeals flow process
+
+- If the final decision to remain unchanged
+
+- Document appeals mapping and information reviewed within the notes
+
+- Apply macro:
+
+- Solve the case
+
+- If the user's account was suspended because they failed to complete the Final warning steps required to reactivate their account
+
+- Move to the Safety tab and follow steps in Final actions - Final warning.
+
+- Check if there is a suspended under investigation flag on the account:
+
+- If there is both a primary suspension and a suspended under investigation for the same incident, redact the suspended under investigation and continue reviewing the appeal of primary removal.
+
+- If there is a tier 4 suspension under investigation which refers to a different incident than the primary flag, proceed to the multiple tier 4 suspension process.
+
+- If there is only a suspended under investigation flag, treat it as a primary removal and proceed with the appeals flow.
+
+- Evaluate the account to see if it is eligible for Appeal under this workflow:
+
+- These are the Safety Primary tier 4 suspension reasons eligible for Appeal:
+
+- Sexual misconduct (sexual assault)
+
+- Security cameras and recording devices
+
+- Violent threats
+
+- Physical assault
+
+- Intimate Partner Violence (Domestic violence)
+
+- Bullying and harassment
+
+- Physical Privacy Intrusion (Privacy violations)
+
+- Sex work
+
+- Trafficking or exploitation (Human trafficking or Child exploitation)
+
+- Vulnerable Populations
+
+- Experience unsafe hosting
+
+- Listing Safety (Unsafe Listings)
+
+- Resource Abuse
+
+- Drugs
+
+- Weapon(s) reported
+
+- Dangerous Animals
+
+- Community Disturbance (Parties and Events)
+
+- If the user is appealing a Listing removal, proceed to the appeals process section of this workflow
+
+- If the user is appealing any primary/secondary combination of the above suspension reasons and do not have any other Tier 4 removals or other Tiers of suspensions:
+
+- Proceed to the Order of operations table for order of reviewing primary and secondary suspensions.
+
+- If the user is appealing a primary physical privacy intrusion violations suspension and they have any other ineligible primary tier 4 suspension on their account:
+
+- Appeal criteria is not met and appeal is denied.
+
+- Proceed to the Appeals criteria not met section and follow the steps.
+
+- If the user is appealing a primary physical privacy intrusion violations ghosting and they have a secondary ineligible ghosting Tier 4 on their account
+
+- Review the secondary ghosting under the policy
+
+- If this secondary ghosting was incorrectly applied, remove secondary ghosting and continue to investigate the eligible Tier 4 ghosting.
+
+- If this secondary ghosting was correctly applied, the entire appeal is denied:
+
+- Proceed to the Appeals criteria not met section and follow the steps.
+
+- If the user is appealing a physical privacy intrusion violations ghosting and an ineligible Tier 4 ghosting, the entire appeal is denied:
+
+- Proceed to the Appeals criteria not met section and follow the steps.
+
+- If the user is appealing a privacy violations suspension (primary or secondary) and they have any other primary suspension (Tier 1, 2 , 3 or X) on their account:
+
+- Appeal criteria is not met and appeal is denied.
+
+- Proceed to the Appeals criteria not met section and follow the steps.
+
+- If the Appeal form submitted is blank:
+
+- Apply macro:
+
+- If there is no reply after 72 hours:
+
+- Apply macro:
+
+- If there is no reply after 24 hours:
+
+- Apply macro:
+
+- Document initial appeals mapping within the notes
+
+- Solve the case
+
+- If the user is unsure what deactivation means or unaware that they have been deactivated:
+
+- For secondary ghosting only: Apply macro:
+
+- If the user responds confused or frustrated about the decision to remove them from the platform, then the appeal process can begin.
+
+- If the user does not respond within 72 hours
+
+- Document initial appeals mapping within the notes
+
+- Solve the case
+
+- For primary or combination of primary and secondary ghosting:
+
+- Apply macro:
+
+- If the user responds confused or frustrated about the decision to remove them from the platform, then the appeal process can begin.
+
+- If the user does not respond within 72 hours
+
+- Document initial appeals mapping within the notes
+
+- Solve the case
+
+
+
+=====
+
+
+
+- For multiple suspensions, there is a limit of three primary suspensions, if a user has four suspensions or more, their appeal criteria is not met and appeal is automatically denied
+
+- Proceed to the Appeals criteria not met section and follow the steps
+
+- Safety contact reasons which can currently be appealed are:
+
+- Sexual misconduct (sexual assault)
+
+- Security cameras and recording devices
+
+- Violent threats
+
+- Physical assault
+
+- Intimate Partner Violence (Domestic violence)
+
+- Bullying and harassment
+
+- Physical Privacy Violence (Privacy violations)
+
+- Sex work
+
+- Trafficking or exploitation (Human trafficking or Child exploitation)
+
+- Vulnerable Populations
+
+- Experience unsafe hosting
+
+- Listing safety (Unsafe Listings)
+
+- Resource Abuse
+
+- Drug policy
+
+- Weapon(s) reported
+
+- Dangerous Animals
+
+- Community Disturbance (Parties and Events)
+
+- If there are multiple tier 4 primary suspensions which can be appealed and TBD:
+
+- Review all the suspensions simultaneously for Inaccurate policy enforcement first
+
+- Determine if allI the suspensions should be reversed after this review
+
+- Apply macro:
+
+- If any of the suspensions remain after that review, refer to each of the violations within the one macro
+
+- Apply macro:
+
+- If the user doesn't respond after 72 hours:
+
+- Apply macro:
+
+- If the user doesn't respond after 24 hours:
+
+- Apply macro:
+
+- Document initial appeals mapping in the case notes
+
+- Solve the case
+
+- After completing a review of the Appeals Criteria under Corrected information and Qualifying circumstances, if any of the suspensions remain, communicate the decision to the user
+
+- Apply macro:
+
+- If all suspensions are redacted per Appeals Criteria, communicate reinstatement to the user
+
+- Go to the Final determination, and apply one of the removal reversed macros under one of the categories which the appeal was successful
+
+- For the other suspension appeals where the appeal(s) were successful too, document the appeal criteria which was met in the case notes
+
+- If each removal was investigated by a Safety Specialist AND each decision to remove was communicated to the user:
+
+- Review all the suspensions simultaneously for Inaccurate policy enforcement first
+
+- If the communicated removal still stands after the Inaccurate policy enforcement review, only request information from the user for the suspension of which they are aware. Do not reference other incidents for which they are suspended
+
+- Apply macro:
+
+- If the user doesn't respond after 72 hours:
+
+- Apply macro:
+
+- If the user doesn't respond after 24 hours:
+
+- Apply macro:
+
+- Document initial appeals mapping in the case notes
+
+- Solve the case
+
+- If the communicated removal does not qualify for appeal after all reviews, communicate appeal criteria is not met:
+
+- Apply macro:
+
+- If only one of the removals was investigated by a Safety Specialist and therefore only one removal notice was communicated to the user:
+
+- If the communicated removal does qualify for appeal after a complete review, but the second/third suspensions which were not initially investigated require a full investigation, transfer the case to Safety
+
+- Apply macro:
+
+- Change contact reason to the suspension reason for the issue that was not initially fully investigated by a Safety Specialist
+
+- Set group: Safety Tier1
+
+- Add notes and complete the transfer flow
+
+- If the user does qualify to be removed per the policy, proceed to the Appeals criteria not met section and follow the steps
+
+- If a user is appealing a primary suspension due to connections with the actual user who was suspended due to weapon(s) reported, review connections to primary suspended user using the policy
+
+
+
+=====
+
+
+The appealing user provides compelling new information which implies specific circumstances that lower our concern for risk in that specific instance or review of the case against upcoming policy updates or launch lowers our concern for risk.
+
+- Resource abuse: Since the initial report, the original reporter has received an account strike or has been permanently removed for Resource abuse, per the Resource abuse policy and all of the following are true:
+
+- The appealing user does not have multiple reports of Safety-related policy violations noted on their account (unless the accused satisfies appeals criteria for those reports).
+
+- Ex: During a phone call with CS, a host says they are nervous about their current guest(s) and the Specialist suggests that they visit the listing to ensure everything is in order.
+
+- Ex: Listing was set up as an entire home via LYS flow, primarily to be rented out whilst the host is away, but the listing description states that the host may use (part of) the listing if they are in town.
+
+- Ex: Host and guest agree to take a reservation offsite, and a physical privacy intrusion violation is reported to have taken place during a timeframe for which there was no corresponding Airbnb reservation.
+
+- The appealing user is a host or a host associated third party responsible for on the ground hospitality (ex: Co Host)
+
+- The appealing user has no past warnings for physical privacy intrusion violations or other Safety incidents
+
+- The space entered was not an occupied bathroom or a locked bedroom
+
+- Entry into the private space did not take place after the Host disclosed their intent to visit/drop off item(s) and the guest explicitly stated that they did not wish the host to enter the listing/private space.
+
+- (If items): The item(s) in question can generally be identified as being useful and relevant to a reservation/hosting ex: furniture, fans, radiators, food, drink, bedding, literature, cleaning equipment, etc.
+
+- (If items): The item(s) in question were not in any way characterized by the guest as causing offense, ex: sex toys, foodstuffs that may not be eaten for religious/dietary preference reasons (unless they are amongst other foodstuffs and the host was unaware of such preferences),
+
+- A (new) guest is confused about what spaces in the listing are accessible to them and goes into an (unlocked) room that was not explicitly marked as being off limits to guests. A review of available resources (listing page, reservation snapshot, house rules, Message Thread, screenshots of offsite communications) indicates that specific instructions against entering this space were not given.
+
+- Ex: A (new) host is unaware of certain guest/host boundaries and stops into the listing to pick up some of their belongings or do some gardening or mow the lawn or conduct a house viewing (with potential buyers/renters). The emphasis of these kinds of physical privacy intrusion violations is that the reason for the visit is to conduct a specific activity which is tied to that specific space, and exposure to other areas of the listing is limited.
+
+- The original report did not include documented proof of violation and
+
+- Connected accounts: The appealing user was removed due to their connection to the accused (ex: the accused was their spouse, roommate, etc.) and the user provides documentation confirming that they have since severed their relationship with the accused.
+
+- Documented incidents of CS giving the appealing user consent to enter a property: CS interactions prove that the appealing user was given explicit consent, or not correctly advised against, entering a listing or private space, despite them displaying their intention to do so.
+
+- Misclassified Listings: The physical privacy intrusion violation was the result of misaligned expectations due to the host’s inaccurate categorisation of their listing. This misclassification must be visible to Airbnb by drawing on resources such as the listing page, listing snapshot, Message Thread, etc.
+
+- Physical privacy intrusion violation took place outside of a formal Airbnb reservation: The physical privacy intrusion violation is alleged to have taken place between an Airbnb host and an Airbnb guest, however, it did not take place during a timeframe for which there was a corresponding reservation. This includes offsite arrangements that were made following a formal Airbnb reservation. Reports must be verifiable by referring to a user’s Nova page, reservation page, Message Thread, screenshots of offline conversations, fraud trace, etc.
+
+- Hospitable intentions: A review of all available information (original report, original testimony, appeal, timeline, and documentation) indicates that the appealing host entered a private space without explicit consent to do so, but for the purpose of checking in to see whether the guest is well catered for and satisfied with their stay or in order to drop off items/additional amenities that may be of use to the guest, but were not not requested by the guest. In order to qualify, the appeal/original report must be characterized in a way where the following must be true:
+
+- Ignorance of Airbnb’s physical privacy intrusion expectations: The appealing user is unaware of Airbnb’s physical privacy intrusion expectations because they may be new to the platform and/or have limited experience of hosting or traveling on Airbnb. Qualifying scenarios covered below:
+
+Note: If the user meets the criteria to qualify for an appeal, the appeal will be assessed against the most up to date policy version (which may have changed since the user was removed).
+
+
+
+=====
+
+
+
+|
+Appeals categorization
+|
+Evidence level
+
+|
+Appeals criteria met
+|
+Appeals criteria not met
+
+|
+Inaccurate policy enforcement
+|
+For edge case scenario or gray areas, consult with Community and Commercial Policy team
+
+|
+If appeals criteria met:
+
+- Apply macro:
+
+- Add note on user profile: User appealed Physical privacy intrusion violation - decision reversed due to inaccurate policy enforcement
+
+- Redact the suspension from the account and/or remove the suspension flag from the listing
+
+- Solve the case
+
+If appeals criteria met, but less severe violation:
+
+- Apply macro: and move to less severe violation for further instructions on amending the macro.
+
+|
+If appeals criteria not met:
+
+- Apply macro:
+
+- Complete notes with reason,
+
+- If user pushes back to removal upheld macro:
+
+- Apply macro: Removal appeals:: Removal appeal pushback
+
+- If the user pushes back for the second time:
+
+- Apply macro: Removal appeals:: Second pushback - Final Decision
+
+- The final decision macro includes a banner beside the case status, indicating that this is the final decision and the decision cannot be reversed at this time.
+
+|
+Corrected information
+|
+For edge case scenario or gray areas, consult with Community and Commercial Policy team
+
+|
+If appeals criteria met:
+
+- Apply macro:
+
+- Add note on user profile: User appealed Physical privacy intrusion violation - decision reversed due to corrected information
+
+- Redact the suspension from the account and/or remove the suspension flag from the listing.
+
+- Solve the case
+
+If appeals criteria met, but less severe violation:
+
+- Apply macro: and move to less severe violation for further instructions on amending the macro
+
+|
+If appeals criteria not met:
+
+- Apply macro:
+
+- Complete notes with reason.
+
+- If user pushes back to removal upheld macro:
+
+- Apply macro:
+
+- If the user pushes back for the second time:
+
+- Apply macro:
+
+- The final decision macro includes a banner beside the case status, indicating that this is the final decision and the decision cannot be reversed at this time.
+
+|
+Qualifying circumstances
+|
+For edge case scenario or gray areas, consult with Community and Commercial Policy team
+
+|
+If after policy review, appeals criteria met:
+
+- Apply macro: Removal appeals:: removal reversed:: qualifying circumstances
+
+- Add note on user profile: User appealed Physical privacy intrusion violation - decision reversed due to qualifying circumstances
+
+- Redact the suspension from the account and/or remove the suspension flag from the listing
+
+- Solve the case
+
+If appeals criteria met, but less severe violation:
+
+- Apply macro: Removal appeals:: removal reversed:: qualifying circumstances and move to less severe violation for further instructions on amending the macro
+
+|
+If appeals criteria not met:
+
+- Apply macro: Removal appeals:: Removal upheld - appeals criteria not met
+
+- Complete notes with reason.
+
+- If user pushes back to removal upheld macro:
+
+- Apply macro:
+
+- If the user pushes back for the second time:
+
+- Apply macro:
+
+- The final decision macro includes a banner beside the case status, indicating that this is the final decision and the decision cannot be reversed at this time.
+
+
+
+=====
+
+
+
+| Change log | Published date
+
+| PN-4177: Removed China-only handling restriction > Safety tab| Srishti | Nov 18, 2026
+
+| TU-19226: Tune up: Set default Translation/Publishing values | Srishti | Oct 30, 2026
+
+| KM-46871: Formatting change for personal items > Definitions > General information tab| Janki | Oct 20, 2026
+
+| PN-4376: Reverted handling to T1 Partner Safety| Janki  | Oct 6, 2026
+
+| PN-4376: This contact reason is now handled by T2 Internal Safety| Janki  | Sep 30, 2026
+
+| TU-16929: Updated transfer headings to align with style guide > Appeals tab | Srishti | Aug 31, 2026
+
+| PN-3129: Pushback changes | Srishti | Jul 10, 2026
+
+| PN-3129: Updated admin note macros| Srishti | Jul 7, 2026
+
+| PN-3129: Updated Case handling pend guidelines| Srishti  | Jul 2, 2026
+
+| PN 3939: Updated the "Community and Commercial Policy" name to "Community and Product Policy"| Srishti | Jun 23, 2026
+
+| KM-46003: Removed the line "If the user has the CN DATA REGULATED user flag or their preferred language is Chinese." > When to transfer to internal > Safety tab | Srishti | Jun 16, 2026
+
+| PN-3352: Deprecated Post Survey section > Safety tab | Srishti | May 20, 2026
+
+| KM-45208: When to request internal review > Removed outdated pointers> Safety | Srishti | Apr 29, 2026
+
+| Safetyhub deprecation| Archived Urgent tab| Janki | Apr 16, 2026
+
+| KM-44104: Communicate section > Investigate section > Added the word "message"> Safety tab | Srishti  | Mar 13, 2026
+
+| PP-33867: Added Long-term reservations > Initial actions section > Added a note > Final actions section > Safety tab | Srishti  | Mar 3, 2026
+
+| Unresponsive usersTTR reduction: Safety tab |Janki | Feb 25, 2026
+
+| OCM-8492: Post launch feedback of pend guidelines > Safety tab| Srishti | Feb 11, 2026
+
+| OCM-7042| Safety tab> Circumvention post launch updated | Srishti | Dec 23, 2025
+
+| OCM-7042: Implementation of revised Connected Accounts and Circumvention policy| Srishti | Dec 19, 2025
+
+| OCM-8492 | Safety tab > Pend guidelines updated |Srishti | Dec 17, 2025
+
+| KM-36843: Added a “Note” Under Safety tab > Final actions section > Note: If the user continues to pushback and you need to apply a final decision | Joyson | Dec 3, 2025
+
+| OCM-7042: Implementation of revised Connected Accounts and Circumvention policy|Janki | Nov 19, 2025
+
+| TS consults safety revamp: Removal of TS approval for tailored pushback macro|Janki | Nov 11, 2025
+
+| KM-43213: Removed safety SLA instructions while contacting the accused| Janki | Oct 9, 2025
+
+| KM-42792:| Changed instructions related to reservation rebooking for internal and partners under Account removal for the accused and Permanent listing removal for Pro Hosts| Snedden Buthello | Sep 30, 2025
+
+| OCM-8332 | Safety tab > Case management guidelines | Updated directions for canceled/deactivated/suspended accounts | Prateek Goyal | Sep 25, 2025
+
+| OCM-6601 | Appeals tab | Revised the "When to Transfer to Payment Compliance" section to reference the "Crystal Cleared: Transfers to Payments Compliance" article, following the merger of the Compliance Referral Form wf into that page | Sarah Miller | Sep 25, 2025
+
+| KM-42766 | Safety tab > Initial actions section | Added note for Connected accounts | Prateek Goyal | Sep 23, 2025
+
+| OCM-8340 | Safety tab > Replaced instances of CBA with Cancel as TSP | Prateek Goyal | Sep 17, 2025
+
+| KM-40445 : Updated Enforcement actions > Violation description under Safety tab and  Boundaries of this workflow under General Information tab | Aug 6, 2025
+
+| KM-36456: Safety tab > When to request Internal review section > added point to add admin notes | Jul 31, 2025
+
+| KM-38542: Updated Physical privacy intrusions article > Safety tab > Enforcement actions > Violation table > Violation severity Minor - Unintentional Ex: added 2 more examples | Jul 18, 2025
+
+| KM-37364: General information tab> Boundaries of this workflow section> revised this bullet point statement "If there is an issue due to inaccurate information provided on location of the listing..." | Jul 16, 2025
+
+| KM-37364: General information tab> Boundaries of this workflow section> added this bullet point statement "If there is an issue due to inaccurate information provided on location of the listing..." | Jul 15, 2025
+
+| KM-36899: Safety tab > No violation table > Emergency Situation row > added "If local law enforcement requires access to the property" | Jul 14, 2025
+
+| KM-41623: Safety tab > Initial action section > Step 7 updated with "for communicating the cancellation" | Jul 10, 2025
+
+
+
+=====
+
+
+
+| Term | Definition
+
+| Life Safety incident | Any situation where we have reason to believe that a human being presents an ongoing risk to the physical safety of another human being in connection with using the Airbnb platform.
+
+| Ongoing Life Safety incident | Any life safety situation that is currently happening, continuing to exist, or with the potential to happen or develop, where Airbnb has an opportunity to influence the outcome.
+
+| Inactive Life Safety incident | Any situation where the risk of life safety is no longer present and there is no indication of future physical harm.
+
+| Pro Host (relevant to Safety service only) |
+A Host must satisfy at least one of the following conditions to qualify as a Pro Host:
+
+- One or more listings connected through property-management software (API)
+
+- One or more listings are traditional hospitality listings (ex: hotel, boutique hotel, nature lodge)
+
+- Examples of Pro Hosts may include property managers, hotels and serviced apartments Hosts, innkeepers, bed and breakfast owners, or realtors with rental properties on the site
+
+- One or more listings are managed by an Airbnb Host Management Company partner
+
+- HMC email domain: the user's email domain is associated with a known HMC partner
+
+- For the full list of HCM email domains, visit the list of HMCs
+
+- Host has 6+ active listings on our platform
+
+| Victim | Individual who was the target of the accused in the reported incident.
+
+| Accused | Individual named by the victim or a reporting party as the perpetrator of the alleged event. Action against the Host or guest account is considered for any accused that is related to an Airbnb listing.
+
+| Consent |
+Giving express permission to another.
+
+| Personal Items |
+Property that is for the exclusive use of their owner. They may either be expressly identified to be for the exclusive use of their owner or commonly understood to be for the exclusive use of their owner. This can include property that is: :
+
+- locked up or stored away from access:
+
+- Sheds/storage facilities
+
+- Closed/taped/sealed boxes
+
+- Personal closets/drawers
+
+- Luggage/purses
+
+- Not commonly assumed to be shared
+
+- Ex:
+
+- Host's perfume in the bathroom
+
+- User's wallet in living room
+
+- Bottles in the liquor cabinet
+
+- private information that can be used to identify, contact, or locate a single person, or expose confidential information related to an individual such as private:
+
+- Personal or Business Financial Details
+
+- Bank account or card information
+
+- Non-public financial statements or records
+
+- Security or PIN codes
+
+- Medical Details
+
+- Medications
+
+- Diagnosis indicative of disease, infection, serious medical condition, or disorder
+
+- Identification numbers or documents
+
+- Government IDs
+
+- Social security number
+
+- Passport number
+
+- Driver’s license number
+
+- Professional licensing information
+
+- Account Security Details
+
+- Login passwords
+
+- Authentication credentials
+
+- Security questions or answers
+
+| Non-shared spaces |
+Spaces where a guest has exclusive use over the space for the duration of a reservation (ex: an Entire Place Listing) or when they are actively using the space (ex: an occupied shared bathroom intended for one guest at a time in a Rooms listing), or a space that a Host has explicitly marked or communicated as off-limits to guests.
+
+Ex:
+
+- The listing does not offer the kitchen as an amenity, meaning the kitchen is not shared.
+
+- The house rules say that the neighbor’s yard is not to be accessed.
+
+
+
+=====
+
+
+
+- If the accused is not the guest or the host account holder, refer to the Connected Accounts with Circumvention risk workflow to take action on the guest or the Host account holder connected to the accused
+
+-
+For Pro Host account removal:
+
+- Refer to the Consulting Community and Product Policy team section
+
+- If the CPP team confirms account or listing removal, notify the account manager before taking any actions, refer to Managed and software connected Pro Hosts with a Safety or a Claims case workflow
+
+-
+Confirm if there is an active or upcoming Homes reservation on the account and take action as per the following table:
+
+-
+If there is an upcoming Services and Experiences reservation:
+
+- Cancel the reservation within the next 72 hours as TSP with a full refund
+
+- Apply cancellation reason: Trust and Safety without Rebooking as per the Nova cancellation reasons workflow
+
+- Suspend accused account:
+
+- If there is a CBA or blocked from making reservation (BFMR) flag on the account:
+
+- Apply suspension: Tier 4: Physical privacy intrusions
+
+- Reactive/proactive: Reactive
+
+- Case/queued review (QR): Case
+
+- ID for case/queued review (WR): Insert case number
+
+- Is this for a reservation, listing or related user?: Homes reservation code
+
+- ID/Code for reservation, listing, or user: Fill in the reservation code
+
+- Add note: "Report of physical privacy intrusion. Ref case#: __INSERT_CASE_NUMBER__"
+
+- Complete suspension by clicking on the Add decision button
+
+- If accused is an EEA Business Host, inform the host of their account deactivation or limitation via email:
+
+- Apply macro:
+
+- Provide the details of action being taken on their account and any other consequences such as canceled reservations
+
+- Once the account removal email is sent, inform the user via messaging (if any communication happened over messaging) to refer to the email sent for further actions
+
+- Apply macro:
+
+- Ensure to close the message thread after you have notified the user to refer to the email sent
+
+- For Non-EEA business Hosts:
+
+- Inform the accused of their account deactivation or limitation via email:
+
+- Apply macro:
+
+- Provide the details of action being taken on their account and any other consequences such as canceled reservations
+
+- Once the account removal email is sent, inform the user via messaging (if any communication happened over messaging) to refer to the email sent for further actions
+
+- Apply macro:
+
+- Ensure to close the message thread after you have notified the user to refer to the email sent
+
+- If the accused responds with pushback and/or questions:
+
+- Refer to the Safety case handling guidelines article > Resolution section
+
+-
+Check the accused’s account for Fraud Trace to identify and take action on duplicate accounts and any  connected users
+
+- Refer to the Connected Accounts with Circumvention risk workflow
+
+- Solve the case
+
+
+
+=====
+
+
+Covered in other policies:
+
+- If a user or third party is reporting surveillance with a recording or electronic device (video or sound), refer to the Security cameras and recording devices workflow
+
+- If there is a report of voyeurism, sexual assault, misconduct or harassment, follow the Sexual assault and misconduct workflow
+
+- If there is a report of stalking, follow the Harassment and threats workflow
+
+- If a user or third party reports an act of physical violence against a community member, follow the Physical violence workflow
+
+- If there is a report of bullying or harassment happening on Airbnb or in person, follow the Harassment and threats workflow
+
+- If there is a report of damage or theft of Host property by a guest, follow the (AirCare) Host Damage Protection requests workflow
+
+- If there is a report of damage or theft of guest property, follow the Damaged or stolen guest property workflow
+
+- If there is a report of a break-in, such as forcible or attempted forcible entry into the listing from the outside to the inside of the listing (ex: attempted or successful robbery or burglary), review under the Listing safety article
+
+- If there is a report of data incidents, follow the Data privacy incident workflow
+
+- If there is a report of a violation of the Host's house rules, follow the Managing host contacts for house rules workflow
+
+- If there is a report of revealing a community member's Personally identifiable information (PII), follow the Harassment and threats workflow
+
+- Unauthorized access on neighbor’s property
+
+- If there is a report of trespassing on a neighboring property to access the listing or an amenity because the listing or amenity cannot be accessed without trespassing on neighboring property, follow the Community disturbanceworkflow
+
+- If there is a reports of guest violating the neighbors property for any other reason, follow the Physical privacy intrusionsworkflow.
+
+- If report is not subject to enforcement action under the Privacy violation policy, and does not meet the criteria for transfer to Safety under a different workflow, then proceed to the Personality conflictsworkflow.
+
+- If someone unintentionally entered the private room while other party is engaged in sexual act/naked actions should be as per Physical privacy intrusions violation severity - moderate
+
+- If there is an issue due to inaccurate information provided on location or access of the listing, for example, the listing description is vague and this results in an entry to a neighbors property, refer to the On Trip Supportarticle.
+
+- Create a case and transfer to Resolutions Team to resolve accuracy of listing issue
+
+
+
+=====
+
+
+The original enforcement action is no longer accurate, either because it was initially mapped incorrectly per the relevant governing policy or due to an update to the governing policy or the creation of a new policy. To be eligible for appeal in this category, one of the following must be true in an assessment of the case as originally handled:
+
+- The issue type and applicable policy were incorrectly identified and the policy in totality was applied in error or is no longer accurate due to a policy update, resulting in enforcement action more severe than for accurate policy
+
+- Ex: The case was handled using the  physical privacy intrusion violations policy and led to removal, but was in actual fact a Security cameras and recording devices violation that would have warranted a final warning.
+
+- Ex: The case was handled using the Sexual assault policy in the absence of a physical privacy intrusion violations policy, and the user in question was removed, despite the current mapping under the correct policy leading to a final warning.
+
+- The violation categorisation was incorrectly applied or is no longer accurate due to a policy update, resulting in enforcement action more severe than for the accurate category.
+
+- Ex: The case was handled as Intruding on private space when in actual fact the appropriate scenario categorisation would have been accessing private space.
+
+- Mitigating factors or contextual business specific areas of consideration were not identified or aggravating factors were incorrectly identified or are no longer accurate due to a policy update, resulting in enforcement action more severe than accurate, current context (i.e. Pro Host specific actions or similar listed in specific policy).
+
+- Ex: The Host entered a private space to evict an overstaying guest, but this mitigating factor was not considered during the original investigation.
+
+- The standard of proof were incorrectly applied or are no longer accurate due to a policy update, resulting in a more severe enforcement action
+
+- Ex: The case was handled as allegation alone - reported witnessed when it actually more closely matched the definition of allegation alone - reporter suspicion.
+
+- The investigation outcome to an enforcement action was incorrectly mapped or is no longer accurate due to a policy update resulting in a more severe enforcement action
+
+- Ex: Per the summary action table, the relevant violation category, contextual factors, and evidence should have mapped to the final warning, strike account(s), but the user was removed instead.
+
+If you determine the user has met the appeals criteria, go to Final determination to take action on their account
+
+If you determine the appeals criteria is not met for Inaccurate policy enforcement, and you require further information to complete your investigation move to the next section - Investigate and communicate
+
+
+=====
+
+
+
+|
+If
+|
+Then
+
+| The reservation is inactive | Contact the accused to continue with the investigation
+
+| The reservation is active and guest has left the listing  |
+
+- Offer the reporter rebooking to another listing if the reporter is a guest
+
+- Refer to the Reservation rebooking for homes article
+
+- Contact the accused to continue with the investigation
+
+|
+Monthly stay active reservation and guest has not left the listing
+
+- Refer to the Monthly stays article
+
+|
+
+- Offer rebooking if the reporter is a guest
+
+- If the reporter wants rebooking support:
+
+- Complete any immediate support actions after the contact
+
+- Refer to the Reservation rebooking for homes article for rebooking and immediate support
+
+- Contact the accused to continue with the investigation
+
+- If the reporter guest or host wants to continue the reservation:
+
+- Inform them that we will need to contact the accused due to the nature of the report
+
+- If they still want to continue with the reservation:
+
+- Proceed to Potential Severity of the report section to determine the next step.
+
+- If the reporter  no longer wants to continue with the reservation
+
+- Re-offer rebooking support:
+
+- Guest reporter, offer Airbnb rebooking first
+
+- Host reporter, offer hotel rebooking up to 3 nights only if there is a physical safety risk
+
+- Refer to the Reservation rebooking for homes  article for rebooking and immediate support
+
+- Contact the accused to continue with the investigation
+
+- If the reporter host wants to cancel the reservation:
+
+- Refer to Airbnb-Initiated Cancellations workflow
+
+| The reservation is active, is not a monthly stay, and the guest is still in the listing |
+
+- If the reporter is a guest:
+
+- Offer rebooking to another listing
+
+- Refer to the Reservation rebooking for homes article for rebooking and immediate support
+
+- For all other reporters:
+
+- Complete any immediate support actions after the contact
+
+- Send a follow-up message
+
+- Apply macro:
+
+- Proceed to Contact the accused section once the reporter has left the listing
+
+
+
+=====
+
+
+
+|
+Violation severity
+|
+Violation type
+|
+Description
+|
+Enforcement action
+
+|
+No violation
+|
+Non-shared spaces
+|
+
+- End of reservation
+
+- Ex: A Host enters the Entire Place Listing after the reservation ends (even if the guests are still present because they didn’t check-out on time).
+
+|
+Educate reporter and notify accused
+
+|
+No violation
+|
+Non-shared spaces
+|
+
+- Emergency situation
+
+- A Host enters an Entire Place Listing because they reasonably believe an emergency requires intervention
+
+- Ex:
+
+- A property on fire or guest requires immediate medical attention or they have strong evidence demonstrating an egregious policy violation by the guest.
+
+- A guest is throwing a party.
+
+- If local law enforcement requires access to the property
+
+|
+Educate reporter and notify accused
+
+|
+No violation
+|
+Non-shared spaces / Accessing personal items
+|
+
+- Consent
+
+- Ex: A user provides credible evidence that they received consent to enter the non-shared space or access the personal items at issue.
+
+|
+Educate reporter and notify accused
+
+| No violation | Non-shared spaces |
+
+- Incidental/innocent observations
+
+- A user incidentally or innocently observes another in a Non-shared space.
+
+- Ex: a user leaves the door of their bedroom open and another user briefly looks into the bedroom or overhears the user’s conversation while walking by the bedroom.
+
+| Educate reporter and notify accused
+
+
+
+=====
+
+
+
+- For a violation to be considered as a second offense, a final warning should have been sent for the same listing to lead to a listing removal
+
+- Check for any upcoming reservations under the concerned listing:
+
+- If the listing type is Service or Experience:
+
+- Cancel the reservation as TSP with full refund
+
+- Apply cancellation reason: Trust and Safety without Rebooking as per the Nova cancellation reasons workflow
+
+-  If the listing type is Homes:
+
+- If the reservation active:
+
+- Refer to Airbnb-Initiated Cancellations workflow to assist guests with rebooking and checkout
+
+- If the reservation upcoming:
+
+- For reservations that begin in the next 7 days:
+
+- Cancel the reservation as TSP with full refund and a rebooking coupon
+
+- If the reservation begins within the next 48 hours, refer to the Reservation rebooking for homes workflow for rebooking assistance
+
+- Refer to the Nova cancellation reasons article for the most appropriate cancellation reason
+
+- Validate if the rebooking coupon was created
+
+- If the rebooking coupon was not created and it should have been created:
+
+- Create a new coupon for the required amount
+
+- Refer to the Expense approvals guidelines article
+
+- For reservations that begin in over 7 days:
+
+- Cancel the reservations as TSP with a full refund
+
+- Refer to the Nova cancellation reasons article for the most appropriate cancellation reason
+
+- Permanently remove the concerned listing and check for duplicate listings:
+
+- Refer to the Connected Accounts with Circumvention risk workflow to identify and take action only on duplicate listings
+
+- On the user’s listing page, click Edit status
+
+-
+In the new window, click Deactivate listing > Yes, deactivate it now
+
+-
+Go to Flags > Admin Flags
+
+- Apply flag: Cannot be activated to listing via the listing admin page with note: "Listing removed for violating the physical privacy intrusions policy. Ref case#: __INSERT_CASE_NUMBER__"
+
+-
+Inform the host of listing removal
+
+- Apply macro:
+
+-
+For Pro Hosts: Inform the account manager of the conclusion of the investigation via email and include CPP team using alias community.policy@airbnb.com
+
+- Solve the case
+
+
+
+=====
+
+
+
+|
+If
+|
+Then
+
+| The potential severity is Minor or No Violation |
+
+- Inform the reporter that we will be closing the case
+
+- Apply macro as applicable
+
+- For Reporter Guest:
+
+- For Reporter Host:
+
+- Take clear admin notes
+
+- If accused account identified
+
+- Apply flag: Note on the accused account with note: “Potential accused for an uninvestigated  Minor or No violation report of Physical Privacy Intrusion. Listing XXX. Ref case#: __INSERT_CASE_NUMBER__”
+
+- Solve the case
+
+- Only reopen the case if additional evidence or escalation occurs
+
+| The potential severity is Severe or Moderate |
+
+- Inform the reporter that we must contact the accused due to the severity of the reported behavior, and reiterate our rebooking assistance offer
+
+- Refer to Airbnb-Initiated Cancellations workflow if the initial mapping of report is Account removal for first offense
+
+- Refer to the Reservation rebooking for homes article for any other mapping
+
+- Apply macro:
+
+- Guest reporter:
+
+- Host reporter:
+
+-
+Set the case to pending as per the Safety case handling guidelines article > Safety Partner tab > Pend guidelines section
+
+- Proceed to the Contact the accused section
+
+| The reporter wants to be rebooked after severity assessment |
+
+- Complete any immediate support actions
+
+- Refer to the Reservation rebooking for homes article for rebooking and immediate support
+
+- Proceed to the Contact the accused section once the reporter is successfully rebooked and has left the listing
+
+
+
+=====
+
+
+
+-
+For services at an Airbnb homes listing, always contact the homes host:
+
+- Apply macro:
+
+-
+If the homes host is asking for specific details of the investigation:
+
+- Apply Macro: Safety:: Services:: Host requests specific details
+
+- Assist with any additional requests or needs reasonably fulfilled by the Safety team. Possible support options include:
+
+- Cancel the reservation as TSP and extract the guest
+
+- Refer to the Nova cancellation reasonsarticle for the most appropriate cancellation reason
+
+- For guidance and criteria on mid-reservation cancellation guidance, refer to the Airbnb-Initiated Cancellationsworkflow
+
+- Cancel the upcoming reservations as TSP, as requested
+
+- Refer to the Nova cancellation reasonsarticle for the most appropriate cancellation reason
+
+Homes:
+
+- For reservations that begin within 48 hours:
+
+- Cancel the reservation as TSP with a full refund and a rebooking coupon
+
+- Validate if the rebooking coupon was created
+
+- If the rebooking coupon was not created and it should have been created:
+
+- Create a new coupon for the required amount
+
+- Refer to the Expense approvals guidelinesarticle
+
+- Collaborate with Resolutions 2 for urgent rebooking using Reservation rebooking for homesworkflow
+
+- Book the Host into an Airbnb or hotel for up to 3 nights ($325 USD/night) as needed
+
+- Ex: They don’t feel safe at the listing post-incident
+
+- For lock change reimbursement requests, refer to the Safety/Claims - Reimbursements for hostsworkflow
+
+Services and experiences:
+
+-
+Cancel the reservation within the next 72 hours as TSP with a full refund
+
+- Apply cancellation reason: Trust and Safety without Rebooking as per the Nova cancellation reasonsworkflow
+
+- Thank them for reporting the incident and helping to keep the community safe
+
+- Advise them you will continue to investigate and take appropriate action
+
+- Confirm you’ll follow up with an email
+
+- Reconfirm their email address for the follow-up email
+
+
+
+=====
+
+
+
+- Say, "Tell me about what happened."
+
+- If the user reported to Airbnb via messaging system/email and has detailed the incident occurrence fully, do not make the user repeat their report. Instead, summarize the reported details and get the reporter to verify and confirm the report details
+
+- Gather and document as much information as you can about the incident and add these to the notes
+
+- Additional helpful questions may include:
+
+- Who was involved:
+
+- Who is accused?
+
+- How are they related to Host / listing / reservation?
+
+- Who witnessed incident (if reporter is not the victim)?
+
+- When did incident happen?
+
+- Did accused notify or ask for consent prior to entering property / accessing space/ accessing belonging? Did victim grant consent?
+
+- Is there any written documentation of communication?
+
+- Where did the incident happen?
+
+- What happened? How did user enter property / gain access to belongings?
+
+- Ex: With key, banging on door, shouldering door, etc.
+
+- How is reporter / victim aware of what happened?
+
+- Ex. Witnessed the incident, were told by the Host, etc.
+
+- Request supporting evidence:
+
+- Does the reporter have any relevant documentation or have any screenshots of out of Airbnb platform conversations, text messages, etc.?
+
+- If so, request a copy
+
+- Never request that a guest re-enter a property that they wish to leave in order to support the investigation
+
+- Has a police report has been filed?
+
+- If yes, ask if they feel comfortable providing the report information for our records
+
+- Name of investigating officer and badge number
+
+- Phone number
+
+- Email
+
+- Name of organization
+
+- Location of organization
+
+- Police report number
+
+- If no, do not ask or tell the reporter to file a police report
+
+- If the survivor asks whether they should file a police report, explain that it is not required by Airbnb and is solely up to them, and it may be of benefit to them in the future
+
+- Ask the reporter for permission to share information about the details of their reporter with the accused party
+
+- Thank them for reporting the incident and helping to keep the community safe
+
+- State you will continue to investigate and take appropriate action and confirm you’ll follow up with an email
+
+- Reconfirm their email address for the follow-up email
+
+
+
+=====
+
+
+
+|
+Are there active or upcoming reservations within the next 72 hours?
+|
+Then
+
+| No | Proceed to the Communication and information gathering section
+
+| Yes |
+
+- For an active reservation or one starting within 24 hours, refer to the Airbnb-Initiated Cancellations workflow to determine whether an active or imminent (starting within 24 hours) reservation needs to be cancelled
+
+- For reservations starting within 24-72 hours on temporarily restricted guest accounts:
+
+- Cancel the reservation(s) as TSP with a full refund
+
+- Apply cancellation reason: Trust and Safety without rebooking as per the Nova cancellation reasons workflow
+
+- For reservations starting within 24-72 hours on temporarily restricted listing:
+
+- Cancel the reservation(s) as TSP with a full refund with a rebooking coupon
+
+- Apply cancellation reason: Trust and Safety with rebooking as per the Nova cancellation reasons workflow
+
+- If the reservation starts within 48 hours:
+
+-
+Assist the impacted guest with rebooking:
+
+- Refer to the Reservation rebooking for homes article
+
+- Proceed to Communication and information gathering section
+
+Regional requirements apply for the guest country of residence when canceling reservations with travel insurance as given below:
+
+- EU or UK: Refer to the Guest travel insurance - EU/UK workflow
+
+- Australia: Refer to the Stay Protection in Australia workflow
+
+- USA: Refer to the Guest travel insurance - USA workflow
+
+- Canada: Refer to the Guest travel insurance - Canada workflow
+
+
+
+=====
+
+
+
+Reasons to transfer:
+
+- If there is a pushback from the user about their data rights
+
+- If the request is related to taxes
+
+- If the appealing user's violation no longer qualifies for removal under the removal reason, but does require review by another team (ex: user was ghosted for sex work, but after reviewing the appeal, the incident falls under Non-discrimination policy needing Regulatory Response review): after completing your appeal review, tell the user that we need to review with another team.
+
+Transfer steps:
+
+- If there is pushback from the user about their data rights:
+
+- Apply contact reason:
+
+- For issues related to accessing, porting, or modifying personal data, select Accessing or downloading your personal data
+
+- For issue related to deleting personal data or a user’s account, select Deleting your personal data from Airbnb
+
+- For data privacy violations, select Reporting a data privacy violation
+
+- Apply macro:
+
+- Set group: Rr General Tier1
+
+- When prompted by the transfer guide, select the region in which the user is located (as per the country of residence listed in their Airbnb profile)
+
+- The guide will recommend the correct Rr Data group based on your selection
+
+- If the request is related to taxes:
+
+- Apply contact reason: Collecting local taxes
+
+- Apply macro:
+
+- Set group: Rr General Tier1
+
+- If the appealing user's violation no longer qualifies for removal under the removal reason but requires review by another team (ex: user was ghosted for sex work, but after reviewing the appeal, the incident falls under Non-discrimination policy needing Regulatory Response review): after completing your appeal review, tell the user that we need to review with another team.
+
+- Apply contact reason: Reporting discrimination
+
+- Apply macro:
+
+- Set group: Rr General Tier1
+
+- Add notes and complete the transfer flow
+
+
+
+=====
+
+
+
+Note: Only provide calls when a final decision determines to reactivate suspended listing or bring the user back to the platform. Calls are not an option during the appeal investigation phase.
+
+- If the user specifically requests a call
+
+- Apply macro:
+
+- Make an outbound call only when the final decision has been given via email, not during the appeals process.
+
+- Only make an outbound call to them if the user is allowed back onto the platform—see Call guide for assistance.
+
+- Calls are not an option during the appeal investigation phase.
+
+- If you require further information to complete your investigation after completing the review for Inaccurate policy enforcement,
+
+- Apply macro:
+
+- If the user doesn't respond after 72 hours:
+
+- Apply macro:
+
+- If the user doesn't respond after 24 hours:
+
+- Apply macro:
+
+- Document initial appeals mapping within the notes
+
+- Solve the case
+
+- Once the additional information is received from the user to complete the appeals process, the SLA for a final decision is 72 hours.
+
+- Apply macro:
+
+- If you know the SLA of 72 hours will not be / has not been met:
+
+- Decide how much extra time the assessment will take.
+
+- Let the user know that there is an updated timeline.
+
+- Apply macro:
+
+- If the user requests a status update and you require more time to come to a final decision:
+
+- Apply macro:
+
+- Based on the information received from the user, does the appeal fall under either of the following two criteria
+
+
+
+=====
+
+
+
+- Introduce yourself, set call expectations and provide a quick overview of the call as per the General introduction section above
+
+- Ex: "Hi __, my name is ____ and I'm with Airbnb. To begin, please be informed this call will be recorded for training and quality purposes and should not take more than 10 minutes of your time. We’re calling because Airbnb received a report of an incident that made someone feel uncomfortable during a reservation. We are calling to learn more about this situation.”
+
+- Gather and document as much information as you can about the incident and add the information to the notes
+
+- Ask open-ended and clarifying questions as needed:
+
+- Are you aware of any incidents that may have been reported to us?
+
+- If accused is aware of an incident, ask clarifying questions:
+
+- Do you provide cleaning services at your listing?
+
+- Do you ever enter your listing during reservations?
+
+- Did you ever go into the bedroom/bathroom/locked room?
+
+- Does anyone else on your side interact with guests/handle the property?
+
+- Did you bring anyone with you to the listing?
+
+- If the accused asks who is the reporter and the reporter did not permit case manager to share the details, inform them that you can not disclose this information:
+
+- Ex: “Due to our privacy policy, we’re unable to disclose the reporter’s name"
+
+- If accused asks what will happen next or if their account access has been affected, do not speculate about the outcome of the case and inform them that the account has been temporarily restricted while the investigation is ongoing
+
+- Ex: “Because the investigation is ongoing, your account access has been temporarily limited. Rest assured, we will conduct a thorough investigation and once complete, we will inform you of the status of your account and any next steps.”
+
+- Thank them for their time and cooperation and inform them a thorough investigation will be conducted
+
+- Confirm you will send a follow-up email after the call
+
+- Reconfirm their email address for the follow-up email
+
+
+
+=====
+
+
+
+If the user issue is Contagious disease, party in listing, or ghosted user:
+
+- If the user has contacted us through phone:
+
+- Place the user on hold and authenticate if possible
+
+- Inform the user about being put on hold
+
+- Sample response: Is it okay if I place you on hold for a few minutes while I consult with my team?
+
+- Create a case on the user’s Nova Case profile, if there is not one already
+
+- Apply relevant contact reason and update the case
+
+- Leave yourself assigned
+
+- Transfer to Safety with the Transfer tool
+
+- Select More actions to open the Transfer tool
+
+- Select Transfer case
+
+- Set group: Select as per the contact reason from above table
+
+- If the Transfer tool suggests that:
+
+- The case is eligible for warm transfer:
+
+- Compile the following information for the Safety Specialist:
+
+- Completion of account authentication
+
+- Case ID and reservation code for review
+
+- What is the user issue?
+
+- Is the guest or Host safe?
+
+- Is the reservation ongoing?
+
+- Add notes
+
+- Information of the call
+
+- Relevant links
+
+- Contact reason
+
+- Answer all questions in the Transfer tool
+
+- Select the Warm Transfer option, when prompted
+
+- Transfer the case to the Safety Specialist and complete the transfer flow
+
+- The case is not eligible for warm transfer:
+
+- The Transfer tool will transfer the case to Safety, per the urgency
+
+- The user issue is not related to Safety:
+
+- Proceed to the relevant workflow
+
+
+
+=====
+
+
+For the accused:
+
+-
+Apply Note flag and add note:
+
+-
+All users: "Accused educated for physical privacy intrusions [Scenario category and evidence type]. Ref case#: __INSERT_CASE_NUMBER__"
+
+-
+Pro Hosts: “Accused educated for physical privacy intrusions[Scenario category and evidence type] for Listing XXX. Ref case#: __INSERT_CASE_NUMBER__"
+
+-
+Apply macro:
+
+-
+Remove flag: BFMR or CBA flag as applicable from the primary and duplicate account or listing after identifying if the user tried to circumvent the temporary suspension
+
+-
+Refer to the Connected Accounts with Circumvention risk workflow
+
+-
+Solve the case
+
+For the reporter:
+
+-
+Apply macro:
+
+-
+Solve the case
+
+
+
+=====
+
+>Educate both accounts and note accused account
+
+|
+Minor
+|
+Non-shared spaces
+|
+
+- Unintentionally violating the rules set forth in this policy or violating them for innocent reasons.
+
+- The burden is on the accused to demonstrate that they didn’t intend to intrude on someone’s privacy.
+
+- Ex:
+
+- Innocent:
+
+- A Host enters an Entire Place Listing, believing the guests had not yet checked in, to retrieve a personal item they left there.
+
+- Cleaning service enters an Entire Place Listing before the end of the reservation, believing the guests had already checked out.
+
+- Unintentional:
+
+- A Host is mowing the lawn outside of a Listing and through a window incidentally observes a guest changing in a bedroom.
+
+- Guest in a shared listing enters an occupied bathroom and can demonstrate that they were unaware that another guest was in the bathroom.
+
+-
+Guest reported that another guest entered their Airbnb listing using a code. Host apologized that they mistakenly gave the same code to the other Guest. (Enforce on host account)
+
+-
+Guest reported that another guest entered their Airbnb listing. Host informed that they mistakenly allowed early check in for the next Guest. (Enforce on host account)
+
+- Within 1 hour after check-in, written communication shows that check-in was agreed at a specific date and time but the guest checked in earlier.
+
+- Host check-In procedure.
+
+- Any report of the Host arriving at the listing within an hour of check-in to greet the guest, show them the property, or finish preparing the listing.
+
+- Ex: The Host arrives 30 minutes after check-in time to say hello to the guest and show them how to use the finicky appliances.
+
+|
+First, second and third offense:
+
+=====
+
+
+Information has surfaced that changes the enforcement outcome under the Policy (i.e., had this information been provided during the original investigation, the outcome would have been different).
+
+- To be eligible for appeal in this category, at least one of the following must be true:
+
+- It releases the appealing user from responsibility and/or confirms the absence of a violation.
+
+- Ex: The appealing user provides a screenshot of their conversation with the reporter which shows that explicit consent to enter a private space was given.
+
+- Ex: An appealing host provides security cameras and recording devices footage which shows their cleaner entering the listing at the time of the incident, thereby releasing the appealing user from responsibility.
+
+- Ex: An appealing Host is able to provide copies of flight cases and reservation itineraries confirming that they were out of the country at the time of the incident and therefore relieved of responsibility..
+
+- It confirms a less severe violation categorisation.
+
+- Ex: An appealing guest submits a screenshot of an offsite conversation in which the Host states that they were going to be at work all day, at which point the guest entered the Host's bedroom to get an extra cushion. The scenario categorisation is reduced from intruding on private space to accessing private space.
+
+- It confirms the presence of mitigating or business-specific contextual factors.
+
+- Ex: The Host is able to provide a police report which corroborates their statement that they entered the listing in response to police intervention.
+
+- Additional documentation is provided that falls into the proof that violation did not occur or additional facts suggest violation did not occur evidence strength categories per the burden of proof section of the governing policy where any of the following are true:
+
+
+
+=====
+
+
+
+|
+Status
+|
+Accused guest
+|
+Accused host
+
+| Active | Refer to the Airbnb-Initiated Cancellations workflow |
+
+- If you determine a reservation refund should be processed to the guest and was not previously processed:
+
+- Process any relevant refunds after completing the safety issue investigation, as per the Safety refund and payout guidelines for reservations workflow
+
+| Upcoming | Cancel all reservations as TSP with full refund |
+
+- For reservations that begin in the next 7 days:
+
+- Cancel the reservation as TSP with full refund and a rebooking coupon
+
+- If the reservation begins within the next 48 hours, refer to the Reservation rebooking for homes workflow for rebooking assistance
+
+- Refer to the Nova cancellation reasons article for the most appropriate cancellation reason
+
+- Validate if the rebooking coupon was created
+
+- If the rebooking coupon was not created and it should have been created:
+
+- Create a new coupon for the required amount
+
+- Refer to the Expense approvals guidelines article
+
+- For reservations that begin in more than 7 days:
+
+- Cancel the reservations as TSP with a full refund
+
+- Refer to the Nova cancellation reasons article for the most appropriate cancellation reason
+
+
+
+=====
+
+
+
+- For reservations with connected smart lock and an imminent safety issue:
+
+- If the primary guest, who is either the reporter or survivor, has a reservation page with a Smart lock tag and needs urgent rebooking:
+
+- Refer to the Reservation rebooking for homesworkflow for urgent rebooking
+
+- If you don't receive a response from the reporter throughout your entire investigation, skip these steps
+
+- If you determine a reservation refund or payout should be processed and was not previously processed:
+
+-
+For partners: Issue a refund to the reporter as per the Safety refund and payout guidelines for reservations workflow
+
+-
+If the refund amount exceeds your threshold, request approval from Lead
+
+- For Internal: Issue a reservation refund to the reporter as per your threshold level
+
+- Process any relevant refunds or payouts to all parties, as per the Safety refund and payout guidelines for reservations workflow
+
+- Educate the reporter on the refund timeline as per the Refund and reimbursement inquiries workflow
+
+- Solve the case
+
+-
+If a refund has already been issued or no refund is required:
+
+- Apply macro:
+
+- Solve the case
+
+- If a user reopens the case to push back on the final decision:
+
+- Apply macro:
+
+- Refer to Safety case handling guidelines workflow > Safety Partner tab > Resolution section if the user continues to push back
+
+- Solve the case
+
+
+
+=====
+
+
+
+- Reassure them we have suspended the accused’s account while we conduct an investigation
+
+- If the guest has more than 2 nights left for the reservation, depending on the guest’s preferred method of resolution:
+
+- Refund the reservation or;
+
+- Assist in reimbursing for a hotel stay (up to $325 USD/night for 3 nights, as needed) and offer Airbnb rebooking for the remaining nights (create a case for a Safety rebooking specialist using Reservation rebooking for homes )
+
+- If there's more than one guest in the listing, assist all affected parties as needed
+
+- Consider the details of the case when determining any other loss amounts.
+
+- Ex:
+
+- Your payout approval limit
+
+- What does the user want
+
+- Any potential media or legal risk
+
+- Violation type (Common Area, Zero Tolerance)
+
+- Process any relevant refunds after completing safety issue investigation, per the Safety refund and payout guidelines for reservations
+
+- Ex: "We understand your situation and as your safety is our priority, we would like to offer you a Hotel reimbursement of ___ nights at up to USD$325/night (and if applicable - an Airbnb rebooking for the remaining nights of this reservation(. Rest assured, an experience rebooking specialist will be reaching out to you for further rebooking assistance. Kindly retain a copy of the hotel invoice and send it to us in a direct reply to the email I will be sending you shortly after this call; which will also detail the summary of this call."
+
+
+
+=====
+
+
+
+-
+Apply flag: Strike with the note:
+
+-
+All users: "Final Warning - User educated for physical privacy intrusions [Scenario category and evidence type]. Ref case#: __INSERT_CASE_NUMBER__"
+
+-
+Pro Hosts: "Final Warning - User educated for physical privacy intrusions [Scenario category and evidence type] for Listing XXXX. Ref case#: __INSERT_CASE_NUMBER__"
+
+-
+Apply macro:
+
+-
+Remove flag: BFMR or CBA flag as applicable from the primary and duplicate account or listing after identifying if the user tried to circumvent the temporary suspension
+
+-
+Refer to the Connected Accounts with Circumvention risk workflow
+
+- Solve the case
+
+
+
+=====
+
+
+
+Select the accused user type below:
+
+If guest:
+
+- Suspend the account:
+
+- Apply flag: Blocked from making reservations (BFMR) flag
+
+- This allows you to communicate with the user via messaging
+
+- Add note: "Ongoing Safety investigation. Ref: __INSERT_CASE_LINK__"
+
+If any type of Host or non-account holder affiliated with the listing or Third party:
+
+- Type of host: Homes, Service or Experience Host or a Pro Host
+
+- Non-account holder affiliated with the listing: Person involved in operating, supporting, or providing services for a listing who is not the account holder.
+
+- Includes, but is not limited to:
+
+- Assistants
+
+- Building managers
+
+- Staff or team members
+
+- Service providers
+
+- Anyone participating in or supporting a reservation (home, service, or experience)
+
+- Third party: Neighbor or Non-Airbnb guest
+
+Deactivate the listing:
+
+- From the listing page, go to the Overview tab
+
+- Choose Edit
+
+- Select Deactivate listing > Yes, deactivate it now
+
+- Go to Flags > Admin Flags
+
+- Add CBA flag with note: "Ongoing Safety investigation. Ref. case: __INSERT_CASE_NUMBER__"
+
+
+
+=====
+
+
+
+-
+Apply flag: Note with the note:
+
+-
+All users: "Accused is warned and educated for physical privacy intrusion [Scenario category and evidence type]. Ref case#: __INSERT_CASE_NUMBER__"
+
+-
+Pro Hosts: “Accused is warned and educated for physical privacy intrusion [Scenario category and evidence type] for Listing XXX. Ref case#: __INSERT_CASE_NUMBER__"
+
+-
+Apply macro:
+
+-
+Remove flag: BFMR or CBA flag as applicable from the primary and duplicate account or listing after identifying if the user tried to circumvent the temporary suspension
+
+-
+Refer to the Connected Accounts with Circumvention risk workflow
+
+-
+For Pro Hosts: Inform the account manager of the conclusion of the investigation
+
+- Solve the case
+
+
+
+=====
+
+
+
+|
+If
+|
+Then
+
+| The call was successful |
+
+- Gather the details of the report and identify immediate support needs
+
+- If the reporter wants to drop the case:
+
+- Apply macro:
+
+- Continue the investigation
+
+- Delay contacting the accused until after the guest checks out
+
+- Do not contact the reporter again unless they request a follow up
+
+- Solve the case after completing the investigation
+
+- If the reporter wants to proceed with the case:
+
+- Proceed to time remaining until the reservation checkout section to determine next steps
+
+| The call failed or the reporter requests a callback |
+
+- Apply macro:
+
+- If they respond by specifying a preferred communication method, contact them through that method
+
+- Set the case to pending as per the Safety case handling guidelines article > Safety Partner tab > Pend guidelines section
+
+
+
+=====
+
+
+
+- The request is related to an outstanding payout.
+
+- The request is related to an ongoing investigation
+
+- Update the ongoing investigation case that'll remain open with any additional info from the appeals case, and solve the appeals case that's not needed
+
+- Appeals that require full sexual misconduct investigation due to users being unresponsive to the original specialist.
+
+- A legitimate legal or media threat is made due to incident reports.
+
+- Update the notes with the reason for transfer
+
+- Apply macro:
+
+- Change Contact reason: Safety, discrimination, and violations reports > Report a personal safety or privacy issue > Sexual misconduct
+
+- Set group: Safety Tier1
+
+- Complete the transfer flow
+
+- The user is currently suspended and is making violent threats against Airbnb or an Airbnb office (as defined in the  article)
+
+- Update the note with the reason for transfer
+
+- Apply macro:
+
+- Change Contact reason: Safety, discrimination, and violations reports > Report a personal safety or privacy issue > Violent threats
+
+- Set group: Safety Tier1
+
+- Complete the transfer flow
+
+
+
+=====
+
+
+
+If the user issue is not Contagious disease, party in listing, or ghosted user
+
+- Authenticate the user, if possible
+
+- Place the user on hold while consulting with Safety
+
+- Inform the user about being put on hold
+
+- Sample response: "Is it okay if I place you on hold for a few minutes while I consult with my team?"
+
+- Start a warm transfer to consult with a Safety Specialist
+
+- Create a case on the user’s Nova Case profile, if there isn't one already
+
+- Compile the following information for the Safety Specialist:
+
+- Completion of account authentication
+
+- Case ID and reservation code for review
+
+- What is the user issue?
+
+- Is the guest or Host safe?
+
+- Is the reservation ongoing?
+
+- After the consultation, retrieve the call or complete the transfer to Safety
+
+- Transfer the case to the Safety Specialist
+
+- Select More actions to open the Transfer tool > Transfer case > I need to transfer to a specific person
+
+- Add notes
+
+- Information of the call
+
+- Relevant links
+
+- Contact reason
+
+- Complete the transfer flow
+
+- If warm transfer fails:
+
+- Proceed to the Warm transfer not available section below
+
+
+
+=====
+
+
+
+|
+If
+|
+Then
+
+| The case is a minor or moderate violation |
+
+- Don't restrict the account yet
+
+- Proceed to the Communication and information gathering section
+
+| The case is a severe violation report without evidence |
+
+- Proceed to the Communication and information gathering section
+
+- Note: The accused account will become eligible for temporary restriction whenever the reporter provides supporting evidence
+
+| The case is a severe violation with evidence | Continue to Apply a temporary restriction section
+
+
+
+=====
+
+
+
+|
+If
+|
+Then
+
+| The call was successful | Apply macro:
+
+| The call failed or the user is unresponsive to messages |
+
+- If the user's preferred method of communication is call and you are messaging the reporter:
+
+- Apply macro:  (alter the macro to include all questions or details needed in order to map the report)
+
+- If the user's preferred method of communication is messaging or emails:
+
+- Apply macro:
+
+- Set the case to pending as per the Safety case handling guidelines article > Safety Partner tab > Pend guidelines section
+
+| The user responded with partial or no information |
+
+- Apply macro: (alter the macro to include all questions or details needed in order to map the report)
+
+
+
+=====
+
+
+
+|
+Order of operations
+
+|
+Eligible for appeal, secondary suspension only
+|
+Review account under  policy
+
+|
+Multiple eligible for appeal, primary tier 4 suspensions
+|
+Review all removals under all three Appeal Criteria
+
+|
+Eligible for appeal primary tier 4 suspension only
+|
+Review removal under all three Appeal Criteria (Inaccurate policy enforcement, Corrected Information, Qualifying circumstances)
+
+|
+Eligible for appeal primary tier 4 suspension and secondary suspension
+|
+Review primary removal under all three Appeal Criteria and if any are successful, THEN review secondary suspension under  policy
+
+
+
+=====
+
+
+For the accused:
+
+-
+Apply macro:
+
+-
+Remove flag: BFMR or CBA flag as applicable from the primary and duplicate account or listing after identifying if the user tried to circumvent the temporary suspension
+
+-
+Refer to the Connected Accounts with Circumvention risk workflow
+
+For the reporter:
+
+-
+Apply macro:
+
+-
+Solve the case
+
+
+
+=====
+
+
+
+|
+If
+|
+Then
+
+| The accused responds to the follow-up and the contact is successful | Apply macro:
+
+| The accused does not respond, or the follow-up contact is not successful |
+
+- Apply macro:
+
+- Set the case to pending as per the Safety case handling guidelines article > Safety Partner tab > Pend guidelines section
+
+| The accused does not respond within the 24-hour timeline |
+
+- Proceed to investigate the report with information currently available
+
+- If the accused is a Managed Pro Host Account or Friendly Building Host:
+
+- Refer to the Managed and software connected Pro Hosts with a Safety or a Claims case workflow
+
+- Solve the case
+
+
+
+=====
+
+
+
+- For Pro Host enforcement, actions are taken at a listing level not account level
+
+- For a violation to be considered as a second offense, a final warning should have been sent for the same listing to lead to a listing removal
+
+- If the final action maps to permanent listing removal and cure & confirm:
+
+- Notify the account manager over email and include CPP team using alias community.policy@airbnb.com
+
+- If a Pro-Host violates the policy and the violation consequence is account removal:
+
+- Confirm with the Community and Product Policy team and notify the account manager before taking any action, refer to the Consult Community and Product Policy section of the workflow
+
+- Remove the listing and not the account unless the Pro Host’s conduct is malicious or egregious
+
+- Refer to theManaged and software connected Pro Hosts with a Safety or a Claims case
+
+
+
+=====
+
+
+
+If the user is only secondary suspended：
+
+- Review connections to primary suspended user with the policy
+
+- If the appealing user does not qualify to be removed per policy, the secondary suspension should be removed. Go to the Final determination and follow the instructions under Removal reversed - Qualifying circumstances.
+
+-
+If the appealing user does qualify to be removed per policy, proceed to the Appeals criteria not met section and follow the steps. (Do not send the Account removal macro in the Connected accounts workflow as well)
+
+
+
+=====
+
+
+When to transfer:
+
+- Transfer to the Tier 2 Internal Safety team immediately if any of the following are true at any point in the case:
+
+- Any safety issues that occurred during a service or experience should be urgently transferred
+
+- The case is an Emergency in Progress (EIP) or Life Safety incident should be urgently transferred
+
+- The case includes another safety issue you're not trained to handle.
+
+- Refer to Transfers to Safety workflow
+
+- The person is a Whiteglove user
+
+- Legitimate legal or media risk due to a reported incident
+
+- Refer to the Legal or media threat or contact workflow
+
+- If the case was transferred to Safety by the Premium Support team:
+
+- Premium support may keep a case open on their end for observation and other support.
+
+- Do not close the open Premium Support case as duplicate.
+
+How to transfer:
+
+
+
+=====
+
+
+
+|
+If
+|
+Then
+
+| Initial outreach | Contact the user according to the SLAs defined in the Safety case handling guidelines article
+
+| Authentication | Refer to the Account authentication article.
+
+| Language barrier |
+
+- Refer to the Language interpreter service article.
+
+| Case transfer | Refer to the Safety transfers: Hand off and case watcharticle if a case requires immediate attention at the end of your shift or meets transfer criteria during communication.
+
+| Call procedures | Follow the Inbound and outbound calls (Nova Case) article for call authentication and communication best practices.
+
+
+
+=====
+
+
+
+|
+If
+|
+Then
+
+|
+The reporter remains unresponsive to the additional contact attempt, or again responds with no information or incomplete information,
+
+AND enough information is available to map a violation
+|
+
+- Apply macro:
+
+- Proceed to actioning accused based on the information provided
+
+|
+The reporter remains unresponsive to the additional contact attempt, or again responds with no information or incomplete information,
+
+AND enough information is not available to map a violation
+|
+
+- Apply macro:
+
+- Solve the case
+
+
+
+=====
+
+
+
+- During the call, if the user indicates there is an emergency, refer to the Emergency in progress workflow
+
+- During the call, look out for signs of acute stress
+
+- Ex:
+
+- Disbelief or denial of events
+
+- Reports sadness, frustration, helplessness, or numbness
+
+- Expressions of fear
+
+- Anger and irritability
+
+- Difficulty concentrating and making decisions or confusion
+
+- Headaches, back pains, and stomach problems
+
+- Accelerated breathing pattern or inability to catch one’s breath
+
+- If signs of acute stress are present, ask if the user would prefer:
+
+- To take a break:
+
+- If they would like a break, offer to sit on hold for a few minutes
+
+- A call back later:
+
+- Set a date or indicate you’ll send your contact information and reschedule via email
+
+- To email their account of the incident instead
+
+- To have a friend or loved one speak with you on their behalf
+
+
+
+=====
+
+>Educate both accounts and note accused account
+
+|
+Personal items
+|
+
+- Accessing the personal items of others by circumventing security measures or engaging in conduct that demonstrates a clear disregard for the privacy of another.
+
+-
+Circumventing security measures
+
+- Ex: A guest picks the lock to a cabinet holding financial records or a Host obtains the passcode to a guest’s phone and unlocks it.
+
+- Clear disregard
+
+- Ex: A guest steals a Host’s prescription medication from a Host’s locked bathroom cabinet.
+
+- Report of an object in the listing that is intended to aid in the private observation of another’s non-shared space:
+
+- Peepholes, two-way or one-way mirrors, etc.
+
+- Report of an object in the listing that is intended to aid in the private observation of another’s non-shared space:
+
+- Peepholes, two-way or one-way mirrors, etc.
+
+|
+
+
+=====
+
+
+
+- Do not contact the accused until after the reporter has been reached and is in a safe place (ex: reporter has safely checked out of the listing).
+
+-
+Monthly stay guidelines may differ. Refer to Time remaining until reservation checkout section
+
+- Do not share specific details about the report, information about who made the report, or what reservation the report is associated with unless reporter provided case manager permission to do so.
+
+- If the accused does not provide information, or after the accused has provided testimony:
+
+- Thank the accused for their time and for sharing details about the incident.
+
+- Inform the accused that you will follow up the call with an email, and that you will let them know when you have additional information about our next steps.
+
+
+
+=====
+
+
+
+- If the user is: Suspended Tier X: Compliance
+
+- Update the notes with the reason for transfer
+
+- Set group: Compliance
+
+- Remove all case tags related to any Tier other than Compliance. Ex: T2, T3, T4 tags, any tags referring to Safety, Regulatory Response, or any other area apart from Compliance. Remove any ‘zephyr’ tags or ‘mass action’ tags.
+
+- Add case tags: tx_compliance_nr_ghost and tx_compliance
+
+- Complete the transfer flow
+
+- If during the review of the case, you identify any transactions processed by Airbnb which appear to be suspicious or where no legitimate booking reason exists:
+
+-
+Select the Financial Crimes option in the Compliance Referral Form
+
+- As needed, refer to the Transfers to Payments Compliance page
+
+
+
+=====
+
+
+
+- Use the language "we" rather than “I” during the call
+
+- Listen to the user however there is no need to substantiate or provide additional information
+
+- Don’t allow the call to continue longer than 10 minutes
+
+- "After a thorough review of your appeal and the information you provided, we’ve approved your request to rejoin the Airbnb community."
+
+- If the user is a Host: "Your listings on your account have been automatically reactivated."
+
+- If the user requests more information about the initial accusation: “We understand you are frustrated however we are unable to provide you with any more information."
+
+- If the user is unhappy with compensation given: "We are unable to offer any further reimbursement other than what was previously reimbursed to you. These bookings were canceled based on the information we had at the given time and were taken for the safety of our community."
+
+- Thank the user for speaking with you
+
+
+
+=====
+
+
+Important:
+
+- For appeals cases, choose the Contact reason: Privacy violation
+
+- Only Specialists who are trained to work appeals cases for physical privacy intrusion violations should use this workflow
+
+- If you receive an appeal that comes from SOS, handle the case as workflow states below
+
+Note:
+
+Check if the user has an EEA host tag on their account and mentions P2B or asking about their rights:
+
+- Apply macro:
+
+- Solve the case
+
+If a user contacts CS to exercise any of the following rights:
+
+- Account or data deletion request
+
+- Data access request
+
+- Data portability request
+
+- Direct them to the Help Center article: I'm an Airbnb user, how do I exercise my data subject rights?
+
+
+
+=====
+
+
+
+|
+Role
+|
+Contact timing
+
+| Reporter | Always contact first
+
+| Accused (active reservation) | After the reporter checks out (or service or experience ends) and confirms they are safe
+
+| Accused (inactive reservation) | After the reservation checkout date, or the service or experience ends
+
+Privacy boundaries
+
+If the accused asks who reported them, confirm we don't share information about the reporting party.
+
+- Do not share:
+
+- The reporter's name or contact info
+
+- Identifying details beyond the reservation tied to the report
+
+- The reporter’s testimony beyond what's needed to describe the allegation
+
+
+
+=====
+
+
+
+|
+If
+|
+Then
+
+|
+Accused account is:
+
+- canceled
+
+- deactivated
+
+- shows deleted contact information
+
+- has a SENSITIVE – DO NOT CONTACT flag, or
+
+- is removed with a primary or secondary suspension and has no active or upcoming reservations
+
+|
+Do not contact or engage
+
+Exception: Tier 4 under investigation suspensions contact is allowed
+
+| Account is reactivated or suspension is lifted mid-investigation | Resume communication and follow the workflow
+
+| Investigation is concluded | Apply final actions (Ghosting suspension, Strike, Note flag) and update notes
+
+
+
+=====
+
+
+When to consult:
+
+- Fourth offence for shared or non-shared spaces that leads to a minor violation.
+
+- If host is a Pro Host and the enforcement maps to account removal.
+
+How to consult:
+
+- Consult with a Team Lead (TL) or Team Coordinator (TC) before requesting a consultation with the Community and Product Policy
+
+- Follow the Consulting the Community and Product Policy team workflow
+
+- Community and Product Policy’s SLA is 48 business hours
+
+- CPP team works Monday–Friday and therefore any consults submitted over the weekend, company holidays, different time zones may be subject to delays
+
+- Paste the consultation results and CPP's recommendation in the case notes including the screenshot of your consult or question
+
+- Resolve your case using CPP’s recommendation and guidance
+
+
+
+=====
+
+
+
+- Introduce yourself and state the following:
+
+- Your name
+
+- Your department
+
+- That you are aware of the situation and you are here to help
+
+- Call will be recorded for quality and/or training purposes
+
+- Ex: "Hi __, my name is ____ from the Safety team in Airbnb. To begin, please be informed, this call will be recorded for training and quality purposes. We are aware of the report you’ve made to Airbnb and we’re calling to gain a better understanding of the current situation for us to assist you best.”
+
+- Set call expectations and provide a quick overview of the call:
+
+- You’ll ask questions to gain a better understanding of what happened so we can take appropriate action
+
+- If they are uncomfortable at any time, you can stop or take a break
+
+- The call shouldn’t take longer than 10 minutes
+
+
+
+=====
+
+
+
+For the accused:
+
+- Apply Note flag and add note:
+
+- All users:  "Accused educated for physical privacy intrusions [Scenario category and evidence type]. If another report is received related to physical privacy intrusions, transfer the case to Safety as urgent and reference this flag. Ref case#: __INSERT_CASE_NUMBER__"
+
+- Pro Hosts: “Accused educated for physical privacy intrusions[Scenario category and evidence type] for Listing XXX. If another report is received related to physical privacy intrusions transfer the case to Safety as urgent and reference this flag. Ref case#: __INSERT_CASE_NUMBER__"
+
+- Apply macro:
+
+- Redact: Blocked from making reservations (or CBA flag from the listing, if applicable)
+
+- Solve the case
+
+
+
+=====
+
+
+
+|
+If
+|
+Then
+
+| Law enforcement is mentioned |
+Request a copy of the police report with personal data removed.
+
+- Refer to article for more information about personal data
+
+| Law enforcement wants to contact Airbnb | Share the Law Enforcement Portal link
+
+| The reporter wants to block another user | Refer to Reporting or blocking users article
+
+| The reporter wants a review removed or blocked | Refer to Assessing a review removal request article
+
+
+
+=====
+
+
+When to transfer:
+
+- If any of the following are true:
+
+- A bodily injury occurred at the reservation, including a common area, during a stay.
+
+- A third party's property was damaged or stolen during a stay.
+
+- If the listing is in Washington state, proceed to the Generali path instead.
+
+- Property loss, damage, or additional cleaning requirement is reported by the host during an ongoing investigation
+
+- For Washington State, apply macro:
+
+- For the other regions, apply macro:
+
+How to transfer:
+
+For appropriate transfer contact reason and macro, refer to the Transfers to Claims workflow > Safety tab
+
+
+=====
+
+
+
+- Account holder is a newsworthy figure:
+
+- For our purposes, all people who yield Google News search results are newsworthy figures
+
+- Threatened or known publication of negative information to media outlets or social media where the claimant represents a credible visibility risk. This includes but is not limited to:
+
+- Significant social media presence (i.e. 10k+ followers)
+
+- Regulatory complaint: Any contact made by a public authority or government agency (i.e. form submission, legal complaint, etc.)
+
+- Confirmed media or legal involvement (i.e. already published in the news or if we receive an attorney’s letter)
+
+- Threatened litigation: the claimant is represented by an attorney who indicates a formal complaint will be filed in relation to the case
+
+
+
+=====
+
+>
+Moderate
+|
+Non-shared spaces
+|
+
+- Intruding into a non-shared space in a way that fails to show appropriate respect for privacy, even if the user believed there was a legitimate reason for entry into the space.
+
+- Ex:
+
+- A Host enters a guest’s unoccupied bedroom in a rooms listing to check if the guest was keeping their room clean.
+
+- A Host brings a property agent to view the interior of an entire place listing during a guest’s reservation.
+
+- A guest knocking on the door of the Host's bedroom and entering without permission to ask how to operate an appliance.
+
+- If someone unintentionally entered the private room while other party is engaged in sexual act/naked actions
+
+=====
+
+
+Before you determine the final outcome, review:
+
+- Account history, admin flags, and consequences for both parties
+
+- Prior cases involving either party, including cases either party filed
+
+- Account age and past platform usage
+
+- Public and private review feedback
+
+- Case evidence, such as photos, videos, recordings, device images, or documents. Use a Google search and EXIF data to confirm the evidence is real, not taken from the internet, and that the timestamp matches the report.
+
+- A law enforcement report, if one exists
+
+- Message threads between the parties
+
+- Third-party testimony
+
+- Statements from the victim (if different from the reporter), in addition to the reporter, the accused, and witnesses
+
+
+
+=====
+
+
+
+- For inaccurate policy enforcement: If a reinstated user is a Host seeking compensation for the loss of booking income, a full payout can be given, beginning from the date of the first canceled booking until 14 days later.
+
+- Apply macro:
+
+- There is no compensation for either corrected information or qualifying circumstances.
+
+- Apply macro:
+
+- If the user is unhappy with the amount they were compensated or they were not compensated at all:
+
+- Apply macro:
+
+- Cease communication with users
+
+
+
+=====
+
+>
+Severe
+|
+Non-shared spaces
+
+(Occupied or unoccupied)
+|
+
+- Intruding into a non-shared space in a manner that exhibits clear disregard for the privacy of another.
+
+- Ex:
+
+- A user opens a door by force to enter a bedroom.
+
+- A user picks the lock to a bathroom that is clearly occupied.
+
+- A user enters a bathroom when someone is showering.
+
+-
+Note: This violation category refers to the circumvention of security measures within a listing, not from outside to the inside of the listing. If a forced or attempted entry into the listing is from the outside to the inside of the listing, refer to the
+
+=====
+
+
+
+- Do not contact the accused until after the reporter has been reached and is in a safe place (ex: reporter has safely checked out of the listing).
+
+- Do not share specific details about the report, information about who made the report, or what reservation the report is associated with unless reporter provided case manager permission to do so.
+
+- If the accused does not provide information, or after the accused has provided testimony:
+
+- Thank the accused for their time and for sharing details about the incident.
+
+- Instruct the accused that you will follow up the call with an email, and that you will let them know when you have additional information about our next steps.
+
+
+
+=====
+
+>Time remaining until reservation checkout section
+
+- Do not share specific details about the report, information about who made the report, or what reservation the report is associated with unless reporter provided case manager permission to do so.
+
+- If the accused does not provide information, or after the accused has provided testimony:
+
+- Thank the accused for their time and for sharing details about the incident.
+
+- Inform the accused that you will follow up the call with an email, and that you will let them know when you have additional information about our next steps.
+
+
+
+=====
+
+
+
+- Open the Transfer tool
+
+- Apply macro:
+
+- Update the contact reason
+
+- Add a relevant reservation code
+
+- Set group: Safety Tier1
+
+- Add notes and complete the transfer flow
+
+Note:
+
+- Volume tiers specialist will only get option to set group as Safety tier 1.
+
+- Transfer tool may change the final group depending on the questions you answered and the final group selection should be as per transfer tool only.
+
+- Mark case as urgent/non-urgent in transfer tool when requested under questions as per the table above in the workflow.
+
+
+
+=====
+
+
+
+- Apply flag: Note with the following notes:
+
+- All users: "Accused educated for physical privacy intrusion [Scenario category and evidence type]. Ref case#: __INSERT_CASE_NUMBER__"
+
+- Pro Hosts: “Accused educated for physical privacy intrusion [Scenario category and evidence type] for Listing XXX. Ref case#: __INSERT_CASE_NUMBER__"
+
+- Apply macro: Physical privacy intrusions:: Accused:: Warning and Educate
+
+- Redact: Blocked from making reservations (or CBA flag from the listing, if applicable)
+
+- For Pro Hosts: Inform the account manager of the conclusion of the investigation
+
+
+
+=====
+
+
+
+If any type of Host or non-account holder affiliated with the listing or Third party:
+
+- Type of host: Homes, Service or Experience Host or a Pro Host
+
+- Non-account holder affiliated with the listing: Person involved in operating, supporting, or providing services for a listing who is not the account holder.
+
+- Includes, but is not limited to:
+
+- Assistants
+
+- Building managers
+
+- Staff or team members
+
+- Service providers
+
+- Anyone participating in or supporting a reservation (home, service, or experience)
+
+- Third party: Neighbor or Non-Airbnb guest
+
+
+=====
+
+
+
+- For Pro Hosts, refer to the Managed and software connected Pro Hosts with a Safety or a Claims case article
+
+- If there is any doubt on enforcement action, reach out your TC or Lead for further support
+
+- Permanently remove the concerned listing and check for duplicate listings:
+
+- Apply flag: Cannot be Activated flag to listing via the listing admin page with note: "Listing removed for violating the physical privacy intrusions policy. Ref case#: __INSERT_CASE_NUMBER__"
+
+- Apply macro:
+
+
+
+=====
+
+
+
+|
+Transfer type
+|
+Action
+
+| Urgent Transfer |
+
+- Apply macro:
+
+- Set group: Safety Tier2 Esc
+
+| Non-Urgent Transfer |
+
+- Apply macro:
+
+- Set group: Safety Tier2
+
+
+
+=====
+
+
+
+- Apply flag: Strike with the following notes for:
+
+- All users: "Final Warning - User educated for physical privacy intrusions [Scenario category and evidence type]. Ref case#: __INSERT_CASE_NUMBER__"
+
+- Pro Hosts: "Final Warning - User educated for physical privacy intrusions [Scenario category and evidence type] for Listing XXXX. Ref case#: __INSERT_CASE_NUMBER__"
+
+- Apply macro:
+
+- Redact: Blocked from making reservations (or CBA flag from the listing, if applicable)
+
+
+
+=====
+
+>Educate reporter and notify accused
+
+|
+No violation
+|
+Non-shared spaces
+|
+
+- Emergency situation
+
+- A Host enters an Entire Place Listing because they reasonably believe an emergency requires intervention
+
+- Ex:
+
+- A property on fire or guest requires immediate medical attention or they have strong evidence demonstrating an egregious policy violation by the guest.
+
+- A guest is throwing a party.
+
+- If local law enforcement requires access to the property
+
+|
+
+
+=====
+
+
+
+|
+If
+|
+Review
+
+| Reporter and accused |
+Reporter and accused details:
+
+- If law enforcement reported it, refer to the Law Enforcement contact article
+
+| Reported issue | Violation type, location, timezone
+
+| Case history | Call and case notes
+
+
+
+=====
+
+
+
+Transfer to Safety when a user or third party reports that their privacy has been violated by another user or a third party. This may include:
+
+- Intruding on private space, be it a private room or entire home
+
+- Entering the property without consent
+
+- Using or accessing personal belongings without explicit permission
+
+If the reservation is ongoing:
+
+If the reservation is not going:
+
+
+
+=====
+
+
+Prepare your questions before the call based on your case, for example:
+
+- Are you safe right now?
+
+- Do you need immediate assistance (ex: relocating)?
+
+- Would you prefer to communicate by message or email instead?
+
+- Can you tell me what happened: when, where, who was involved?
+
+- Do you have any photos, videos, or documents to share?
+
+- For third-party reporter’s, try to obtain (if known):
+
+- Victim's name and age
+
+- Relationship to reporter or listing
+
+- Reservation code
+
+- Relationship between accused and victim
+
+
+
+=====
+
+
+
+- "After reviewing all of the information provided, our appeals team has decided to uphold our original decision. This is for the safety of our community. We understand you are frustrated however we are unable to provide you with any more information"
+
+- Use the language "we" rather than "I" during the call
+
+- Listen to the user however there is no need to substantiate or provide additional information
+
+- After they have spoken, reiterate that this is the final decision and they are unable to submit another appeal
+
+- Thank the user for speaking with you
+
+
+
+=====
+
+
+
+- Always make an outbound call to the reporter before scheduling a call, unless the reporter has specifically requested not to be called.
+
+- Refer to the Inbound and outbound calls (Nova Case) article as needed.
+
+- Refer to the Safety case handling guidelines workflow > Safety Partner tab > Admin notes section to select the most relevant admin note macro to capture relevant information from the communication made with the reporter and the accused.
+
+
+
+=====
+
+
+💡Always refer to the General information tab:
+
+- For definitions: Definitions table
+
+- For understanding if the reported violation falls under a different policy workflow: Boundaries of this workflow section
+
+
+
+=====
+
+
+
+|
+If
+|
+Then
+
+| The reporter is not in a safe place |
+Offer relocation support per the following workflows as needed:
+
+- Reservation rebooking for homes
+
+- Discretionary compensation for homes
+
+| The reporter confirms they are safe | Continue to the next step below
+
+
+
+=====
+
+
+Upon review of the appeal, it is established that the violation committed by the appealing user should have warranted a less severe enforcement action
+
+In the Final determination box use the appropriate macro related to the appeals category which the user is being reinstated under, amend this macro to include language from the macro related to the less severe enforcement action:
+
+
+=====
+
+
+
+|
+If
+|
+Then
+
+| It’s a good time to talk | Inform them the call will be recorded: "This call will be recorded for training and quality purposes — are you comfortable with that?"
+
+| It’s not a good time to talk | Offer to reschedule or ask if a different communication method is preferred
+
+
+
+=====
+
+>Educate both accounts and note accused account
+
+|
+Personal items
+|
+
+- Accessing the personal items of others in an incidental or non-intrusive manner.
+
+- Ex:
+
+- A Host goes through the pockets of a guest’s laundry in a laundry basket.
+
+- A guest enters the basement of a listing to look at what is stored there even though the space and items are identified by the Host as off-limits to guests.
+
+|
+
+
+=====
+
+
+
+|
+If
+|
+Then
+
+| The first contact attempt is successful | Apply macro:
+
+| The first contact attempt is not successful | Apply macro:
+
+
+
+=====
+
+
+When to transfer:
+
+- Transfer the case to the Appeals team if either of these apply:
+
+- The case is a follow-up about an enforcement from a person whose account is suspended.
+
+- The case is a suspension appeal.
+
+How to transfer:
+
+- Add a note: Ghosting appeals
+
+- Apply contact reason: Appealing an account suspension or removal
+
+- Apply group: APPEALS_SAFETY
+
+- Complete the transfer flow
+
+
+
+=====
+
+
+
+- Review the actions taken by the original specialist, including accused and reporter cases.
+
+- Was documentation requested when it should have been?
+
+- Was the information and documentation provided correctly assessed against the burden of proof?
+
+- Was the correct enforcement policy applied?
+
+- Was the violation category correctly identified?
+
+- Does the appeal fall under the following criteria mentioned in below sections
+
+
+
+=====
+
+
+
+- Check the fraud-trace tool for duplicate accounts or listings and mirror any restriction on them
+
+- Refer to the Connected Accounts with Circumvention risk workflow
+
+- If none of the above apply, proceed to the Communication and information gathering section
+
+
+
+=====
+
+
+
+Warm transfer is not possible if:
+
+- A user contacts us through messages or email
+
+- Warm transfer fails
+
+- The user on the phone doesn't speak English or Korean
+
+- Ask about the user's issue and provide support options
+
+- Transfer the case to Safety as urgent
+
+- Inform the user that a specialized team will be in contact soon
+
+
+
+=====
+
+
+Use this section if both are true:
+
+- The report involves a services reservation at a homes listing
+
+- The accused is not the Stays host
+
+- Contact the homes host before continuing the investigation:
+
+- Apply macro:
+
+- If the host asks for investigation details:
+
+- Apply macro:
+
+
+
+=====
+
+>
+|
+Violation severity
+|
+Violation type
+|
+Description
+|
+Enforcement action
+
+|
+No violation
+|
+Non-shared spaces
+|
+
+- End of reservation
+
+- Ex: A Host enters the Entire Place Listing after the reservation ends (even if the guests are still present because they didn’t check-out on time).
+
+|
+
+
+=====
+
+
+
+If multiple secondary suspensions exist:
+
+- Review each one of them to determine if they should be upheld. If any of them should be upheld, appeal criteria is not met and appeal is denied. Proceed to the Appeals criteria not met section and follow the steps.
+
+
+
+=====
+
+
+
+- ID match* + account name match OR FMQ/Profile photo match OR 8 or more points on Fraud trace
+
+- Profile photo hash + account name match + any other virtual or presence signal(s)
+
+- Same first and last name + same DOB + any other virtual or presence signal(s)
+
+- Account name match + Sign-up and booking chronology + any strong virtual or presence signal(s)
+
+- Account holder self-identifies as duplicate (e.x. in communication with CS)
+
+
+
+=====
+
+
+A physical privacy intrusion constitutes a violation of user privacy that compromises a user's comfort and security. Airbnb strictly prohibits unpermitted entry into any Non-Shared Space.
+
+Purpose of this article
+
+Use this article to:
+
+- Review reported physical privacy intrusions
+
+- Map the violation and implement enforcement actions
+
+
+
+=====
+
+>Educate reporter and notify accused
+
+| No violation | Non-shared spaces |
+
+- Incidental/innocent observations
+
+- A user incidentally or innocently observes another in a Non-shared space.
+
+- Ex: a user leaves the door of their bedroom open and another user briefly looks into the bedroom or overhears the user’s conversation while walking by the bedroom.
+
+|
+
+=====
+
+>Airbnb-Initiated Cancellations workflow to determine whether an active or imminent (starting within 24 hours) reservation needs to be cancelled
+
+- For reservations starting within 24-72 hours on temporarily restricted guest accounts:
+
+- Cancel the reservation(s) as TSP with a full refund
+
+- Apply cancellation reason: Trust and Safety without rebooking as per the
+
+=====
+
+
+If there are any secondary suspensions, review those before communicating the decision to the user. If any of the secondary suspensions remain, proceed to Appeals criteria not met section
+
+Follow the table below to make the final determination.
+
+
+=====
+
+
+
+- Review this section when the report clearly matches a policy category and you need to apply an immediate restriction ahead of a full investigation
+
+- Review whether the initial evidence supports a severe violation
+
+- Refer to the table below and the information from the initial report to identify the reported violation category
+
+- Then proceed to the linked sections in the table
+
+
+
+=====
+
+
+
+Before processing a refund or a payout:
+
+- Investigate the safety issue
+
+- Confirm if any other specialist has already processed the refund or payout
+
+- If the amount has not been processed, refer to the Safety refund and payout guidelines for reservations workflow to process the applicable refund or payout based on the outcome of your investigation
+
+
+
+=====
+
+
+
+If the user specifically requests a call:
+
+- Introduce yourself (use your alias name) and state the following:
+
+- Your team
+
+- Calls will be recorded for quality and training purposes and confirm if they agree
+
+- State you are regarding the recent appeal which they submitted
+
+- The call shouldn’t take longer than 10 minutes
+
+
+
+=====
+
+
+Example script: "Hi [user name], I'm [specialist name], a Safety Specialist from Airbnb. We received your report about a [Physical privacy intrusion] concern at a recent reservation and we're calling to gain a better understanding and provide support. Is now a good time to speak?"
+
+
+
+=====
+
+
+
+|
+If
+|
+Then
+
+| Temporary restrictions were applied | Explain the restriction: "Your account access has been temporarily limited while we complete our review."
+
+
+
+=====
+
+>Educate reporter and notify accused
+
+|
+No violation
+|
+Non-shared spaces / Accessing personal items
+|
+
+- Consent
+
+- Ex: A user provides credible evidence that they received consent to enter the non-shared space or access the personal items at issue.
+
+|
+
+
+=====
+
+
+Prepare your questions before the call based on your case, for example:
+
+- "Can you walk me through what happened from your perspective?"
+
+- "What led up to the incident?"
+
+- "Do you have any photos, videos, or documentation that may help clarify what happened?"
+
+- Would you prefer to communicate by message or email instead?
+
+
+
+=====
+
+
+
+|
+If
+|
+Then
+
+| Yes | Continue the call
+
+| No | Say: "I will pause the recording per your request" to disable the recording
+
+
+
+=====
+
+
+
+- Never ask the reporter “why” questions as this may be perceived as accusatory in nature.
+
+- Photos or recordings taken in person (ex: using a handheld camera or cell phone ) for the limited purpose of documenting illegal activity, damage, or violations of house rules are not subject to enforcement under the Surveillance Device policy.
+
+
+
+=====
+
+
+Note: Once you have made your final decision, select Reject or Redact under the Restrictions tab on the case.
+
+Important: If the user provided any sensitive personally identifiable information in the documentation provided for their appeal, Deleting tickets or cases.
+
+
+=====
+
+
+
+- If a homes host was notified because the Services reservation took place in their listing:
+
+- Apply macro:
+
+- If the Homes host asks for investigation details:
+
+- Apply macro:
+
+
+
+=====
+
+>Deactivate the listing:
+
+- From the listing page, go to the Overview tab
+
+- Choose Edit
+
+- Select Deactivate listing > Yes, deactivate it now
+
+- Go to Flags > Admin Flags
+
+- Add CBA flag with note:
+
+=====
+
+
+
+- If the case qualifies for Claims as per the Transfers to Claims article, create a separate case and then transfer.
+
+- Transfer to Claims only after the Safety investigation and actions are completed.
+
+- Never promise reimbursement. Tell the user a specialized team will review the request.
+
+
+
+=====
+
+>Then
+
+|
+
+- Immediate or imminent threat that could result in death or serious physical harm within hours, or
+
+- Ongoing risk to someone’s physical safety in connection with using the Airbnb platform, where Airbnb can influence the outcome
+
+|
+
+- Refer to the
+
+=====
+
+>Nova cancellation reasons workflow
+
+- For reservations starting within 24-72 hours on temporarily restricted listing:
+
+- Cancel the reservation(s) as TSP with a full refund with a rebooking coupon
+
+- Apply cancellation reason: Trust and Safety with rebooking as per the
+
+=====
+
+>Safety case handling guidelines workflow > Safety Partner tab > Admin notes section to select the most relevant admin note macro to capture relevant information from the communication made with the reporter and the accused.
+
+
+
+=====
+
+>Listing safety article.
+
+- Spying on another who: (i) is in a non-shared space and (ii) has a reasonable expectation of privacy.
+
+- Ex: A user deliberately looks through the window of a closed room to observe someone in their private space.
+
+|
+
+
+=====
+
+>
+
+Select the accused user type below:
+
+If guest:
+
+- Suspend the account:
+
+- Apply flag: Blocked from making reservations (BFMR) flag
+
+- This allows you to communicate with the user via messaging
+
+- Add note:
+
+=====
+
+>Suggestions will show after typing in the search input. Use the up and down arrows to review. Use enter to select. If the selection is a phrase, that phrase will be submitted to search. If the suggestion is a link, the browser will navigate to that page.
+
+
+
+=====
+
+>Law Enforcement contact article
+
+| Reported issue | Violation type, location, timezone
+
+| Case history | Call and case notes
+
+
+
+=====
+
+>
+
+Purpose of this article
+
+Use this article to:
+
+- Review reported physical privacy intrusions
+
+- Map the violation and implement enforcement actions
+
+
+
+=====
+
+>[email protected]
+
+- If a Pro-Host violates the policy and the violation consequence is account removal:
+
+- Confirm with the Community and Product Policy team and notify the account manager before taking any action, refer to the
+
+=====
+
+
+
+If the secondary suspension is a duplicate account:
+
+- treat the case as you would treat a primary suspension appeal, proceed with the appeals flow.
+
+
+
+=====
+
+>Communication and information gathering section
+
+Regional requirements apply for the guest country of residence when canceling reservations with travel insurance as given below:
+
+- EU or UK: Refer to the
+
+=====
+
+
+
+For the accused:
+
+- Apply macro: Safety::
+
+- Redact: Blocked from making reservations (or CBA flag from the listing, if applicable)
+
+
+
+=====
+
+>EIP & Life Safety Notification Form within 60 minutes of case assignment
+
+- Once the reporter confirms they are safe, continue the Safety investigation
+
+| Neither applies | Proceed to the
+
+=====
+
+
+
+- Before taking action on a Pro Host, notify the account manager and stakeholders first.
+
+- Refer to the Managed and software connected Pro Hosts with a Safety or a Claims case article.
+
+
+
+=====
+
+>
+|
+Violation severity
+|
+Violation type
+|
+Description
+|
+Standard of proof met
+|
+Standard of proof not met
+
+
+
+=====
+
+>Safety refund and payout guidelines for reservations workflow to process the applicable refund or payout based on the outcome of your investigation
+
+
+
+=====
+
+>Connected Accounts with Circumvention risk workflow to identify and take action on the duplicate account(s) of the accused.
+
+
+
+=====
+
+
+
+If the user meets the criteria to qualify for an appeal, the appeal will always be assessed to the most up to date policy version (which may have changed since the user was removed)
+
+
+
+=====
+
+
+
+Use this section to identify the violation category, confirm the standard of proof is met, and choose the enforcement action.
+
+
+=====
+
+>
+
+Use this section to identify the violation category, confirm the standard of proof is met, and choose the enforcement action.
+
+
+
+=====
+
+
+Let the reporter know that:
+
+- You'll ask questions to understand what happened
+
+- They can pause or stop at any time
+
+- Messaging or email is available if preferred
+
+
+
+=====
+
+
+
+The Transfer tool may change the final group depending on the questions you answered and the final group selection should be as per transfer tool only
+
+
+
+=====
+
+
+Before the call, review all prior case notes so the reporter isn't asked to repeat themselves.
+
+
+
+=====
+
+
+
+- Reconfirm their preferred follow-up method
+
+- Let them know you'll continue investigating and follow up via their preferred method
+
+- Thank them for reporting
+
+
+
+=====
+
+
+Strong evidence means a photo, a video, or corroborating testimony. An accusation alone isn't evidence.
+
+
+
+=====
+
+
+
+- You'll ask questions to understand what happened
+
+- The call should take under 10 minutes
+
+- They can pause or stop at any time if uncomfortable
+
+
+
+=====
+
+
+
+- Reconfirm their email for follow-up
+
+- Let them know a thorough investigation will be conducted
+
+- Thank them for their time and cooperation
+

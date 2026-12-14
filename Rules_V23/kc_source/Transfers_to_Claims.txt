@@ -1,0 +1,1709 @@
+
+
+|
+Contact reason and workflow
+|
+Definition and action
+
+|
+Contact reason:
+
+- Problems with guests > Reporting an injury or property damage > Host damage protection requests for homes
+
+- Problems with your reservation > Reporting an injury or property damage > Host damage protection requests for homes
+
+Workflow:(AirCare) Host Damage Protection requests
+|
+Use this Contact reason to transfer to Claims when the reimbursement request is for direct physical loss or damage to the listing owner’s property, or additional reasonable, customary, and unexpected cleaning costs incurred to clean the property, due to the responsible guest. For more information, refer to the Host Damage Protection Terms.
+
+|
+Do not transfer:
+
+- If the host (Listing Owner) or the full-access co-host has:
+
+- Opened a RC case unrelated to physical property damage or unexpected additional cleaning
+
+- Police called to the property due to a trip issue (ex: noise complaints or extra guests). This should remain with CS.
+
+- General inquiries about Airbnb’s policies
+
+- Not submitted a RC claim
+
+- Created a RC claim and it is in Draft status
+
+- Submitted a RC claim and has not selected Ask Airbnb for Help
+
+- If a guest is reporting odor issues at the place to stay upon check-in, it should be handled by Resolutions Level 2 as it is considered a cleanliness issue. Refer to On Trip Support.
+
+|
+Reasons to transfer:
+
+- When the Host has submitted an RC reimbursement request and selected Ask Airbnb for Help AND the Request Manager or the guest asks about the ongoing RC reimbursement request
+
+- Refer to (AirCare) Host Damage Protection requests> All Teams tab and transfer to claims only when the workflow specifies to transfer
+
+- A guest contacts us to appeal an ongoing reimbursement request and you’ve already educated them on how to appeal from the RC
+
+- If any of following conditions is met irrespective of the status of the claim (if one exists) or even if a claim doesn’t exist:
+
+- The listing owner or full-access Co-Host has an urgent safety issue with a Safety ticket already created and is also reporting damage, stolen goods, or additional cleaning costs.
+
+- For the complete list of urgent safety issues, refer to the Transfers to Safety article, but still escalate to Claims
+
+- The listing owner or full-access Co-Host has an impairment preventing them from submitting a Resolution Center reimbursement request (accessibility issue).
+
+- An Airbnb tech issue or bug prevents the listing owner or full-access Co-Host from submitting a Resolution Center reimbursement request, even with the specialist’s assistance via phone or screen sharing.
+
+- A rare scenario where using the Resolution Center process may not be possible or appropriate, such as when the listing owner or full-access Co-Host refuses to use the Resolution Center.
+
+- If the police are responding to a property damage issue
+
+-
+Minnesota Reimbursement Insurance Policy: If a Minnesota host asks to file under the Reimbursement Insurance Policy or asks about Reimbursement Insurance Policy terms on an existing HDP request
+
+|
+Non-urgent transfers:
+
+- All transfer to claims should be non-urgent unless an urgent transfer criteria is met
+
+Urgent transfer:
+
+Only if any of the following urgent transfer criteria applies:
+
+- Property damage or theft at the place to stay exceeding $14,000 USD
+
+- Flooding or fire at the place to stay caused by an Airbnb guest (for both active or inactive reservations)
+
+- Party in the place to stay
+
+- For active reservations, transfers to Safety as well
+
+- Identity theft suffered by the Host or co-host at the place to stay during the reservation
+
+- Ex: Stolen or compromised driver’s license, passport, ID card, social security card, bank statements, or credit cards
+
+- The case has media involvement:
+
+- A story has been printed or broadcast
+
+- A journalist has contacted Airbnb regarding the claim or claimant
+
+- The case has legal involvement:
+
+- A user has provided Airbnb with a letter of representation
+
+- An attorney has contacted us on behalf of the claimant
+
+- The case involves a White Glove user
+
+
+
+=====
+
+
+
+| Transfer reasons and workflow | Transfer flow
+
+|
+Transfer reasons
+
+- For reports of bodily injury incident which occurred during a home, experience, or service reservation
+
+- If there’s a report of damage property belonging to someone other than the home host or guest which occurred during a home, experience, or service reservation
+
+- For a report of damage to or theft of property belonging to the home host or guest which occurred during a home, experience, or service reservation, go to the All other contact reasons section below
+
+Workflow
+
+- Check if a HLI/ELI claim exists for the reservation:
+
+- Navigate to Support > Aircover for Hosts > Host/Experience Liability Insurance section
+
+- If an HLI/ELI claim does not exist related to the reservation in question:
+
+- Advise the user to submit an liability insurance claim
+
+- For home reservations:
+
+- Direct the user to the Help Center article: Host liability insurance
+
+- If host or co-host is the reporter, apply macro:
+
+- For guest or third-party is the reporter, apply macro:
+
+- For services or experiences reservations:
+
+- Direct the user to the Help Center article: Experiences & Services liability insurance
+
+- If host or co-host is the reporter, apply macro:
+
+- For guest or third-party is the reporter, apply macro:
+
+- Update admin notes
+
+- If safety issue isn’t resolved yet, continue to assist the user on the case
+
+- If the safety issue is resolved, solve the case
+
+- If an HLI/ELI claim exists related to the reservation:
+
+- Note: Do not share the status of the claim with the user. The statues are for internal use only.
+
+- Check the status of the claim
+
+- Navigate to Support > Aircover for Hosts > Host/Experience Liability Insurance section
+
+- Statuses and what it means:
+
+- NEW: Insurance Form has been submitted but has not been sent to then TPA/Carrier
+
+- IN_PROGRESS: Claim has been sent successfully sent to the TPA/Carrier
+
+- CLOSED: Claim has been closed by Carrier/TPA
+
+- If the claim status is New or has not yet been sent to the Carrier or TPA:
+
+- Inform the user that a representative from the Carrier or Third Party Adjuster (TPA) will be reaching out to them to provide further assistance
+
+- If safety issue isn’t resolved yet, continue to assist the user on the case
+
+- If the safety issue is resolved, solve the case
+
+- If the claim status is IN_PROGRESS with TPA/carrier or FNOL dispatched or CLOSED:
+
+- Share the contact information of the TPA/carrier
+
+- Click on the claim to find additional details
+
+- Apply macro:
+
+- If safety issue isn’t resolved yet, continue to assist the user on the case
+
+- If the safety issue is resolved, solve the case
+
+- If the user has already contacted the TPA or carrier and the user appears to be unhappy with the TPA or carrier’s response (or lack of response) for whatever reason:
+
+- As needed, create a new case and transfer to Claims
+
+|
+
+- Open the Transfer tool
+
+- Select the claim status and appropriate reasons
+
+- Macros:
+
+-
+
+-
+
+- Set group: Claims
+
+- Add notes and complete the transfer
+
+
+
+=====
+
+
+
+|
+Team
+|
+Urgent or non-urgent
+|
+Transfer flow
+
+|
+Global Claims
+|
+Urgent
+|
+
+- Select the appropriate Contact reason
+
+- Apply macro:
+
+- Set group: Claims
+
+- Priority: Urgent
+
+- Who: Host or Guest
+
+- Add notes and complete the transfer flow
+
+- Important: the transfer will be blocked if there is no reservation code added
+
+|
+Global Claims
+|
+Non-urgent
+|
+
+- Select the appropriate Contact reason
+
+- Apply macro:
+
+- Set group: Claims
+
+- Who: Host or Guest
+
+- Reservation code: Add a relevant reservation code
+
+- Add notes and complete the transfer flow
+
+- Important: the transfer will be blocked if there is no reservation code added
+
+|
+Host Damage Protection - Claims
+|
+Both urgent or non-urgent
+|
+
+- Apply contact reason: Host damage protection requests for homes
+
+- Apply macro:
+
+- Transfer to Claims with the Transfer tool:
+
+- Urgent safety: Yes or No
+
+- Accessibility issue: Host: Yes or No
+
+- Accessibility issue: Airbnb tech issue or bug: Yes or No
+
+- Following up on an ongoing request: __ADD_DETAILS_OF_WHAT_THE_USER_IS_ASKING__
+
+- Other: Yes or No and specify the reason
+
+-
+For MN Reimbursement Insurance Policy: Select the appropriate "MN Reimbursement Insurance Policy request" reason
+
+- Any other information related to the call or messages:
+
+- Select More actions to open the Transfer tool
+
+- Select Transfer case
+
+- Set group: Claims
+
+- Update notes
+
+-
+For MN Reimbursement Insurance Policy: Add “Following up on an ongoing request: host asked about the Minnesota Reimbursement Insurance Policy request.”
+
+- Complete the transfer flow
+
+|
+Host Damage Protection - Generali
+
+(For Washington state)
+
+|
+Both urgent or non-urgent
+|
+
+- Contact reason: Host damage protection requests for homes
+
+- Apply macro:
+
+- Set group: Claims
+
+- Reservation code: Relevant reservation code
+
+- Add notes and complete the transfer flow
+
+|
+Japan Claim
+|
+Urgent
+|
+
+- Contact reason: Japan Host Insurance claims
+
+- Apply macro:
+
+- Add relevant reservation code
+
+- Add notes and complete the transfer flow
+
+|
+Japan Claim
+|
+Non-urgent
+|
+
+- Contact reason: Japan Host Insurance claims
+
+- Apply macro:
+
+- Add relevant reservation code
+
+- Add notes and complete the transfer flow
+
+
+
+=====
+
+
+
+|
+Contact reason and workflow
+|
+Definition and action
+
+|
+Contact reason:
+
+- Problems with guests > Reporting an injury or property damage > Host damage protection requests for homes
+
+- Problems with your reservation > Reporting an injury or property damage > Host damage protection requests for homes
+
+Workflow:(AirCare) Host Damage Protection requests
+|
+Use this Contact reason to transfer to Generali for applicable reasons when the request for reimbursement is for direct physical loss or damage to the listing owner’s property, or additional reasonable, customary, and unexpected cleaning costs incurred to clean the property, caused by the responsible guest in Washington state. For additional details, refer to the Host Damage Protection Terms.
+
+|
+Do not transfer to Generali if:
+
+- If the host (Listing Owner) or the full-access co-host has:
+
+- Opened a RC case unrelated to physical property damage or unexpected additional cleaning
+
+- Police called to the property due to a trip issue (ex: noise complaints or extra guests). This should remain with CS.
+
+- General inquiries about Airbnb’s policies
+
+- If a guest is reporting odor issues at the place to stay upon check-in, it should be handled by Resolutions Level 2 as it is considered a cleanliness issue. Refer to On Trip Support.
+
+|
+Transfer to Generali if:
+
+- The listing is in Washington state
+and
+
+- The Host (Listing Owner) or the full-access Co-Host is requesting reimbursement for:
+
+- physical loss or damages to the Host’s property caused by the responsible guest, their invitee, or their pet.
+
+- additional reasonable, customary, and unexpected cleaning costs caused by the responsible guest, their invitee, or their pet.
+
+- If the police are responding to a property damage issue
+
+|
+Non-urgent transfers:
+
+- All transfer to claims should be non-urgent unless an urgent transfer criteria is met
+
+Urgent transfer:
+
+Only if any of the following urgent transfer criteria applies:
+
+- Property damage or theft at the place to stay exceeding $14,000 USD
+
+- Flooding or fire at the place to stay caused by an Airbnb guest (for both active or inactive reservations)
+
+- Party in the place to stay
+
+- For active reservations, transfers to Safety as well
+
+- Identity theft suffered by the Host or co-host at the place to stay during the reservation
+
+- Ex: Stolen or compromised driver’s license, passport, ID card, social security card, bank statements, or credit cards
+
+- The case has media involvement:
+
+- A story has been printed or broadcast
+
+- A journalist has contacted Airbnb regarding the claim or claimant
+
+- The case has legal involvement:
+
+- A user has provided Airbnb with a letter of representation
+
+- An attorney has contacted us on behalf of the claimant
+
+- The case involves a White Glove user
+
+
+
+=====
+
+
+
+| Transfer reasons and workflow | Transfer flow
+
+|
+Transfer reasons
+
+- For reports of bodily injury incident which occurred during a home, experience, or service reservation
+
+- If there’s a report of damage to property belonging to someone other than the home host or guest which occurred during a home, experience, or service reservation
+
+- For a report of damage to or theft of property belonging to the home host or guest which occurred during a home, experience, or service reservation, go to the All other contact reasons section below
+
+Workflow
+
+- Check if a HLI/ELI claim exists for the reservation:
+
+- Navigate to Support > Aircover for Hosts > Host/Experience Liability Insurance section
+
+- If an HLI/ELI claim does not exist related to the reservation in question:
+
+- Advise the reporter to submit a liability insurance claim
+
+- For home reservations:
+
+- Direct the user to the Help Center article: Host liability insurance
+
+- If host or co-host is the reporter, apply macro:
+
+- For guest or third-party is the reporter, apply macro:
+
+- For services or experiences reservations:
+
+- Direct the user to the Help Center article: Experiences & Services liability insurance
+
+- If host or co-host is the reporter, apply macro:
+
+- For guest or third-party is the reporter, apply macro:
+
+- Update admin notes
+
+- If there is also a Safety issue, refer toTransfers to Safety
+
+- If there is no other Safety related concern, solve the case
+
+- If an HLI/ELI claim exists related to the reservation:
+
+- Note: Do not share the status of the claim with the user. The statuses are for internal use only.
+
+- Transfer to Claims
+
+|
+
+- Contact reason:
+
+- Host liability insurance
+
+- Experiences & Services liability insurance
+
+- Macros:
+
+-
+
+-
+
+- Add a relevant reservation code
+
+- Set group: Claims
+
+- Add notes
+
+- Link to the guest or Host case (whichever is applicable)
+
+- Any relevant information the user provided
+
+- Current contact details: phone, email etc.
+
+- Complete the transfer
+
+
+
+=====
+
+
+
+- When transferring to Claims or Generali (for Host damage protection requests for listings in the state of Washington) always ensure that the group is set to Claims.
+
+-
+Hotel accommodations booked through Airbnb Travel, LLC are not eligible for reimbursement under the Host Damage Protection, Host Liability Insurance nor Japan Host Insurance and should not be transferred to Claims. The reservation page will have this banner across them
+
+- Do not disclose the name of the AirCover Specialist to the user.
+
+-
+If a qualifying Claims contact reason isn't selected, the case will not transfer and will bounce back to your inbox as open.
+
+-
+If a case is already assigned to the Claims team:
+
+-
+Update the case assigned to you with any relevant information and inform the user that a specialist will contact them as soon as possible.
+
+-
+Do not promise a phone call from a AirCover Specialist.
+
+- All Host damage protection requests related to listings in Washington state will be reviewed by licensed third-party adjusters from Generali.
+
+- Definitions:
+
+- Listing Owner: The owner of the listing who has the legal authority to list their place and is responsible for publishing it on Airbnb. This is the “Host” for purposes of the Host Damage Protection Terms.
+
+- Request Manager: The authorized Full Access Co-Host or Listing Owner who is responsible for creating and managing the claim.
+
+- Full Access Co-Hosts will be able to create and manage requests to guests for damaged or missing items in the Resolution Center and Host damage protection requests on behalf of the Host, including communication with Airbnb. This does not apply to Listings in Japan. All other tiers of Co-Hosts (ex: view-only) will not be able to create such requests or manage them.
+
+- Find who the Request Manager is by referring to the Managed by and Manager role:
+
+- Host's profile > Support > Aircover for Hosts > Host damage protection or Host liability insurance section
+
+- On the reservation page, navigate to the Aircover for Hosts > Host damage protection or Host liability insurance section
+
+
+
+=====
+
+
+
+| Contact reasons | Reasons to transfer and Transfer flow
+
+|
+Host damage protection
+
+(For listings in Washington State only)
+|
+Reason to transfer: Safety case that also contains a report of damage to or theft of property belonging to the home host with a listing in Washington State during a home reservation.
+
+- For listing in the rest of the world, go to the next section.
+
+Transfer flow
+
+- Open the Transfer tool
+
+- Contact reason: Host damage protection
+
+- Macros:
+
+-
+
+-
+
+-
+
+- Set group: Claims
+
+- Add relevant reservation code
+
+- The transfer will be blocked if there is no home reservation code added
+
+- Add notes and complete the transfer flow
+
+Note: You can continue to investigate the accused after the case is transferred to Generali. The most important thing is that the reporter feels the issue is completely resolved.
+
+|
+
+- Host damage protection
+
+- Japan Host insurance claims
+
+- Damaged or stolen guest property
+
+- Appealing an account suspension or removal
+
+|
+Reason to transfer: If you're working a Safety case that also contains a report of damage to or theft of property belonging to the home host or guest during a home, experience, or service reservation.
+
+Transfer flow:
+
+- Open the Transfer tool
+
+- Contact reason: Apply the appropriate contact reason
+
+- Apply macro:
+
+- Set group: Claims
+
+- Add the reservation code
+
+- Note: The case transfer will be blocked if you don't add a homes reservation code
+
+- Add notes and complete the transfer flow
+
+Note: You can continue to investigate the accused after the case is transferred to Generali. The most important thing is that the reporter feels the issue is completely resolved.
+
+
+
+=====
+
+
+
+|
+Team
+|
+Definitions
+
+|
+Claims team
+| The team handles:
+
+- Reports of physical loss or damages to the Host's property caused by the responsible guest, their invitee or their pet and/or bodily injury incidents.
+
+- Requests for additional reasonable, customary, and unexpected cleaning costs caused by the responsible guest, their invitee or their pet.
+
+- In some circumstances, we consider cases sensitive and/or urgent in nature, and cases may require an urgent escalation.
+
+|
+Generali Team
+| The team handles all reimbursement requests (Host damage protection) for listings in Washington state for:
+
+- Reports of physical loss or damages to the Host's property caused by the responsible guest, their invitee or their pet and/or bodily injury incidents.
+
+- Requests for additional reasonable, customary, and unexpected cleaning costs caused by the responsible guest, their invitee or their pet.
+
+- In some circumstances, we consider cases sensitive and/or urgent in nature, and cases may require an urgent escalation.
+
+|
+Expert program
+| Expert is a program that allows for efficient escalation and communication between teams.
+
+- Claim expert's primary role is to assist other Specialists to clarify any issue regarding property damage or additional cleaning that it may not covered in the Comm Ed/Resolutions tab and determine if a case should be escalated to the Claims team.
+
+- Always consult with your Supervisor first before reaching out to Experts.
+
+|
+Urgent situation
+| Situations happening in real life where there is personal or property safety involved.
+
+- In these cases, we want to act fast and ensure our users are safe.
+
+|
+Third-party
+| Someone other than the Host
+
+
+
+=====
+
+
+
+|
+Contact reason
+|
+Definition and action
+
+|
+Contact reason
+
+- Problems with guests > Reporting an injury or property damage > Japan Host Insurance claims
+
+- Problems with your reservation > Reporting an injury or property damage > Japan Host Insurance claims
+
+Workflow:Japan Host Insurance claims
+|
+Transfer if:
+
+- All additional cleaning fee, damage or liability claim cases related to Japan reservations
+
+|
+Urgent transfer
+
+The host reports any of the following incidents (a Resolution Center request is not required for these cases):
+
+- Poses significant media threat
+
+- Poses significant legal threat
+
+- The case involves a WhiteGlove user
+
+- Serious injury (in the place to stay) resulting in medical attention
+
+- High value loss at $10,000 USD or higher
+
+- Human trafficking
+
+- Flooding in the place to stay caused by an Airbnb guest (currently happening or past)
+
+- Severe fire in the place to stay
+
+- Missing person at risk of death or serious harm, or in the aftermath of a disaster
+
+- Theft of guest's personal items at the place to stay during the reservation
+
+- Gas leak in the place to stay (immediate risk of physical harm or medical attention)
+
+|
+Non-urgent transfer
+
+- The Resolutions Center case has already reached 72 hours and the host has clicked on 'Involve Airbnb'
+
+- The host reports they are unable to submit a Resolution Center claim
+
+- Ex:
+
+- Technical error with the Airbnb site
+
+- The guest is suspended
+
+- User has inquiries about the Japan Host Insurance program and its coverage
+
+
+
+=====
+
+
+
+|
+When is it appropriate to ping an Expert?
+|
+External Specialists:
+
+- After consultation with Leadership and additional guidance is needed, Leadership should message on behalf of the external Specialists they are assisting
+
+Internal specialists:
+
+- If both you and your Leadership are unclear as to whether the issue should be handled by the Claims team:
+
+- Allow 5 minutes for the Expert to reply to your question
+
+- If the Expert has not responded to your question within 5 minutes, let them know that you’ll be reaching to the other Expert available and contact the other Expert for support
+
+|
+When is it not appropriate to ping an Expert?
+|
+
+- You have not yet discussed the issue with your Leadership
+
+- A Claim issue has been identified, but it is not urgent
+
+- In this case, you should attempt general transfer
+
+|
+Which Expert to Ping?
+|
+Depending on the inquiry, you want to reach the correct Expert to best assist with your question in a timely manner.
+
+|
+How to get in touch with an Expert
+|
+
+- In AirWave, locate the scheduled expert that best matches your question and user issue
+
+- No need to say hello. Experts are very busy, so it's important to present your full case and question in the first message you send to an Expert.
+
+- When messaging an Expert, your first message must contain:
+
+- A brief description of your issue or question.
+
+- A link to the relevant case, listing, or reservation associated with the issue.
+
+- How the Expert can help, or what sort of help you are requesting.
+
+- Ex: What is the ideal outcome that the Expert can help with?
+
+
+
+=====
+
+
+
+| Change log | Published date
+
+| PN-5084 | All teams tabs > Host damage protection requests section | Added transfer reason for Minnesota Reimbursement Insurance Policy | Jyoti Yadav | Dec 9, 2026
+
+| TU-19232 | Tune-up: Set default Translation/Publishing values – Transfers | AM | Nov 2, 2026
+
+| TU-16703 | Safety-China only tab | Updated headings | Sarah Miller | Aug 3, 2026
+
+| Safetyhub deprecation|  Janki | Apr 21, 2026
+
+| KM-43430 | Best Practices> Under Dont's | Added the correct teams name | Prakriti Pokhrel | Jan 15, 2026
+
+| KM-43430 | All teams>  | worded corectly | Prakriti Pokhrel | Jan 15, 2026
+
+| All Teams tab > When not to transfer to Claims | removed the link to an archived WF| Leslie | Nov 6, 2025
+
+| KM-43582 | All Teams tab > When not to transfer to Claims | Updated word from “Inquires” to “Inquiries” in the first bullet | Leslie | Nov 4, 2025
+
+| KM-43583 | All Teams tab > For Homes and Experiences reservations > Host damage protection requests > When to transfer to Claims | fixed spacing in the “Transfer to Safety workflow” article | Leslie | Nov 4, 2025
+
+| KM-43584 | All Teams tab > Community disturbance and unsafe listings | fixed spacing in the “Transfer to Safety workflow” article | Leslie | Nov 4, 2025
+
+| KM-43581 | All teams Tab > About the workflow section > If a case is already assigned to the Claims team > Slight wording update - 'Update the case assigned to you...' | Ruchi Monga | Nov 4, 2025
+
+| KM43585 | All teams tab > For service only, and Get in touch with an expert sections > Typo/Space update only | Ruchi Monga | Nov 3, 2025
+
+
+
+=====
+
+
+
+|
+Contact reason and workflow
+|
+Definition and action
+
+|
+Contact reason:
+
+- Problems with guests > Reporting an injury or property damage > Damaged or missing guest property
+
+- Problems with your reservation > Reporting an injury or property damage > Damaged or missing guest property
+
+Workflow: Damaged or stolen guest property
+|
+Transfer if:
+
+- Case involves a report of damaged or stolen guest property at the listing during the stays reservation
+
+Do not transfer if:
+
+- The user has general inquiries about Airbnb’s policies
+
+|
+Urgent transfer
+
+If any of the following applies:
+
+- There’s an active reservation:
+
+- Contact made during an ongoing reservation
+
+- A reservation set to begin within 6 hours
+
+- A reservation that ended fewer than 6 hours ago
+
+- The case has Media involvement:
+
+- A story has been printed or broadcast
+
+- A journalist has contacted Airbnb regarding the claim or claimant
+
+- The case has Legal involvement:
+
+- A user has provided Airbnb with a letter of representation
+
+- An attorney has contacted us on behalf of the claimant
+
+- The case involves a WhiteGlove user
+
+|
+Non-urgent transfer
+
+- If the criteria for urgent escalation doesn't apply
+
+
+
+=====
+
+
+
+|
+Transferring team
+|
+Reason and workflow
+|
+Transfer flow
+
+|
+Dispatch
+| For a report of damage to or theft of property belonging to the home host or guest which occurred during a home, experience, or service reservation. |
+
+- For active reservations:
+
+-
+Create a new case and transfer to Claims
+
+- Select appropriate contact reason, refer to the All teams tab
+
+- Macro:
+
+-
+
+-
+
+- Set group: CLAIMS
+
+- Priority:
+
+- If the urgent transfer criteria is met: Urgent
+
+- If the urgent transfer criteria is not met: Normal
+
+- Add notes and complete the transfer
+
+- For inactive reservations:
+
+- Transfer the original or Airbnb bot case to the claims
+
+- Select appropriate contact reason, refer to the All teams tab
+
+- Macro:
+
+-
+
+-
+
+- Set group: CLAIMS
+
+- Priority:
+
+- If the urgent transfer criteria is met: Urgent
+
+- If the urgent transfer criteria is not met: Normal
+
+- Add notes and complete the transfer
+
+
+
+=====
+
+
+
+|
+Contact reason to use to transfer to Claims
+|
+Definition and action
+|
+Workflow
+
+|
+Damaged or missing guest property
+|
+Transfer if:
+
+- Case involves a report of damaged or stolen guest property during a service or experience reservation
+
+Do not transfer if:
+
+- The user has general inquiries about Airbnb’s policies
+
+| Damage or injury during services or experiences
+
+|
+Experiences and Services Liability Insurance
+|
+Transfer to Claims if:
+
+- If a service host contacts us to report damages to their property caused by a home host and host liability insurance claim has already been submitted
+
+Do not transfer if:
+
+- If a service host contacts us to report damages to their property caused by a home host but a claim hasn’t been submitted
+
+- Instead, advise the service host to submit a liability claim, refer to Damage or injury during services or experiences
+
+|
+
+|
+Host damage protection requests for homes
+|
+Transfer if:
+
+- If a service host contacts us to report damages to their property caused by a guest and there’s a service reservation attached AND the home host has submitted a Resolution Center claim and asked Airbnb for Help
+
+Do not transfer if:
+
+- The home host has not submitted a Resolution Center claim and asked Airbnb for Help
+
+|
+
+
+
+=====
+
+
+
+|
+Contact reason
+|
+Definition and action
+|
+Workflow
+
+|
+
+- Problems with guests > Reporting an injury or property damage > Host liability insurance claims for homes
+
+- Problems with your reservation > Reporting an injury or property damage > Host liability insurance claims for homes
+
+|
+Redirect to TPA or carrier if:
+
+- The Claim status in AirCare is In Progress with TPA/carrier
+
+- Do not share the AirCare status with the user, just let them know that the case is with the TPA or carrier and to reach out to them
+
+Transfer to Claims if:
+
+- The user or claimant’s question is unrelated to the HLI Claim, but is related to an AirCover issue
+
+Does not include:
+
+- General inquiries about Airbnb’s policies
+
+- Hotel accommodations booked through Airbnb Travel , LLC are not eligible for coverage under the Host liability insurance and should not be transferred to Claims. The reservation page will have the banner across it:
+
+- Inform the host of this, apply macro:
+
+| Host liability insurance claims
+
+
+
+=====
+
+
+
+|
+Contact reason
+|
+Definition and action
+|
+Workflow
+
+|
+Problems with guests > Reporting an injury or property damage > Experiences and Services Liability Insurance
+
+Problems with your reservation > Reporting an injury or property damage > Experiences and Services Liability Insurance
+|
+Redirect to TPA or carrier if:
+
+- The Claim status in AirCare is In Progress with TPA/carrier
+
+- Do not share the AirCare status with the user, just let them know that the case is with the TPA or carrier and to reach out to them
+
+Transfer to Claims if:
+
+- The user or claimant’s question is unrelated to the ELI Claim, but is related to an AirCover issue
+
+Does not include:
+
+- General inquiries about Airbnb’s policies
+
+- Hotel accommodations booked through Airbnb Travel , LLC are not eligible for coverage under the Host liability insurance and should not be transferred to Claims. The reservation page will have the banner across it:
+
+- Inform the host of this, apply macro:
+
+| Experiences & Services liability insurance claims
+
+|   |   |
+
+
+
+=====
+
+
+
+If you are working a Safety case that also contains a Claims issue:
+
+- Advise the user that you will be handling the Safety part of their case first and then transferring the case to a AirCover Specialist:
+
+- Apply macro:
+
+- Advise the user to keep any receipts or documentation relating to their claim while you work on the Safety case
+
+- After the Safety issue is completely resolved from the reporter's point of view, inform user that the case will be transferred to the relevant team, apply macro:
+
+- Create a new Claims case and transfer this case to internal Claims team:
+
+- Select contact reason:
+
+- Problems with guests > Reporting an injury or property damage > China Host Insurance (Host Guarantee requests)
+
+- Problems with guests > Reporting an injury or property damage > China Host Insurance (Host Protection Insurance claims)
+
+- Problems with your reservation > Reporting an injury or property damage > China Host Insurance (Host Guarantee requests)
+
+- Problems with your reservation > Reporting an injury or property damage >China Host Insurance (Host Protection Insurance claims)
+
+- Apply macro:
+
+- Set group: Claims
+
+- Add a summary of your case in the notes and complete the transfer flow
+
+
+
+=====
+
+
+
+|
+Contact reason
+|
+Definition and action
+|
+Workflow
+
+|
+Your account and reviews > Login, verification, and security > Appealing an account suspension or removal
+| Transfer if:
+
+- The user account is suspended with a Claims suspension reason
+
+Do not transfer if:
+
+- The user has canceled the account and no Claims suspension is present
+
+| Appeal account suspension
+
+|
+Urgent transfer
+
+| Reasons to transfer:
+
+- The user has an ongoing reservation or reservation starting within 48 hours
+
+- Do not transfer urgently if the user has another open case relating to the suspension with a Specialist assigned.
+
+|
+Non-urgent transfer
+
+| Reasons to transfer:
+
+- If the criteria for urgent transfers doesn't apply
+
+- The user has an ongoing reservation or reservation starting within 48 hours, but the user has another open case relating to the suspension with a Specialist assigned
+
+
+
+=====
+
+
+
+Do not transfer to Claims if a user contacts CS for:
+
+- Inquiries related to how to submit a host damage protection reimbursement request or a claim under Host or Experiences liability insurance
+
+- Inquiries unrelated to a new or an ongoing claim
+
+- Policy or Terms-related inquiries unrelated to an ongoing claim
+
+- Reservation payments inquiries
+
+- Reservation cancellation inquiries unrelated to a claim or a reimbursement request
+
+- In most scenarios, educate the Full Access Co-Host or Listing Owner that they should submit a RC reimbursement request. If needed, assist them in submitting the request, and refer to the (AirCare) Host Damage Protection requests article > All Teams tab.
+
+- Safety inquiries with no property damage or injuries, refer to Transfers to Safety workflow instead
+
+- Claims queries related to guest travel insurance or reservation insurance, refer to the relevant workflow:
+
+- Guest travel insurance - USA
+
+- Stay Protection in Australia
+
+- A full-access Co-Host (who isn't the Request Manager) or any other tiers of Co-Hosts (ex: view-only) asking questions about an ongoing Host damage protection reimbursement request or wants to escalate the request to Airbnb
+
+
+
+=====
+
+
+
+|
+Reason
+|
+Refer to workflow
+
+| A Host has general questions about AirCover for Hosts protection | About AirCover for Hosts
+
+| A Host reports damage, loss or unexpected cleaning caused by a guest, their invitee or pets during an Airbnb stay | (AirCare) Host Damage Protection requests
+
+| A guest reports that their property is damaged or stolen from an Airbnb listing | Damaged or stolen guest property
+
+| A guest or a third-party reports bodily injury or property damage for incidents that happened during Airbnb stays | Host liability insurance claims
+
+| A guest or a third-party reports bodily injury or property damage for incidents that happened during Airbnb Experiences | Experiences & Services liability insurance claims
+
+
+
+=====
+
+
+
+If the following criteria are met and the case sensitivity level is high, Safety Specialists should keep all the Claims inquiries for the internal team to handle and transfer to the Claims team as urgent transfer.
+
+- Media/Legal risk cases
+
+- The user has contacted a lawyer/filed a complaint with China AIC/published the case to the media
+
+- If the user is only threatening or warning, no need to transfer, please comfort the user and guide the user to file the insurance claim
+
+- Involves White Glove user
+
+- Case requires Stakeholders notification
+
+- The subject guest has been confirmed as deceased, Host isn’t willing to open Resolution Center for Claims issues
+
+- The subject guest is on a risk (for suicide or self harm), Host felt uncomfortable to collect the money from guest in Resolution Center
+
+- Or any other scenarios that Safety Specialist think it’s not appropriate to allow Host to reach out guest again in the later claim process
+
+
+
+=====
+
+If you're working a Safety case that also contains a Claims issue during homes, services, or experience reservation:
+
+- Advise the user that you'll be handling the safety concern of their case first and will then transfer the case to a AirCover Specialist:
+
+- Apply macro:
+
+- Discretionary losses can be taken relating to the Safety aspect of the case
+
+- Important: Any payments related to property damage or additional unexpected cleaning should be handled by the Claims team
+
+- Advise the user to keep any receipts or documentation relating to their claim while you work the Safety case
+
+- After the Safety issue is completely resolved from the reporter's point of view, create a new case for Claims and transfer
+
+- Concurrently handling may be required for certain sensitive issues, as needed create a new case for Claims and transfer
+
+
+
+=====
+
+
+How can I identify the appropriate program or workflow to refer to for a user’s inquiry?
+
+Refer to the Transfers to Claims article to find the definition, escalation scenario, and workflow for each contact reason or program. Additionally, you can find more detailed information about individual programs in the respective workflows, particularly in the 'General Information' tab.
+
+What should I do if the Host or Request Manager is unsure about who is responsible when filing a claim?
+
+Inform the Host or Request Manager that it is critical to identify a responsible guest and reservation to file a Resolution Center claim and to be eligible for Aircover for Host consideration. Specialists should never advise the users to pick or create a reservation.
+
+
+
+=====
+
+>
+
+- Statuses and what it means:
+
+- NEW: Insurance Form has been submitted but has not been sent to then TPA/Carrier
+
+- IN_PROGRESS: Claim has been sent successfully sent to the TPA/Carrier
+
+- CLOSED: Claim has been closed by Carrier/TPA
+
+- If the claim status is New or has not yet been sent to the Carrier or TPA:
+
+- Inform the user that a representative from the Carrier or Third Party Adjuster (TPA) will be reaching out to them to provide further assistance
+
+- If safety issue isn’t resolved yet, continue to assist the user on the case
+
+- If the safety issue is resolved, solve the case
+
+- If the claim status is IN_PROGRESS with TPA/carrier or FNOL dispatched or CLOSED:
+
+- Share the contact information of the TPA/carrier
+
+- Click on the claim to find additional details
+
+- Apply macro:
+
+=====
+
+
+Note: The guidelines below are specifically for non-Washington state Host Damage Protection requests
+
+Do familiarize yourself with how the Claims team works and set expectations accordingly
+
+- Once the Request Manager involves Airbnb to mediate on a Resolution Center claim, it will be sent for a review to a specialized team that primarily communicates through email.
+
+- Once a dedicated point of contact is assigned, the user will receive email from resolutions@airbnb.com with email subject: Airbnb Reimbursement Request [CLSF-########] [RESO CODE]. Replying directly to this email is the best way to reach the point of contact who is the most knowledgeable on the claim.
+
+- If a user notes that they have not received any emails, ask them to check their spam or junk inbox. You can also confirm with the users that the email address on their Airbnb account is up to date.
+
+
+
+=====
+
+
+
+If any of the following applies:
+
+- Property damage or theft at the place to stay above $14,000 USD
+
+- Flooding in the place to stay caused by an Airbnb guest (active or inactive reservations)
+
+- Fire in the place to stay (active or inactive reservations)
+
+- Party in the place to stay
+
+- Identity theft at the place to stay during the reservation
+
+- Ex: Stolen or compromised driver’s license, Passport, ID card, Social security card, Bank statements, Credit cards, etc.
+
+- The case has media involvement:
+
+- A story has been printed or broadcast
+
+- A journalist has contacted Airbnb regarding the claim or claimant
+
+- The case has legal involvement:
+
+- A user has provided Airbnb with a letter of representation
+
+- An attorney has contacted us on behalf of the claimant
+
+- The case involves a White Glove user
+
+
+
+=====
+
+
+
+- Don't share information outside of the All Teams tab of the workflows. Sharing information outside the workflow may lead to unrealistic expectations or misunderstandings. Help Center article links and contents are exceptions, as these are user-facing.
+
+- You can find the list of articles on the Help Center section located on the right side of the workflows.
+
+- Don't over promise or assume outcome of the claim:
+
+- To Request Managers: Do not make any promises about the eligibility or the payout amount.
+
+- To guests: Do not make any promises about payment recovery or actions on their accounts.
+
+- Each claim outcome is individually evaluated for eligibility and coverage and it should not be assumed. It is important to avoid making promises or assumptions in order to ensure consistency for user experience.
+
+
+
+=====
+
+
+China Host protection plan coverage eligibility:
+
+- The reservation happened in Mainland China
+
+- The listing is located in Mainland China
+
+- Reservation check-in date is between 1 August 2020 (include) and 29 July 2022 (include)
+
+For China cases involving both Safety and Claims issues, and if above criterias are all met, Safety Specialists should follow this workflow for transferring Claims cases with sensitive safety issues or the further actions regarding non-sensitive claims cases after the Safety issue is completely resolved from the reporter's point of view. Otherwise, refer to the Safety tab in this article.
+
+
+=====
+
+
+
+If the case doesn't meet any of the above criteria Transfers to Claims, Safety Specialist could directly guide the user to work through the Claims process before resolving the Safety case.
+
+Ex:
+
+- For Host Guarantee requests,
+
+- If it's within 60 days after the guest check out, navigate the Host to file a Resolution Center request by applying macro:
+
+- If it's beyond 60 days but within 2 years after the guest checkout date, please provide the user the HG FNOL link directly
+
+- For Host Protection Insurance claims, apply macro: Claims:: CHPP:: Involve PICC
+
+
+
+=====
+
+
+
+- Refer to the Transfers to Claims workflow when a case needs to be transferred to the Claims team and how to do it correctly.
+
+- Only transfer if it is explicitly stated in either the Transfers to Claims workflow or respective workflow for the program (ex: Host damage protection requests, Host liability insurance claims, etc.).
+
+- Leave clear and detailed notes to help the Claims team understand the issue better and assist the user more efficiently.
+
+- Always document the transfer reason and user’s inquiry or request, as well as any expectation you may have set with the user on the case.
+
+
+
+=====
+
+>
+
+- Discretionary losses can be taken relating to the Safety aspect of the case
+
+- Important: Any payments related to property damage or additional unexpected cleaning should be handled by the Claims team
+
+- Advise the user to keep any receipts or documentation relating to their claim while you work the Safety case
+
+- After the Safety issue is completely resolved from the reporter's point of view, create a new case for Claims and transfer
+
+- Concurrently handling may be required for certain sensitive issues, as needed create a new case for Claims and transfer
+
+
+
+=====
+
+>
+
+- Update admin notes
+
+- If safety issue isn’t resolved yet, continue to assist the user on the case
+
+- If the safety issue is resolved, solve the case
+
+- If an HLI/ELI claim exists related to the reservation:
+
+- Note: Do not share the status of the claim with the user. The statues are for internal use only.
+
+- Check the status of the claim
+
+- Navigate to Support > Aircover for Hosts > Host/Experience Liability Insurance section
+
+
+=====
+
+>
+
+- If safety issue isn’t resolved yet, continue to assist the user on the case
+
+- If the safety issue is resolved, solve the case
+
+- If the user has already contacted the TPA or carrier and the user appears to be unhappy with the TPA or carrier’s response (or lack of response) for whatever reason:
+
+- As needed, create a new case and transfer to Claims
+
+|
+
+- Open the Transfer tool
+
+- Select the claim status and appropriate reasons
+
+- Macros:
+
+-
+
+=====
+
+>Transfer flow
+
+|
+Transfer reasons
+
+- For reports of bodily injury incident which occurred during a home, experience, or service reservation
+
+- If there’s a report of damage property belonging to someone other than the home host or guest which occurred during a home, experience, or service reservation
+
+- For a report of damage to or theft of property belonging to the home host or guest which occurred during a home, experience, or service reservation, go to the
+
+=====
+
+>Transfer flow
+
+|
+Transfer reasons
+
+- For reports of bodily injury incident which occurred during a home, experience, or service reservation
+
+- If there’s a report of damage to property belonging to someone other than the home host or guest which occurred during a home, experience, or service reservation
+
+- For a report of damage to or theft of property belonging to the home host or guest which occurred during a home, experience, or service reservation, go to the
+
+=====
+
+>All other contact reasons section below
+
+Workflow
+
+- Check if a HLI/ELI claim exists for the reservation:
+
+- Navigate to Support > Aircover for Hosts > Host/Experience Liability Insurance section
+
+- If an HLI/ELI claim does not exist related to the reservation in question:
+
+- Advise the user to submit an liability insurance claim
+
+- For home reservations:
+
+- Direct the user to the Help Center article:
+
+=====
+
+>Transfers to Safety
+
+- If there is no other Safety related concern, solve the case
+
+- If an HLI/ELI claim exists related to the reservation:
+
+- Note: Do not share the status of the claim with the user. The statuses are for internal use only.
+
+- Transfer to Claims
+
+|
+
+- Contact reason:
+
+- Host liability insurance
+
+- Experiences & Services liability insurance
+
+- Macros:
+
+-
+
+=====
+
+>All other contact reasons section below
+
+Workflow
+
+- Check if a HLI/ELI claim exists for the reservation:
+
+- Navigate to Support > Aircover for Hosts > Host/Experience Liability Insurance section
+
+- If an HLI/ELI claim does not exist related to the reservation in question:
+
+- Advise the reporter to submit a liability insurance claim
+
+- For home reservations:
+
+- Direct the user to the Help Center article:
+
+=====
+
+>
+
+- Add a relevant reservation code
+
+- Set group: Claims
+
+- Add notes
+
+- Link to the guest or Host case (whichever is applicable)
+
+- Any relevant information the user provided
+
+- Current contact details: phone, email etc.
+
+- Complete the transfer
+
+
+
+=====
+
+>
+
+- Set group: CLAIMS
+
+- Priority:
+
+- If the urgent transfer criteria is met: Urgent
+
+- If the urgent transfer criteria is not met: Normal
+
+- Add notes and complete the transfer
+
+- For inactive reservations:
+
+- Transfer the original or Airbnb bot case to the claims
+
+- Select appropriate contact reason, refer to the All teams tab
+
+- Macro:
+
+-
+
+=====
+
+>Transfer flow
+
+|
+Dispatch
+| For a report of damage to or theft of property belonging to the home host or guest which occurred during a home, experience, or service reservation. |
+
+- For active reservations:
+
+-
+Create a new case and transfer to Claims
+
+- Select appropriate contact reason, refer to the All teams tab
+
+- Macro:
+
+-
+
+=====
+
+>
+
+- Set group: CLAIMS
+
+- Priority:
+
+- If the urgent transfer criteria is met: Urgent
+
+- If the urgent transfer criteria is not met: Normal
+
+- Add notes and complete the transfer
+
+
+
+=====
+
+
+
+- Advise the user that you'll handle their Safety issue as priority and then handoff to Claims.
+
+- Once the user submits the Host liability insurance (HLI) or Experiences & Services liability insurance (ELI) claim, a third-party claims adjuster (TPA) appointed by the insurer or a member of the AirCover team will get in touch with the user to discuss the claim and gather information.
+
+
+
+=====
+
+
+Important:
+
+- Below is not a comprehensive list of all transfer scenarios and the examples should serve as a general guideline for you to determine which team or workflow to follow.
+
+-  A Resolution Center claim must be opened before transferring to Claims, unless there’s an exception outlined.
+
+
+
+=====
+
+
+
+For global Claims team:
+
+If a user contacts via messaging or the person on the phone does not speak English or Mandarin:
+
+- Gather details about the scenario
+
+- Provide support options to the user
+
+- Inform the user that a specialized team will be in contact soon
+
+- Transfer the case as urgent
+
+
+
+=====
+
+
+Safety and Claims partners handle first touch for urgent or sensitive cases to be transferred to internal specialists after the first touch. In this article, CS can find the contact reasons that the Claims team may handle, and when the cases will require an urgent or a non-urgent transfer to Claims.
+
+
+=====
+
+>Suggestions will show after typing in the search input. Use the up and down arrows to review. Use enter to select. If the selection is a phrase, that phrase will be submitted to search. If the suggestion is a link, the browser will navigate to that page.
+
+
+
+=====
+
+
+
+In this article, CS can find the contact reasons that the Claims team may handle and when cases require an urgent or a non-urgent transfer to Claims.
+
+
+
+=====
+
+>
+
+- Set group: Claims
+
+- Add notes and complete the transfer
+
+
+
+=====
+
+
+For host damage protection, Japan host insurance claims, damaged or stolen guest property, or appeals. For details of what these could mean, refer to the All teams tab.
+
+
+=====
+
+
+If a service or experience host reports damages to their property caused by the guest, refer to Transfers to Resolutions 2 Services and Experiences (R2SE)

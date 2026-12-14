@@ -1,0 +1,4299 @@
+
+
+|
+Article
+|
+When to transfer
+|
+Contact reason
+
+|
+Data privacy incident
+|
+
+- The user is unable to verify their phone number and the same number is verified on another user's account
+
+- The user has received a message on their phone number about a reservation they haven't made
+
+- The user is unable to create an account with their email, as it is added on another user's account
+
+- The user has received an email about a reservation they haven't made and they do not have an Airbnb account with verified email
+
+- A user contacts Airbnb about the deletion of their account without their consent, they complain about their account deletion, or user explicitly mentions deletion
+
+|
+Reporting a data privacy violation
+
+|
+Guest standard house rule violations
+|
+The unauthorized pet(s) issue has been resolved and the host is requesting an exemption from hosting Assistance Animals
+|
+Host damage protection requests for homes
+
+Unauthorized guests or prohibited pets
+
+|
+Listing status eviction report
+|
+
+- If a host is requesting documentation that confirms that they are not actively hosting on Airbnb (US only)
+
+- Note: If the host needs assistance with cancellations, create a separate case for the documentation request for actively not hosting and assist them with the cancellations
+
+- If the host threatens legal action against Airbnb
+
+|
+
+- I'm no longer able to host this reservation
+
+- Check-in, checkout, and listing access
+
+- Rebooking a reservation
+
+| Currency and exchange rates |
+
+- If Australian Users reach out and have concerns about currency related dispute on the listings they are looking to reserve or have reserved, refer to Australian Competition & Consumer Commission (ACCC) compensation
+
+- If users from other regions reach out with concerns about “$”currency display (claim that confusion of currency display that the $ displayed on the page was other "$" currency.) particularly involving the currencies mentioned in the table. (i.e. NZ User booked listing in Canada. User thought the "$" currency was NZD, but it was charged as USD)
+
+| Currency and exchange rates
+
+|
+Listing or account ownership dispute
+
+|
+
+- If a user contacts us about a listing ownership dispute:
+
+- Take notes about the user's report—include details:
+
+- Name(s)
+
+- Email
+
+- Link to the listing
+
+- Specific claim/allegation
+
+- Kindly explain that a colleague on another team will review their case and be in touch.
+
+- Avoid making statements or promises about how we will handle their request
+
+- If a UK government authority, social housing landlord or lawyer representing the former contacts us regarding deactivating a listing for breaching the Prevention of Social Housing Fraud Act 2013 (social housing)
+
+- If the user who is contacting requests information regarding the practices and legal obligations of Airbnb that are beyond the scope of CS
+
+|
+Listing ownership dispute
+
+|
+Spam or inappropriate messages
+
+|
+If a user reports any discriminatory message(s)
+|
+Reporting prohibited content
+
+|
+Physical violence
+
+|
+
+- If there is a pushback from the user about their data rights
+
+- If the request is related to taxes
+
+|
+Physical assault
+
+|
+Harassment and threats
+|
+
+- If the case you're reviewing qualifies as discriminatory language or is a violation of the nondiscrimination policy, transfer back to Regulatory Response team
+
+- If the language qualifies as discriminatory language or is a violation of the nondiscrimination policy
+
+- Check Nondiscrimination policy violationsarticle
+
+|
+Abusive and manipulative user
+
+|
+Contact from consumer, regulatory agency contact, or tax authority
+
+|
+If the user claims they represent a regulatory or consumer protection agency:
+
+-
+Confirm if they have an Airbnb account
+
+-
+If not, refer to the Creating a ticket for non-Airbnb users workflow
+
+-
+Gather the person's name, email, and reason for contacting Airbnb to include in the notes
+
+| Consumer protection agency complaint
+
+|
+Listings in disputed regions
+
+| If a user feels Airbnb’s policy is discriminatory. |
+
+-
+Legal case against Airbnb
+
+-
+Reporting discrimination
+
+|  | If a user contacts regarding the STR complaints in Portugal and Spain | Listing registration and regulations
+
+|
+Hosting regulations violation
+
+|
+Reasons to transfer:
+
+-
+If the caller claims to represent local government, gather the following information:
+
+-
+Name.
+
+-
+Email.
+
+-
+Reason for contacting Airbnb.
+
+-
+If the person is calling in and is not an Airbnb user, see the workflow Creating a ticket for non-Airbnb users.
+
+-
+If a user shares an official government document or legal notice with us.
+
+-
+If a user report concerns about Hosting legitimacy (for non-trip/booking related) by citing specific law, transfer to Regulatory response.
+
+|
+Hosting regulations violation
+
+|
+India PAN ID or Tax Collected at Source (TCS) Requirements
+
+|
+If a guest pushes back and states that the added PAN ID is valid
+|
+Collecting local taxes
+
+|
+Community disturbance
+|
+Neighborhood Support tab:
+
+-
+If the neighbor complaint is about hosting legitimacy for Non-EEA listing
+
+-
+If the neighbor complaint is about hosting legitimacy for EEA listing, refer to the Digital Services Act (EU) and Online Safety Act (UK) workflow.
+
+|
+
+-
+Reporting a party or event in an Airbnb listing
+
+-
+Neighbor complaint
+
+|
+Sharing Economy Reporting Regime Australia
+
+|
+
+-
+If a user pushes back about the details shared by Airbnb with the Australian Taxation Office (ATO) and Sharing Economy Reporting Regime (SERR)
+
+-
+If a user threatens to involve a regulator or file a case against Airbnb for sharing data with ATO and/or SERR
+
+-
+If a user claims we have violated their privacy rights under General Data Protection Regulation (GDPR) or any other local laws
+
+| Reporting tax info to authorities
+
+|
+Health and safety requirements for Airbnb stays (COVID-19)
+
+|
+
+-
+Only transfer to Regulatory Response if any of the criteria qualify under the Nondiscrimination policy violations workflow
+
+-
+Do not transfer to the Regulatory Response team if, at any stage, the user claims to have been discriminated against because of wearing/not wearing masks
+
+-
+If a guest reports discrimination because of not getting vaccinated due to medical reason or religious exemption
+
+| NA
+
+|
+Tax exemption request
+
+|
+
+-
+If a reservation is over and the guest requests exemption from a system-generated local tax charge in a market where Airbnb collects and remits, and the listing is not located in Italy
+
+-
+If a Host asks to opt out from local tax collection and remittance by Airbnb on their behalf and cite specific laws or documents
+
+-
+If a guest requests exemption from Canadian taxes and meet both of the following criteria:
+
+-
+Has a FN (First Nations) ID
+
+-
+The Host's listing is located on FN land
+
+-
+To determine whether a listing is located on First Nations land, refer to the Government of Canada's interactive First Nations Land maps
+
+-
+If an Italian guest requests an exemption from local taxes and replies with the form filled out in attachments
+
+|
+Requesting a tax exemption because of local laws
+
+|
+
+| User who is reporting that they are the owner of the account knows the other party | Account ownership dispute
+
+|
+Tax inquiry forms for short-term and contract workers
+
+| If CS is contacted by a service provider that has questions on the tax forms they’ve received, transfer to Regulatory Response. | Requesting service provider tax forms
+
+|
+Taxes on earnings (US)
+
+|
+
+-
+If there is an error and the Host should have received 1099 K/1042-S
+
+-
+If a user wants to submit taxpayer information via paper form
+
+-
+If a host attaches a tax form indicating that they have been requested by us to upload this information
+
+-
+If a Host wants to make retroactive changes to their taxpayer assignments via entering a new form and removing the old one, or payout routings
+
+-
+If a Host wants an ITIN/W7 letter from Airbnb
+
+-
+When a non-US Host who is subject to US tax is looking to properly file a US Income Tax Return they have to apply for an Individual Taxpayer Identification Number or ITIN
+
+-
+Airbnb can provide them a letter that tells the Internal Revenue Service (IRS) why they should be granted an ITIN
+
+-
+A user contacts requesting Airbnb’s tax ID number (EIN)
+
+-
+A user contacts requesting Airbnb’s W-9 for employee travel expense purposes
+
+-
+A ghosted user is requesting their Tax form or earnings for tax purposes
+
+-
+Third party requesting Tax form on behalf of deceased or incapacitated
+
+-
+Host is requesting 1099 Tax form correction for current or prior years
+
+-
+Before transferring, refer to the 1099 Tax form correction section
+
+-
+Do not escalate if not suggested in this section
+
+-
+If a Host has an active listing in the listed countries, but isn't getting the option to add TPI and it's been more than 24 hours since the Host's listing was published
+
+|
+
+- Income tax reporting and taxpayer collection (US)
+
+- Payout is less than expected
+
+|
+Taxes on listings
+
+|
+All regions:
+
+If a host reports that we're not remitting for the correct listing or jurisdiction or when we're not remitting at all. Refer to the Region-specific guidance section > All regions below for more information.
+
+If, after you edit the listing’s address and GPS details, the listing address or region is still incorrect
+
+Homes
+
+Australia (State of Victoria and Australian Capital Territory only):
+
+- If a host who has listings in Victoria or Australian Capital Territory:
+
+- Requests withdrawal of exemption request
+
+- Requests tax refund for exempted listings/booking
+
+- Reported errors on exemption form
+
+- Reports that tax is still charged even after the exemption form was submitted more than 7 days back
+
+- Asks why tax has not been charged even though they never submitted exemption form
+
+- Pushes back after first follow up and has questions based on the Help Center or this workflow
+
+- Mentions that they will consult or have consulted with SRO (tax office), and reports information mismatch
+
+Canada:
+
+If a guest requests to be exempted from Canadian taxes and meets both of the following criteria:
+
+- The guest has a First Nations ID
+
+- The host's listing appears to be located on First Nations land
+
+India:
+
+If a host reports missing GST from payouts from cancelled or fulfilled reservations
+
+Malaysia:
+
+- If a host provides property tax documentation showing that the listing is in a different tax jurisdiction
+
+- If the occupancy tax rate applied to the reservation is incorrect or does not correspond with the rate listed in the Help Centre article: Areas where tax collection and remittance by Airbnb is available
+
+- If there is a pushback and the host demands a refund of a double payment
+
+New Zealand:
+
+- If the host wishes to apply for the opt-out exemption or change their exemption status.
+
+- The host mentioned they will consult or have consulted with IRD (tax office).
+
+- If a host eligible for the flat-rate credit has questions or concerns about GST charged and remitted.
+
+- Prohosts (non-GST registered) ask that they have listings that are GST registered though the account holder is not GST registered.
+
+Experiences and services
+
+United States:
+
+If a host says we are or are not applying sales tax as expected
+
+Before transferring, refer to the launch tracker to check whether the experience or service category is a taxable category. The tracker information is for internal use only - do not share.
+
+|
+
+-
+VAT, JCT, or GST invoices
+
+-
+Payout details and earnings
+
+-
+Collecting local taxes
+
+|
+Missing payouts
+
+|
+
+-
+If the freeze is related to tax levy
+
+-
+If the user did not get a full payout due to tax withhold, tax levy
+
+| Missing payouts
+
+|
+Service Animal or Emotional Support Animal
+
+ECS Transfers
+
+You'll also need to transfer a separate case to ECS if the guest who contacts us is:
+
+- Reporting refusal of service or differential treatment based on their use of an Service Animal or Emotional Support Animal
+
+- Their home reservation is active (within 48 hours of check-in, until check-out), and
+
+- They’ve confirmed that they’d like rebooking assistance
+
+|
+
+- For reports of discrimination, before transferring, refer to the Discrimination reports and Account removal/suspensions appeals section for specific guidance on when you may need to transfer to Regulatory Response
+
+- If a guest asserts their Emotional Support Animal is legally protected
+
+- If a host denies or wants to cancel a reservation due to the presence of a Service Animal (any location) or Emotional Support Animal (in these jurisdictions) citing legal or compliance reasons
+
+- Host denies or wants to cancel a reservation due to the presence of a Service Animal (any location) or Emotional Support Animal (in these jurisdictions), and there are no Tax/Government exemption flags on the host’s account
+
+- Host asks for documentation about a Service Animal (in any location) or Emotional Support Animal in these jurisdictions
+
+- Host requests or charges additional fees (ex: pet fees, extra cleaning fees) for a Service Animal (any location) or Emotional Support Animal (in these jurisdictions)
+
+-
+Host or guest cites a specific law concerning the acceptance of a Service or Emotional Support Animal
+
+-
+Host is requesting an exemption from hosting Service or Emotional Support Animals
+
+- Reports of misbehaving Service Animals (any location) or Emotional Support Animals (in these jurisdictions) or guest violating house rules subject to below guidelines:
+
+- Check the number of “Assistance Animals: Unreasonable Behavior reported by Host” strikes on the guest’s account
+
+- If there are more than 5 strikes, transfer to Regulatory Response
+
+- If a guest or host asks Airbnb to have a phone call as a reasonable accommodation or asks for some other type of reasonable accommodation under local law or equality or disability law due to Digital Accessibility concerns (including due to their disability).
+
+|
+
+- Reporting an issue with a service animal or emotional support animal
+
+- Questions about Airbnb's accessibility policies
+
+- Price breakdown
+
+- Questions about Airbnb's Nondiscrimination Policy
+
+- Reporting discrimination
+
+- About Host damage protection and insurance programs (AirCover for Hosts)
+
+- Appealing an account suspension or removal
+
+- Other house rules violations
+
+|
+Issues with listing accessibility features
+
+|
+
+-
+If the guest reports that they feel discriminated against
+
+-
+If a guest or host asks Airbnb to have a phone call as a reasonable accommodation or asks for some other type of reasonable accommodation under local law or equality or disability law due to Digital Accessibility concerns (including due to their disability)
+
+|
+Problems with accessibility amenities (grab bars, ramps, etc.)
+
+|
+Co-hosting
+| If a co-host gets governmental and regulatory complaints |
+
+-
+Co-hosting and hosting teams
+
+-
+Setting up a payout method
+
+-
+Payout is less than expected
+
+-
+Missing payouts
+
+-
+Confirming your business details
+
+| Neglect and endangerment |
+
+-
+If there is a pushback from the user about their data rights:
+
+-
+If the request is related to taxes
+
+-
+If the appealing user's violation no longer qualifies for removal under the removal reason, but does require review by another team (ex: User was ghosted for sex work, but after reviewing the appeal, the incident falls under Non-discrimination policy needing Regulatory response review): after completing your appeal review, tell the user that we need to review with another team.
+
+|
+
+-
+Neglect and endangerment
+
+|
+Neglect and endangerment Neglect and endangermentData deletion request
+
+|
+
+- There is a partial deletion request from a user traveling to Japan
+
+- There is a pushback from a user about submitting the request through the portal
+
+-
+A user wants to cancel or stop their deletion request, and it is within 7 days
+
+- A ghosted user requests for data deletion
+
+- A third party contacts us to permanently delete the account of deceased or incapacitated
+
+- A guest requests to delete their sensitive data image that was sent to Host on Airbnb message thread
+
+- Note
+
+-
+Both guests and hosts have the ability to unsend any message within a 24-hour timeframe. This feature unsends the message in the message thread but does not permanently remove it from Airbnb systems
+
+- If a guest or host wishes to have their information permanently removed from Airbnb systems, they should escalate the issue to Regulatory Response. For more information, refer to this Help Center article: Manage all your Airbnb messages
+
+- A user requests to delete a phone number from their own account because they are unable to do it online
+
+- A request to delete the account due to new terms and conditions
+
+- A representative of a consumer protection agency contacts us directly
+
+- A person contacting us is a lawyer claiming to represent a user
+
+- A user cites specific laws in their message or email
+
+- Ex: General Data Protection Regulation (GDPR), California Privacy Right Act (CPRA), or California Consumer Privacy Act (CCPA)
+
+- A user refers to a specific channel in their message or email through which they will or have pursued the issue:
+
+- Ex: Better Business Bureau (USA), Consumer Financial Protection Bureau (USA), New York State Attorney General's Office (USA), American Arbitration Association (USA), New South Wales Fair Trading(Australia), Organización de Consumidores y Usuarios, OCU (Spain), Reclame Aqui (Brazil), or Procon (Brazil)
+
+- A user gets technical error while raising data deletion request
+
+- Ex: 404 error, 401 error, page crashed, user entered correct OTP but received error
+
+- If you receive an error while reactivating the account and the error states “Failed to activate User. Please cancel the in progress account erasure request within privacy and sharing > data request features before retrying.”
+
+- A user contacts Airbnb about the deletion of their account without their consent, they complain about their account deletion, or user explicitly mentions deletion.
+
+| Deleting your personal data from Airbnb
+
+|
+Guest travel insurance - USA
+
+|
+
+-
+A guest submits a data request
+
+-
+A guest reports a Nondiscrimination policy violation
+
+|
+
+-
+Purchasing travel insurance
+
+-
+Canceling travel insurance
+
+-
+Filing a new travel insurance claim
+
+-
+Help with an existing travel insurance claim
+
+|
+Middle East and Africa - Registration and government regulations
+
+|
+Saudi Arabia
+
+-
+A host is reaching out because their private or shared room listing was suspended
+
+Dubai
+
+-
+If a host is reaching out because their private or shared room listing was suspended
+
+Turkiye
+
+-
+If a host informs us that they are compliant and can host short-term stays, but their listing was incorrectly changed to DENIED_PENDING status:
+
+-
+Confirm the host has followed the correct steps for reactivating their listing (adding the registration number to the platform), the license number format is correct, but the host is still getting an error
+
+-
+If a host informs that their listing is in DENIED status
+
+-
+Check the listing status before transferring
+
+|
+
+-
+Listing registration and regulations
+
+|
+Major disruptive event cancellations
+
+|
+A resident of Australia requests a consequence-free cancellation and both the following are true:
+
+-
+They request to cancel under the Extenuating Circumstances or Major Disruptive Events policy, and
+
+-
+They booked their reservation before 6 June 2024 with a check-in date after that date
+
+|
+I need to cancel for a reason covered by Airbnb's Major Disruptive Events Policy
+
+|
+APAC (Asia-Pacific) - Registration and government regulations
+
+|
+Australia > New South Wales
+
+If a user ghosted under Tier 3: New South Wales Exclusion contacts us saying that:
+
+They were removed from our platform in error
+
+They were removed more than 5 years ago and they want to reactivate their account
+
+Australia > Tasmania
+
+Reasons to transfer:
+
+If a host is receiving an error while adding their registration number to their listing and they have already checked the registration number with their registration website.
+
+Japan
+
+Requests for registration information or an event homestay permit that a host has uploaded to be reviewed
+
+Requests to update a Host's registration information
+
+Inquires about a listing removed by Airbnb after receiving a notice of Discontinued business (Haigyo-todoke) from the JTA
+
+Inquiries about a calendar block due to reaching their night limit
+
+Regulations in Kyoto, Japan
+
+If a Host's calendar is blocked with the listing registration status of errored_pending and they need additional assistance
+
+If a Host with the listing registration status of errored_pending is requesting to cancel reservations
+
+Korea
+
+When a judicial body or government official requests the deletion of an officetel or goshiwon listing.
+
+When a user threatens legal action due to the deletion of an officetel or goshiwon listing.
+
+When a host receives an error message when trying to add a registration number to their listing.
+
+When a host receives a discrepancy error while updating their registration number.
+| Listing registration and regulations
+
+|
+Canada - Registration and government regulations
+
+|
+British Columbia
+
+Host is receiving an “Address Mismatch” error message when trying to change the provincial registration address (regulations tab) to match the address in the provincial registration application, and the following is confirmed:
+
+The host is adding the exact address provided in the provincial registration application, but still gets an error.
+
+Host wants compensation due to new and strict laws affecting short-term rentals
+
+Ontario > Toronto
+
+If a host does not have an account or a market manager for their hotel or motel
+
+For other reasons to transfer and transfer steps, refer to the Registration and government regulations article > When to transfer to Regulatory Response section
+
+Quebec
+
+If the Host claims they have been blocked from short-term stays even though the information on their listing matches the information on their registration certificate
+
+Prince Edward Islands
+
+If a host does not have an account or a market manager for their hotel or motel
+
+|
+
+- Listing registration and regulations
+
+- Other privacy and sharing settings
+
+|
+Pregnancy and reproductive care
+
+|
+Reason to transfer:
+
+-
+All reports of discrimination related to pregnancy and/or reproductive care should be transferred to Regulatory Response regardless of whether the reservation is active or inactive
+
+|
+
+-
+Questions about Airbnb's Nondiscrimination Policy
+
+-
+Reporting discrimination
+
+|
+COVID-19 cancellation for South Korea
+
+|
+
+-
+If a user reports discrimination, please transfer to Regulatory response as per the Nondiscrimination policy violations workflow
+
+-
+If the user has not made any reports of discrimination, do not transfer to Regulatory Response
+
+|
+Contagious disease concern
+
+|
+EU taxpayer information
+
+|
+
+-
+If the Host receives the error—Invalid format error while adding taxpayer information (TPI) even after following the correct format and steps per the Error while adding taxpayer information section
+
+-
+If the Host pushes back to unfreeze the payout and does not agree to add TPI
+
+-
+If the Host's payout is frozen and informs that they are not part of EU member state
+
+|
+Income tax reporting and taxpayer collection (Non-US)
+
+|
+We stand with #BlackLivesMatter campaign
+
+|
+
+-
+The user states that they do not agree with Airbnb's Nondiscrimination Policy and makes any comments or takes any action that would otherwise violate Airbnb’s Nondiscrimination Policy
+
+-
+If the user requests that their account be deleted in response to the campaign
+
+|
+Questions about Airbnb's Nondiscrimination Policy
+
+|
+Editing payout settings
+
+|
+
+-
+If a Host is unable to update their payout method due to incorrect COR
+
+| Editing your payout preferences
+
+|
+VAT, JCT or GST Inquiries
+
+|
+
+-
+VAT invoices were supposed to be issued but weren't (review the "Missing VAT Invoice" section first)
+
+-
+Service and experience host, with VAT number verified in the account, has never received an email to access invoices
+
+-
+If a host requests missing VAT invoices for services or experiences from the immediate past month, ask them to wait.
+
+-
+For example, if a host reaches out at the beginning of May requesting invoices for April, they might just need to wait a little longer.
+
+-
+The user has incorrect country of residence info
+
+-
+Hosts request a change of residence to/from Brazil, Russia, or Belarus
+
+-
+Issues with Fapiao (China-specific invoices)
+
+-
+Hosts in the following countries were charged VAT incorrectly
+
+-
+Some territories are exempt from VAT or have special rates.
+
+-
+If a host reports missing GST from payouts for canceled or fulfilled reservations
+
+| VAT, JCT, or GST invoices
+
+|
+Australian Competition & Consumer Commission (ACCC) compensation
+
+|
+Reasons to transfer:
+
+-
+A user attaches a letter from their lawyer or court documents
+
+-
+The person contacting us is a lawyer claiming to represent a user
+
+-
+A user states they are going to file a complaint to the ACCC or another AU Consumer Body
+
+-
+Ex: NSW office of Fair Trading, Consumer Protection Western Australia, etc.
+
+-
+The user’s message/email includes either of these phrases:
+
+-
+"This will serve as notice"
+
+-
+"This is a demand letter"
+
+-
+The person contacting us has sent a Specialist a legal document addressed to Airbnb
+
+-
+A user threatens to take legal action
+
+-
+A user's inquiries are about the ACCC legal proceedings, or compensation issues
+
+-
+An AU user raises a complaint or query about currency related issues
+
+| Currency and exchange rates
+
+|
+Restricted & prohibited listings
+
+|
+
+-
+Cases where Airbnb is required to restrict the listing because of a local law or because it presents a legal risk to users.
+
+-
+If a user contacts Airbnb and mentions slave quarters, slave dwellings, plantation homes or housing for enslaved people:
+
+| Reporting a listing that violates Airbnb's standards
+
+|
+Reasonable Adjustments
+
+|
+
+-
+If a guest threatens legal action against the Host or Airbnb as a result of their accommodation request not being fulfilled.
+
+-
+The request for reasonable accommodation is denied, and the guest reports it
+
+-
+There is lack of clarity whether the request and/or the timeline for the accommodation or modification is valid/reasonable
+
+-
+If a Host would like to appeal a listing removal:
+
+-
+Check for a listing level "cannot activate listing" flag due to reasonable accommodation.
+
+-
+If the flag is located, transfer the case to the Regulatory Response team.
+
+-
+Select the contact reason: Reporting discrimination
+
+-
+If there is no flag, apply macro:
+
+-
+If the guest reports that they feel discriminated against, or if the Host stops responding after a guest makes a request based on their disability. Reports of discrimination include: refusal of service, differential treatment, discriminatory language, hateful or offensive comment based on a user's disability or use of a Service Animal or Emotional Support Animal.
+
+-
+If a guest or host asks Airbnb to have a phone call as a reasonable accommodation or asks for some other type of reasonable accommodation under local law or equality or disability law due to Digital Accessibility concerns (including due to their disability).
+
+| Reporting an accessibility adjustment issue
+
+|
+Reporting an accessibility adjustment issuePayout less than expected
+
+|
+If a Host contacts about a tax levy or garnishment on their payout
+|
+Payout is less than expected
+
+|
+Mexico tax regulations
+
+|
+
+-
+Host threatens to involve regulator or initiate proceedings referencing data sharing with their tax authority
+
+-
+Host claims we have violated their privacy rights under GDPR or any other local laws
+
+-
+Host withholdings are incorrect and/or if the Host is looking for refund/reversal of their tax withholding
+
+-
+Do not escalate for refund/reversal if the host doesn’t have an RFC added or if the RFC was added after the payout was sent
+
+-
+Host is missing a withholding certificate or invoice
+
+-
+Host claims their certificates aren't stamped (timbrado)
+
+-
+Host pushes back on provisional and definitive payment
+
+-
+There are other complex tax related queries you can't resolve
+
+|
+
+- Taxes withheld from your payouts
+
+- VAT, JCT, or GST invoices
+
+- Other privacy and sharing settings
+
+|
+New York City - Regulations and registration requirements
+
+|
+
+-
+If a Host contacts us regarding any mismatch errors in relation to name, listing ID or listing address
+
+-
+If a Host pushes back to claim a Class B exemption for listings in New York City
+
+-
+If a Host is unable to enter their registration number for their listing due to Class B listing error
+
+| Listing registration and regulations
+
+|
+Nondiscrimination policy violations
+
+|
+Reasons to transfer:
+
+-
+The home reservation's check-in is more than 48 hours away or the check-out already happened and:
+
+-
+A user reports discriminatory content
+
+-
+A user reports discriminatory speech
+
+-
+A user reports discriminatory treatment
+
+-
+If the service or experience is more than 48 hours from beginning or if the service or experience has completed and:
+
+-
+A user reports discriminatory content
+
+-
+A user reports discriminatory speech
+
+-
+A user reports discriminatory treatment
+
+-
+User reports discrimination outside of platform
+
+-
+User writes something discriminatory in a message or email
+
+-
+Leads should always create a new, separate case to transfer to Regulatory Response, in cases where a user has made discriminatory remarks directed at an employee on the phone
+
+-
+There is no need for any public-facing message to the user in this case. Just include notes with:
+
+-
+A link to the original case
+
+-
+The nature of the hate speech
+
+-
+The discriminatory statement(s) word-for-word as they were said on the call
+
+-
+An approximate timestamp of when on the call it was said
+
+-
+The date and approximate time of the call
+
+|
+
+-
+Questions about Airbnb's Nondiscrimination Policy
+
+-
+Reporting discrimination
+
+|
+Reporting or blocking users
+
+|
+
+-
+If user reports issues related to discrimination or that they were blocked for discriminatory reasons, transfer per the Nondiscrimination policy violations workflow
+
+| Questions about communicating on Airbnb
+
+|
+(AirCare) Host Damage Protection requests
+
+|
+
+-
+If the reimbursement request mentions a Service Animal (SA) anywhere or an Emotional Support Animal (ESA) in the California and New York jurisdictions.
+
+-
+Any other relevant Regulatory Response related issue (ex: data privacy or sharing, consumer protection agency complaint, Legal case against Airbnb, etc.)
+
+|
+
+-
+Host damage protection requests for homes
+
+-
+About Host damage protection and insurance programs (AirCover for Hosts)
+
+|
+Intellectual property (trademark and copyright) violation, plagiarism complaint, and requests about Airbnb’s trademarks (logo, name, brand)
+
+|
+
+- A user pushes back for permission to use Airbnb’s brand, trademark, name, or logo, or is reporting misuse of Airbnb’s trademarks, brand, name, or logo. (Note: Never grant permission to use Airbnb’s trademarks.)
+
+-
+If a user is reporting an intellectual property (trademark, brand, photos, copyright) is used without permission, violation or complaining of plagiarism, regardless of whether they have provided complete notice, the case should be transferred to Regulatory Response
+
+-
+A user reports that they haven't received a response to their report and it has been more than 30 days since they submitted complete notice
+
+| Reporting an intellectual property violation
+
+|
+Request an itinerary or receipt
+
+|
+
+-
+If the guest responds with a pushback citing certain laws for signing a document for legal matters (ex: travel visa purposes)
+
+|
+
+-
+Requesting an itinerary, receipt, or ticket
+
+-
+VAT, JCT, or GST invoices
+
+|
+Data access or portability request
+
+|
+
+-
+When a representative of a consumer protection agency contacts us directly.
+
+-
+When a user attaches a letter from their lawyer or court documents.
+
+-
+When the person contacting us is a lawyer claiming to represent a user.
+
+-
+When a user cites specific laws in their message or email (ex: General Data Protection Regulation (GDPR) or California Consumer Privacy Act (CCPA)).
+
+-
+When a user refers to a specific channel in their message or email through which they'll or have pursued the issue. Ex: Better Business Bureau (USA), Consumer Financial Protection Bureau (USA), New York State Attorney General's Office (USA), American Arbitration Association (USA), New South Wales Fair Trading(Australia), Organización de Consumidores y Usuarios or OCU (Spain), Reclame Aqui (Brazil), and Procon (Brazil)
+
+-
+When a user wants to withdraw a deletion request which is raised within 7 days to raise a data access request online.
+
+-
+When a user’s message or email includes either of these phrases: "This will serve as a notice" or "This is a demand letter"
+
+-
+When a user is getting a technical error while raising a data access or portability request. Ex : 404 error, 401 error, page crashed, or user entered correct OTP but received error.
+
+-
+A user contacts Airbnb about the deletion of their account without their consent, they complain about their account deletion, or user explicitly mentions deletion.
+
+|
+
+-
+Accessing or downloading your personal data
+
+|
+About Airbnb Services and Experiences, booking, and accessibility
+
+|
+
+-
+A a user is reporting discrimination, refer to the Nondiscrimination policy violations workflow
+
+-
+A user contacts you about booking a reservation with their Service or Assistance Animal, refer to the Service Animal or Emotional Support Animal workflow
+
+-
+A user contacts us about the listing's accessibility features, refer to the Issues with listing accessibility features
+
+-
+A user reports an issue with a reasonable adjustment, refer to the Reasonable Adjustments workflow
+
+|
+
+- Finding and booking a reservation
+
+- About Airbnb Experiences
+
+- Managing your listing details
+
+- About Airbnb Services
+
+|
+Assessing a review removal request
+
+|
+Private Information
+
+- Any report in which the Reporter cites concern about the presence of Private Information in a review should be investigated by Airbnb.
+
+- A case should be transferred to RR if any of the following is true about the review:
+
+- If the content mentions any of the following:
+
+- Reporter’s medical or psychological information
+
+- If the review contains Private Information and describes a discrimination issue
+
+- If the review author has 2 or more previous strikes on their account for sharing Private Information
+
+- If the reported violation:
+
+- Does not fit any of the categories or examples in the table below and you believe the review contains information that would not ordinarily be posted publicly or may pose a risk to the subject’s safety, reputation, or finances
+
+- You have carefully re-checked all category definitions in the Private Information table
+
+- You have consulted your team lead before escalation
+
+Service Animal or Emotional Support Animal
+
+- A case should be transferred to RR if any of the following is true about the review:
+
+- If the content explicitly mentions:
+
+- A “service animal”, “emotional support animal,” “ESA”, “support animal”, “assistance animal”
+
+- Refers to the Reporter's dog and the Reporter requests the review to be taken down because the dog is a service animal or emotional support animal
+
+Refer to Service Animal or Emotional Support Animal.
+
+Discrimination Reports
+
+- All discrimination claims should be handled by Regulatory Response, refer to Nondiscrimination policy violations
+
+- A case should be transferred to RR if any of the following is true about the review:
+
+- It claims that actions taken by a Host or a guest was discriminatory in nature or documents an experience where they were discriminated by a host or a guest
+
+- The user claims that the report is false and they are requesting removal for that reason
+
+- The user claims that they feel the review is skewed or negative due to the author’s discriminatory intent (ex: I think this host wrote me a negative review because they didn’t like that we were a gay couple)
+
+- It contains discriminatory language (ex: slurs) or negatively characterizes an individual based only on their protected group (ex: Chinese guests are the worst)
+
+- It negatively characterizes surroundings like neighborhood on the basis of a protected group (ex: this building felt unsafe as there were a lot of Mexicans walking around)
+
+Intellectual Property, Trademark, or Copyright violation report claims
+
+- Intellectual property violations, copyright or trademark violations occur only when one the following is true:
+
+- Reporter directly claims that some part of the review is a violation of copyright or trademark infringement
+
+- Reporter directly claims that someone copied protected works or plagiarized/pirated something in the review itself
+
+Note: For both the above conditions, refer to Intellectual property (trademark and copyright) violation, plagiarism complaint, and requests about Airbnb’s trademarks (logo, name, brand)
+
+Request to edit name or pronoun to change in gender or identity
+
+- A reporter is requesting Airbnb to adjust the name or pronouns in their past reviews due to their gender identity or change of gender identity
+
+- Do not transfer general errors in names (ex: The Host accidentally called me Tom, but my name is John)
+
+- Do not transfer correction requests of incorrect noun usage (ex: This host said I was traveling with my wife, but it was my coworker)
+
+User reports/claims slander and/or defamation
+
+(Written defamation that is damaging to a person's character)
+
+- If you have determined that there is no reason to remove the review based on the policy, but the user is reporting slander/defamation/libel, a transfer (due to a claim of slander and/or defamation) is only necessary if there are no other reasons to remove the review.
+
+- In order to qualify for transfer, the reporter must use one of these words explicitly. If the reporter did not use one of these words, do not transfer.
+
+- Any other content policy violation in the review can be handled by the Resolutions 1 Specialists regardless of slander/defamation claims
+
+|
+
+-
+Requesting to reinstate a review
+
+-
+Requesting to edit a review
+
+|
+Offsite payment requests
+
+|
+
+-
+If the guest cites specific laws.
+
+-
+If the guest is requesting an exemption from a system-generated local tax charge in a market where Airbnb does collect and remit.
+
+-
+If the Host charges additional fees (ex: pet fees, extra cleaning fees) for a Service Animal (any location) or Emotional Support Animal (in New York State or California)
+
+|
+
+- Host is requesting money outside of Airbnb
+
+- Requesting a tax exemption because of local laws
+
+- Price breakdown
+
+|
+
+Australian Tax Office data disclosure notification
+
+|
+
+-
+If the user is not a managed account Host and has a question or concern that is not covered in the FAQ provided below
+
+-
+If the user is not a managed account Host and wants to know about particulars regarding what data points are being shared with the ATO
+
+-
+If the user is not an Australian
+
+|
+Reporting tax info to authorities
+
+|
+Public harassment of Hosts
+
+|
+
+-
+If the incident falls under 'Discrimination' in the definitions listed in the 'Overview' tab of this workflow
+
+-
+Create a separate case for the discrimination incident and follow the transfer steps below:
+
+-
+If applicable, continue to work the Claims related issue using the workflow below
+
+-
+Government official contacts us
+
+-
+Confirmed report of authorities calling to a listing as a result of guest behavior
+
+| Bullying or harassment
+
+|
+Tax withheld from payouts
+
+|
+
+-
+If a US Host whose tax has been withheld or contacts us stating that they have not received their tax information reporting form (1099, 1042-S)
+
+-
+Host pushback for payout freeze to be removed without TPI
+
+-
+Host pushback on removing Calendar block
+
+Mexico:
+
+-
+If a Mexican Host is looking for a refund and reversal of tax withholding.
+
+-
+Refunds of withholding can only occur within the same month. We are unable to adjust withholding that happened in previous months.
+
+-
+Any extraordinary circumstances (Ex: high-value Host, internal Airbnb/SOS transfers, Host has contacted legal representation).
+
+India:
+
+-
+For payouts released on or after 1 May 2021, if a Host requests to refund the excess tax amount for any payout released in the current month after updating their Permanent account number (PAN)
+
+-
+If a Host requests to refund the tax amount after updating their PAN and one of the below factors are present:
+
+-
+If there is any extraordinary circumstance (ex: Host has contacted legal representation, pro Host, high-value Host)
+
+-
+If Host has questions or requests (that cannot be answered or guided based on Resolutions workflow) relating to the Google form to input different PAN ID for different listings
+
+-
+If a Host requests to refund the tax amount for any payout that was deducted due to change in Country of residence (COR)
+
+-
+If a Hosts attaches a tax form indicating that they have been requested by us to upload this information
+
+Italy:
+
+-
+Host wants to opt-in or opt-out of withholding feature and unable to do it online (limit exhausted).
+
+-
+Host has already changed their opt in/opt out selection three times. Ex:
+
+-
+Host already opted in > then opted out > again opted in and now wants to opt out again
+
+-
+Host already opted out > then opted in > again opted out and now wants to opt in again
+
+|
+
+- Managing your calendar
+
+- Payout is less than expected
+
+- Taxes withheld from your payouts
+
+|
+Host Taxpayer collection (NON-US)
+
+|
+
+-
+If the host receives the error—Invalid format error while adding taxpayer information (TPI) even after following the correct format and steps per the Error made in taxpayer information section
+
+-
+If the host does not agree to add TPI or their payout is frozen
+
+| Income tax reporting and taxpayer collection (Non-US)
+
+|
+USA (United States of America) - Registration and government regulations
+
+|
+
+-
+If the Host has additional questions or concerns beyond the basic information available in the Help Center
+
+-
+If the Host has followed the correct steps to add their registration information to their listing but they are receiving an error message or the registration number is not appearing on their listing
+
+-
+If the Host wants to appeal a decision taken by the city
+
+-
+If a Host has issues related to incorrect address
+
+-
+If a Host gets an error message during the reactivation process
+
+| Listing registration and regulations
+
+|
+Data privacy sharing settings
+
+|
+
+-
+If a user objects to the sale of their personal data
+
+-
+A user contacts Airbnb about the deletion of their account without their consent, they complain about their account deletion, or user explicitly mentions deletion.
+
+-
+If the user has concern regarding data privacy that the Help Center article does not cover, transfer to Regulatory Response
+
+-
+A user contacts Airbnb about the deletion of their account without their consent, they complain about their account deletion, or user explicitly mentions deletion
+
+=======================================
+
+Brazil:
+
+-
+When a host in Brazil pushes back regarding:
+
+-
+Privacy concerns regarding the sharing of their tax data with Facturify
+
+-
+Privacy concerns regarding the sharing of tax data with the Brazilian revenue authority
+
+-
+Confirmation if their tax data was shared with the Brazilian Revenue
+
+========================================
+
+Austria:
+
+-
+If an Austrian Host contacts CS regarding the email about tax-related data disclosure and wants to opt out
+
+-
+If an Austrian Host contacts regarding 2020 tax statements:
+
+-
+Looking for exact details on what Airbnb shared with tax authorities
+
+-
+Pushing back and is looking for specific information related to amounts shared
+
+-
+Threatening to involve a regulator or initiate proceedings referencing data sharing with their tax authority
+
+=======================================
+
+Croatia:
+
+-
+If a Host from Croatia contacts CS regarding an email about tax-related data disclosure that they received from Airbnb
+
+=======================================
+
+Germany:
+
+-
+If a Host from Germany contacts CS regarding an email about tax-related data disclosure that they received from Airbnb
+
+=======================================
+
+Iceland:
+
+-
+If the user is requesting more information on data shared with their tax authority and their COR is France, Germany, Iceland or Korea.
+
+=======================================
+
+Ireland:
+
+-
+If a Host has been informed of general data sharing with Irish Revenue, but has further questions
+
+=======================================
+
+India:
+
+-
+If a user pushes back requesting more information after sending the initial macros
+
+-
+If a user threatens to involve a regulator or initiate proceedings referencing data sharing with their tax authority
+
+-
+If a user claims we have violated their privacy rights under GDPR or any other local laws
+
+======================================
+
+Korea:
+
+-
+If the user is requesting more information on data shared with their tax authority and their COR is France, Germany, Iceland or Korea.
+
+=======================================
+
+Mexico:
+
+-
+If the user threatens to involve a regulator or initiate proceedings referencing data sharing with their tax authority
+
+-
+If there are further questions about data sharing
+
+-
+If a user who has been withheld and is pushing back and if a non-Mexican Host who has been withheld on contacts us, transfer to Regulatory Response for a Country Of Residence (COR) change
+
+===================================
+
+Netherlands:
+
+-
+If a Host from the Netherlands contacts CS regarding an email about tax-related data disclosure that they received from Airbnb
+
+========================================
+
+Peru:
+
+-
+If a Host from Norway contacts CS regarding an email about tax-related data disclosure that they received from Airbnb
+
+====================================
+
+Sweden:
+
+-
+If a Host from Sweden contacts CS regarding an email about tax-related data disclosure that they received from Airbnb
+
+======================================
+
+United Kingdom:
+
+-
+If Host is requesting access to their tax related data due to an email sent to UK
+
+=======================================
+
+USA:
+
+-
+Any case containing a legal application from the court called “motion to quash”
+
+-
+Apply contact reason: Other privacy and sharing settings
+
+|
+
+-
+Other privacy and sharing settings
+
+-
+Reporting tax info to authorities
+
+|
+Legal or media threat or contact
+
+|
+
+-
+If a user attaches a letter from their lawyer or court documents
+
+-
+A letter written by the user is not equivalent to a letter from a lawyer.
+
+-
+The person contacting us is a lawyer or consumer body claiming to represent a user
+
+-
+The user’s email or letter includes either of these phrases:
+
+- "this will serve as notice"
+
+- "this is a demand letter"
+
+- "letter before claim"
+
+- "letter before action"
+
+-
+For French users, it is important to be mindful of the phrase "mise en demeure"
+
+-
+For Italian users of the term "diffida"
+
+-
+If a person contacting us has sent CS a legal document addressed to Airbnb
+
+-
+If a user, lawyer, consumer association, regulator or advocacy group threatens legal action and/or media escalation in regards to Digital Accessibility issue
+
+-
+When a user contact and both of the following are true:
+
+-
+The user cites specific laws and
+
+-
+Ex: Australia Consumer Law, the Distance Selling Act, the Fair Housing Act, KFTC guideline /Korea Fair Trade Commission guideline, etc.
+
+-
+The user refers to a specific channel through which they will or have pursued the issue
+
+-
+Ex: China AIC, the State of Florida Attorney General's office, the Office of Consumer Affairs, Fairfax County Court, KCA , Korea Consumer Agency, Australian Competition and Consumer Commission (ACCC), etc.
+
+-
+An AU user alleges that Airbnb’s policies/terms/statements are:
+
+- In breach of laws or legal obligations
+
+- Illegal (Please note that the use of the term “illegal” on its own does not warrant transfer to RR)
+
+- An unfair contract term
+
+- Misleading or deceptive
+
+- Examples:
+
+- “Misleading cancellation policy”
+
+- "Your website is misleading”
+
+- “Unclear refund policy”
+
+- “Your policy is in breach of the law”
+
+- “Your policy is illegal”
+
+- “Your policy breaches law/your obligations”
+
+- “Policy has unfair contract term”
+
+- “You’ve misrepresented the service”
+
+- An AU user alleges that, for price increases, promotions or discounts:
+
+- Prices changed at the time of check out
+
+- Prices were not as advertised or promoted
+
+- There were hidden charges
+
+- Examples:
+
+- “Price increased at checkout”, “listing shows higher price”
+
+- “I was shown/the ad shows X price and it changed to X”
+
+- “The price changed at the last step”
+
+- “Not the price that was advertised”
+
+- “The price jumped at checkout/ when I checked out”
+
+- “Hidden charges”
+
+- An AU user specifically uses the term “consumer guarantee”.
+
+- Ex: “Airbnb did not meet the consumer guarantee”
+
+- The user stated they have filed a claim or complaint against Airbnb through a specific channel.
+
+- Ex:
+
+- User says they have filed a claim to channels such as:
+
+- Any Australian Court, including local and state courts
+
+- any Civil and Administrative Tribunal (e.g. NCAT, VCAT, SAT, TASCAT, SACAT) in Australia
+
+- Australian Competition and Consumer Commission (ACCC)
+
+- Australian Human Rights Commission
+
+- Office of the Australian Information Commissioner
+
+| Legal case against Airbnb
+
+|
+Major disruptive event cancellations
+
+|
+Transfer to Regulatory Response when resident of Australia requests a consequence-free cancellation and both the following are true:
+
+-
+They request to cancel under the Extenuating Circumstances or Major Disruptive Events policy, and
+
+-
+They booked their reservation before 6 June 2024 with a check-in date after that date
+
+|
+I need to cancel for a reason covered by Airbnb's Major Disruptive Events Policy
+
+|
+Europe - Registration and government regulations
+
+|
+
+-
+If a Host's listing was removed due to short-term rental restrictions and pushes back requesting their listing to be reactivated
+
+-
+If a Host claims there is a discrepancy in the amount reported by Airbnb
+
+-
+If the Host has an issue related to adding or editing their registration number
+
+-
+If a Host is attempting to reactivate a listing that was deactivated and receiving an error message while adding their registration information
+
+- If a host's listing is not in the enforcement file. This applies when a host contacts us about the Spain Consumer Affairs Ministry email or a missing listing in Spain search results.
+
+|
+
+-
+Listing registration and regulations
+
+-
+I'm uncomfortable with this reservation
+
+-
+Other privacy and sharing settings
+
+|
+Registration and government regulations
+
+|
+
+-
+Host is receiving an error message when adding their registration number to their listing AND you've confirmed the following:
+
+-
+The Host has already received a registration number from their local authority
+
+-
+The Host has followed the correct steps for adding the registration number or reactivating their listing after adding a registration number
+
+-
+A Host wants to appeal a decision taken by their local authority about their registration application
+
+-
+A Host has received a letter, fine, or warning from a lawyer or government official that mentions Airbnb
+
+-
+A Host needs documentation that their listing has been deactivated and/or that they do not have any upcoming reservations
+
+-
+A Host pushes back on using information available in their Airbnb profile (ex: Earnings or Calendar) as documentation for insurance, tax, local regulatory issues, or in cases where there is a legal or refund dispute
+
+-
+Host has issues related to incorrect address (registration status is denied or pending)
+
+|
+
+- Listing registration and regulations
+
+- Managing your calendar
+
+- Managing your listing details
+
+- Legal case against Airbnb
+
+- Collecting local taxes
+
+- Hosting regulations violation
+
+|
+Adding a payout method
+|
+if a Host is unable to update their payout method due to incorrect COR
+
+-
+Verify that the Host has received the email regarding updating their payout method
+
+-
+Apply contact reason: Collecting local taxes
+
+| Setting up a payout method
+
+|
+Airbnb Terms of Service
+|
+
+-
+User is requesting account deletion due to new Terms of Service
+
+-
+User is requesting a previous version of the Terms of Service
+
+| Terms of Service
+
+|
+Vulnerable Users
+
+|
+
+-
+Reports of slander, libel or defamation
+
+-
+In order to qualify for transfers, the reporter must use one of these words explicitly. If the reporter did not use one of these words, do not transfer.
+
+-
+Reports of discrimination
+
+-
+User attaches a letter from their lawyer or court documents
+
+| Questions about Airbnb's accessibility policies
+
+|
+Co-Host Network
+
+|
+
+-
+If a co-host has received governmental and/or regulator complaints
+
+-
+Ownership dispute between a host and network co-host
+
+-
+If a network co-host receives a complaint for not having the necessary licenses or registration to manage a property.
+
+-
+This is not related to listing registration, instead about a co-host not having the required licenses for co-hosting or managing a property
+
+|
+Co-hosting and hosting teams
+
+|
+Stay Protection in Australia
+
+|
+
+-
+A guest submits a data request
+
+-
+A guest reports a Nondiscrimination Policy violation
+
+|
+
+-
+Purchasing travel insurance
+
+-
+Travel or reservation insurance
+
+-
+Help with an existing travel insurance claim
+
+-
+Canceling travel or reservation insurance
+
+|
+Appeal account suspension
+|
+
+-
+If the suspended user is asking about Tax issues or data access/deletion requests
+
+-
+If there is a pushback from the user about their data subject rights
+
+-
+If you have redacted the Tier 4 suspension and the user is still suspended for:
+
+-
+Tier X: Discrimination
+
+-
+A user is suspended for:
+
+-
+Tier 4: Restricted/Prohibited Listings: Hotel Arbitrage
+
+-
+Tier 1 : Resource Abuse - Untrustworthy Report
+
+-
+Tier X: City Registration Violation
+
+-
+Tier X: Discrimination
+
+-
+Tier X: Guest Quality (ONLY in case of a neighbor complaint—there will be a Regulatory Response case on the user's Nova Case profile. Do not transfer any other Tier X: Guest Quality cases)
+
+| Appealing an account suspension or removal
+
+
+
+=====
+
+>Data privacy sharing settings
+
+|
+
+-
+If a user objects to the sale of their personal data
+
+-
+A user contacts Airbnb about the deletion of their account without their consent, they complain about their account deletion, or user explicitly mentions deletion.
+
+-
+If the user has concern regarding data privacy that the Help Center article does not cover, transfer to Regulatory Response
+
+-
+A user contacts Airbnb about the deletion of their account without their consent, they complain about their account deletion, or user explicitly mentions deletion
+
+=======================================
+
+Brazil:
+
+-
+When a host in Brazil pushes back regarding:
+
+-
+Privacy concerns regarding the sharing of their tax data with Facturify
+
+-
+Privacy concerns regarding the sharing of tax data with the Brazilian revenue authority
+
+-
+Confirmation if their tax data was shared with the Brazilian Revenue
+
+========================================
+
+Austria:
+
+-
+If an Austrian Host contacts CS regarding the email about tax-related data disclosure and wants to opt out
+
+-
+If an Austrian Host contacts regarding 2020 tax statements:
+
+-
+Looking for exact details on what Airbnb shared with tax authorities
+
+-
+Pushing back and is looking for specific information related to amounts shared
+
+-
+Threatening to involve a regulator or initiate proceedings referencing data sharing with their tax authority
+
+=======================================
+
+Croatia:
+
+-
+If a Host from Croatia contacts CS regarding an email about tax-related data disclosure that they received from Airbnb
+
+=======================================
+
+Germany:
+
+-
+If a Host from Germany contacts CS regarding an email about tax-related data disclosure that they received from Airbnb
+
+=======================================
+
+Iceland:
+
+-
+If the user is requesting more information on data shared with their tax authority and their COR is France, Germany, Iceland or Korea.
+
+=======================================
+
+Ireland:
+
+-
+If a Host has been informed of general data sharing with Irish Revenue, but has further questions
+
+=======================================
+
+India:
+
+-
+If a user pushes back requesting more information after sending the initial macros
+
+-
+If a user threatens to involve a regulator or initiate proceedings referencing data sharing with their tax authority
+
+-
+If a user claims we have violated their privacy rights under GDPR or any other local laws
+
+======================================
+
+Korea:
+
+-
+If the user is requesting more information on data shared with their tax authority and their COR is France, Germany, Iceland or Korea.
+
+=======================================
+
+Mexico:
+
+-
+If the user threatens to involve a regulator or initiate proceedings referencing data sharing with their tax authority
+
+-
+If there are further questions about data sharing
+
+-
+If a user who has been withheld and is pushing back and if a non-Mexican Host who has been withheld on contacts us, transfer to Regulatory Response for a Country Of Residence (COR) change
+
+===================================
+
+Netherlands:
+
+-
+If a Host from the Netherlands contacts CS regarding an email about tax-related data disclosure that they received from Airbnb
+
+========================================
+
+Peru:
+
+-
+If a Host from Norway contacts CS regarding an email about tax-related data disclosure that they received from Airbnb
+
+====================================
+
+Sweden:
+
+-
+If a Host from Sweden contacts CS regarding an email about tax-related data disclosure that they received from Airbnb
+
+======================================
+
+United Kingdom:
+
+-
+If Host is requesting access to their tax related data due to an email sent to UK
+
+=======================================
+
+USA:
+
+-
+Any case containing a legal application from the court called “motion to quash”
+
+-
+Apply contact reason: Other privacy and sharing settings
+
+|
+
+-
+Other privacy and sharing settings
+
+-
+Reporting tax info to authorities
+
+|
+
+
+=====
+
+>Service Animal or Emotional Support Animal
+
+ECS Transfers
+
+You'll also need to transfer a separate case to ECS if the guest who contacts us is:
+
+- Reporting refusal of service or differential treatment based on their use of an Service Animal or Emotional Support Animal
+
+- Their home reservation is active (within 48 hours of check-in, until check-out), and
+
+- They’ve confirmed that they’d like rebooking assistance
+
+|
+
+- For reports of discrimination, before transferring, refer to the Discrimination reports and Account removal/suspensions appeals section for specific guidance on when you may need to transfer to Regulatory Response
+
+- If a guest asserts their Emotional Support Animal is legally protected
+
+- If a host denies or wants to cancel a reservation due to the presence of a Service Animal (any location) or Emotional Support Animal (in these jurisdictions) citing legal or compliance reasons
+
+- Host denies or wants to cancel a reservation due to the presence of a Service Animal (any location) or Emotional Support Animal (in these jurisdictions), and there are no Tax/Government exemption flags on the host’s account
+
+- Host asks for documentation about a Service Animal (in any location) or Emotional Support Animal in these jurisdictions
+
+- Host requests or charges additional fees (ex: pet fees, extra cleaning fees) for a Service Animal (any location) or Emotional Support Animal (in these jurisdictions)
+
+-
+Host or guest cites a specific law concerning the acceptance of a Service or Emotional Support Animal
+
+-
+Host is requesting an exemption from hosting Service or Emotional Support Animals
+
+- Reports of misbehaving Service Animals (any location) or Emotional Support Animals (in these jurisdictions) or guest violating house rules subject to below guidelines:
+
+- Check the number of “Assistance Animals: Unreasonable Behavior reported by Host” strikes on the guest’s account
+
+- If there are more than 5 strikes, transfer to Regulatory Response
+
+- If a guest or host asks Airbnb to have a phone call as a reasonable accommodation or asks for some other type of reasonable accommodation under local law or equality or disability law due to Digital Accessibility concerns (including due to their disability).
+
+|
+
+- Reporting an issue with a service animal or emotional support animal
+
+- Questions about Airbnb's accessibility policies
+
+- Price breakdown
+
+- Questions about Airbnb's Nondiscrimination Policy
+
+- Reporting discrimination
+
+- About Host damage protection and insurance programs (AirCover for Hosts)
+
+- Appealing an account suspension or removal
+
+- Other house rules violations
+
+|
+
+
+=====
+
+
+
+| Change log | Published date
+
+| PN-5599 | When to transfer section > Made a small edit on one of the transfer reason for Europe - Registration and government regulations | Shobhit | Nov 30, 2026
+
+| TU-19556 | Corrected an archived article link | Jyotsana | Nov 24, 2026
+
+| TU-19556 | Removing “CE” references | Jyotsana | Nov 18, 2026
+
+| PN-5383 | When to transfer section > Added new transfer reason for Europe - Registration and government regulations | Shobhit | Nov 3, 2026
+
+| PN-4860: Updated new Flowchart image | Shivam | Sep 23, 2026
+
+| PN-4075: Removed transfer reasons for Connections removal from Data Deletion row | Shivam | Sep 23, 2026
+
+| PN-4860: Updated Legal or media threat and ACCC rows | Shivam | Sep 21, 2026
+
+| PN-4209 | When to transfer section > Added new transfer reason for trademark and IP | Shobhit | Aug 6, 2026
+
+| PN-3377 | Updated the transfer reason for STR permit complaint in workflow | Ruchika | Jul 20, 2026
+
+| Search enhancements | Subject terms added | Emma Wolman | Jun 3, 2026
+
+| Safetyhub deprecation: Removed urgent workflows from transfers table|Janki | Apr 30, 2026
+
+| PP-32091  |  (Safety Agent Progression) |  Updated Safety hub to ECS | Priya | Apr 24, 2026
+
+| KM-44931: Removed "How Airbnb reviews work" CR | Shivam | Mar 16, 2026
+
+| PN-2993 | When to transfer to RR table | Updated RRR article with new Assessing a RRR article | Tracey Q | Mar 9, 2026
+
+| KM-43588 | Grammar and typos and correct link for First Nations Land maps | Prakriti Pokhrel | Feb 24, 2026
+
+| KM-43665: Removed the "COVID-19 cancellation for South Korea" workflow reference since the article was archived| Srishti | Feb 23, 2026
+
+| PP-33594: Several updates | Shivam on behalf of Ruchika | Feb 12, 2026
+
+| CR term change tune-up | When to transfer section > Reporting or blocking users row + Reasonable adjustment row | Updated CR listed from "How messaging on Airbnb works" to "Questions about communicating on Airbnb" + "Reporting an accessibility accommodation issue" to "Reporting an accessibility adjustment issue" | Sarah Miller  | Feb 11, 2026
+
+| OCM-6601 | Removed Service refund request from Dutch users row since article was archived since its contents are no longer relevant | Sarah Miller | Nov 3, 2025
+
+| OCM-6601 |Launched the updated version under Crystal Clear | Updated the whole transfer table | Shivam | Sep 25, 2025
+
+
+
+=====
+
+
+
+- Listing refers to a home, service or experience unless otherwise specified.
+
+- Proactive rebooking assistance related to discrimination and accessibility reports should be offered for homes reservations only.
+
+- Do not offer proactive rebooking assistance for services and experiences reservations related to discrimination and accessibility reports. Rebooking assistance is only provided for services and experiences reservations when the guest explicitly asks for it. Do not tell the users you're transferring them to someone who can answer their legal questions. Rather, say that you're transferring to a team that is better equipped to assist and provide more information.
+
+- Data rights only: If a user has sent their ID in a new follow-up case following a request to do so from Regulatory Response, transfer by following the steps based on the most relevant data rights contact reason.
+
+If a user contacts Airbnb and mentions slave quarters, slave dwellings, plantation homes or housing for enslaved people:
+
+For active reservations:
+
+- Transfer the case to Enhanced Cancellation Support
+
+- Apply macro:
+
+- Set group: Proactive rebooking
+
+- Complete the transfer flow
+
+- Create a new case and transfer to Regulatory Response:
+
+- Apply contact reason: Reporting discrimination
+
+- Apply macro:
+
+- Do not include a macro or a message to the user
+
+- Do not tell them that you will be sending them to another team
+
+-
+Set group: Rr Ndp Tier1
+
+- Complete the transfer flow
+
+For inactive reservations:
+
+- Transfer the case to Regulatory response
+
+- Apply contact reason: reason: Reporting discrimination
+
+- Apply macro:
+
+-
+Set group: Rr Ndp Tier1
+
+- Complete the transfer flow
+
+
+
+=====
+
+>Taxes on earnings (US)
+
+|
+
+-
+If there is an error and the Host should have received 1099 K/1042-S
+
+-
+If a user wants to submit taxpayer information via paper form
+
+-
+If a host attaches a tax form indicating that they have been requested by us to upload this information
+
+-
+If a Host wants to make retroactive changes to their taxpayer assignments via entering a new form and removing the old one, or payout routings
+
+-
+If a Host wants an ITIN/W7 letter from Airbnb
+
+-
+When a non-US Host who is subject to US tax is looking to properly file a US Income Tax Return they have to apply for an Individual Taxpayer Identification Number or ITIN
+
+-
+Airbnb can provide them a letter that tells the Internal Revenue Service (IRS) why they should be granted an ITIN
+
+-
+A user contacts requesting Airbnb’s tax ID number (EIN)
+
+-
+A user contacts requesting Airbnb’s W-9 for employee travel expense purposes
+
+-
+A ghosted user is requesting their Tax form or earnings for tax purposes
+
+-
+Third party requesting Tax form on behalf of deceased or incapacitated
+
+-
+Host is requesting 1099 Tax form correction for current or prior years
+
+-
+Before transferring, refer to the 1099 Tax form correction section
+
+-
+Do not escalate if not suggested in this section
+
+-
+If a Host has an active listing in the listed countries, but isn't getting the option to add TPI and it's been more than 24 hours since the Host's listing was published
+
+|
+
+- Income tax reporting and taxpayer collection (US)
+
+- Payout is less than expected
+
+|
+
+
+=====
+
+>Nondiscrimination policy violations
+
+|
+Reasons to transfer:
+
+-
+The home reservation's check-in is more than 48 hours away or the check-out already happened and:
+
+-
+A user reports discriminatory content
+
+-
+A user reports discriminatory speech
+
+-
+A user reports discriminatory treatment
+
+-
+If the service or experience is more than 48 hours from beginning or if the service or experience has completed and:
+
+-
+A user reports discriminatory content
+
+-
+A user reports discriminatory speech
+
+-
+A user reports discriminatory treatment
+
+-
+User reports discrimination outside of platform
+
+-
+User writes something discriminatory in a message or email
+
+-
+Leads should always create a new, separate case to transfer to Regulatory Response, in cases where a user has made discriminatory remarks directed at an employee on the phone
+
+-
+There is no need for any public-facing message to the user in this case. Just include notes with:
+
+-
+A link to the original case
+
+-
+The nature of the hate speech
+
+-
+The discriminatory statement(s) word-for-word as they were said on the call
+
+-
+An approximate timestamp of when on the call it was said
+
+-
+The date and approximate time of the call
+
+|
+
+-
+Questions about Airbnb's Nondiscrimination Policy
+
+-
+Reporting discrimination
+
+|
+
+
+=====
+
+>Taxes on listings
+
+|
+All regions:
+
+If a host reports that we're not remitting for the correct listing or jurisdiction or when we're not remitting at all. Refer to the Region-specific guidance section > All regions below for more information.
+
+If, after you edit the listing’s address and GPS details, the listing address or region is still incorrect
+
+Homes
+
+Australia (State of Victoria and Australian Capital Territory only):
+
+- If a host who has listings in Victoria or Australian Capital Territory:
+
+- Requests withdrawal of exemption request
+
+- Requests tax refund for exempted listings/booking
+
+- Reported errors on exemption form
+
+- Reports that tax is still charged even after the exemption form was submitted more than 7 days back
+
+- Asks why tax has not been charged even though they never submitted exemption form
+
+- Pushes back after first follow up and has questions based on the Help Center or this workflow
+
+- Mentions that they will consult or have consulted with SRO (tax office), and reports information mismatch
+
+Canada:
+
+If a guest requests to be exempted from Canadian taxes and meets both of the following criteria:
+
+- The guest has a First Nations ID
+
+- The host's listing appears to be located on First Nations land
+
+India:
+
+If a host reports missing GST from payouts from cancelled or fulfilled reservations
+
+Malaysia:
+
+- If a host provides property tax documentation showing that the listing is in a different tax jurisdiction
+
+- If the occupancy tax rate applied to the reservation is incorrect or does not correspond with the rate listed in the Help Centre article:
+
+=====
+
+>APAC (Asia-Pacific) - Registration and government regulations
+
+|
+Australia > New South Wales
+
+If a user ghosted under Tier 3: New South Wales Exclusion contacts us saying that:
+
+They were removed from our platform in error
+
+They were removed more than 5 years ago and they want to reactivate their account
+
+Australia > Tasmania
+
+Reasons to transfer:
+
+If a host is receiving an error while adding their registration number to their listing and they have already checked the registration number with their registration website.
+
+Japan
+
+Requests for registration information or an event homestay permit that a host has uploaded to be reviewed
+
+Requests to update a Host's registration information
+
+Inquires about a listing removed by Airbnb after receiving a notice of Discontinued business (Haigyo-todoke) from the JTA
+
+Inquiries about a calendar block due to reaching their night limit
+
+Regulations in Kyoto, Japan
+
+If a Host's calendar is blocked with the listing registration status of errored_pending and they need additional assistance
+
+If a Host with the listing registration status of errored_pending is requesting to cancel reservations
+
+Korea
+
+When a judicial body or government official requests the deletion of an officetel or goshiwon listing.
+
+When a user threatens legal action due to the deletion of an officetel or goshiwon listing.
+
+When a host receives an error message when trying to add a registration number to their listing.
+
+When a host receives a discrepancy error while updating their registration number.
+| Listing registration and regulations
+
+|
+
+
+=====
+
+>Manage all your Airbnb messages
+
+- A user requests to delete a phone number from their own account because they are unable to do it online
+
+- A request to delete the account due to new terms and conditions
+
+- A representative of a consumer protection agency contacts us directly
+
+- A person contacting us is a lawyer claiming to represent a user
+
+- A user cites specific laws in their message or email
+
+- Ex: General Data Protection Regulation (GDPR), California Privacy Right Act (CPRA), or California Consumer Privacy Act (CCPA)
+
+- A user refers to a specific channel in their message or email through which they will or have pursued the issue:
+
+- Ex: Better Business Bureau (USA), Consumer Financial Protection Bureau (USA), New York State Attorney General's Office (USA), American Arbitration Association (USA), New South Wales Fair Trading(Australia), Organización de Consumidores y Usuarios, OCU (Spain), Reclame Aqui (Brazil), or Procon (Brazil)
+
+- A user gets technical error while raising data deletion request
+
+- Ex: 404 error, 401 error, page crashed, user entered correct OTP but received error
+
+- If you receive an error while reactivating the account and the error states “Failed to activate User. Please cancel the in progress account erasure request within privacy and sharing > data request features before retrying.”
+
+- A user contacts Airbnb about the deletion of their account without their consent, they complain about their account deletion, or user explicitly mentions deletion.
+
+| Deleting your personal data from Airbnb
+
+|
+
+
+=====
+
+>Assessing a review removal request
+
+|
+Private Information
+
+- Any report in which the Reporter cites concern about the presence of Private Information in a review should be investigated by Airbnb.
+
+- A case should be transferred to RR if any of the following is true about the review:
+
+- If the content mentions any of the following:
+
+- Reporter’s medical or psychological information
+
+- If the review contains Private Information and describes a discrimination issue
+
+- If the review author has 2 or more previous strikes on their account for sharing Private Information
+
+- If the reported violation:
+
+- Does not fit any of the categories or examples in the table below and you believe the review contains information that would not ordinarily be posted publicly or may pose a risk to the subject’s safety, reputation, or finances
+
+- You have carefully re-checked all category definitions in the Private Information table
+
+- You have consulted your team lead before escalation
+
+Service Animal or Emotional Support Animal
+
+- A case should be transferred to RR if any of the following is true about the review:
+
+- If the content explicitly mentions:
+
+- A “service animal”, “emotional support animal,” “ESA”, “support animal”, “assistance animal”
+
+- Refers to the Reporter's dog and the Reporter requests the review to be taken down because the dog is a service animal or emotional support animal
+
+Refer to
+
+=====
+
+>Tax withheld from payouts
+
+|
+
+-
+If a US Host whose tax has been withheld or contacts us stating that they have not received their tax information reporting form (1099, 1042-S)
+
+-
+Host pushback for payout freeze to be removed without TPI
+
+-
+Host pushback on removing Calendar block
+
+Mexico:
+
+-
+If a Mexican Host is looking for a refund and reversal of tax withholding.
+
+-
+Refunds of withholding can only occur within the same month. We are unable to adjust withholding that happened in previous months.
+
+-
+Any extraordinary circumstances (Ex: high-value Host, internal Airbnb/SOS transfers, Host has contacted legal representation).
+
+India:
+
+-
+For payouts released on or after 1 May 2021, if a Host requests to refund the excess tax amount for any payout released in the current month after updating their Permanent account number (PAN)
+
+-
+If a Host requests to refund the tax amount after updating their PAN and one of the below factors are present:
+
+-
+If there is any extraordinary circumstance (ex: Host has contacted legal representation, pro Host, high-value Host)
+
+-
+If Host has questions or requests (that cannot be answered or guided based on Resolutions workflow) relating to the
+
+=====
+
+>Intellectual property (trademark and copyright) violation, plagiarism complaint, and requests about Airbnb’s trademarks (logo, name, brand)
+
+Request to edit name or pronoun to change in gender or identity
+
+- A reporter is requesting Airbnb to adjust the name or pronouns in their past reviews due to their gender identity or change of gender identity
+
+- Do not transfer general errors in names (ex: The Host accidentally called me Tom, but my name is John)
+
+- Do not transfer correction requests of incorrect noun usage (ex: This host said I was traveling with my wife, but it was my coworker)
+
+User reports/claims slander and/or defamation
+
+(Written defamation that is damaging to a person's character)
+
+- If you have determined that there is no reason to remove the review based on the policy, but the user is reporting slander/defamation/libel, a transfer (due to a claim of slander and/or defamation) is only necessary if there are no other reasons to remove the review.
+
+- In order to qualify for transfer, the reporter must use one of these words explicitly. If the reporter did not use one of these words, do not transfer.
+
+- Any other content policy violation in the review can be handled by the Resolutions 1 Specialists regardless of slander/defamation claims
+
+|
+
+-
+Requesting to reinstate a review
+
+-
+Requesting to edit a review
+
+|
+
+
+=====
+
+>Registration and government regulations
+
+|
+
+-
+Host is receiving an error message when adding their registration number to their listing AND you've confirmed the following:
+
+-
+The Host has already received a registration number from their local authority
+
+-
+The Host has followed the correct steps for adding the registration number or reactivating their listing after adding a registration number
+
+-
+A Host wants to appeal a decision taken by their local authority about their registration application
+
+-
+A Host has received a letter, fine, or warning from a lawyer or government official that mentions Airbnb
+
+-
+A Host needs documentation that their listing has been deactivated and/or that they do not have any upcoming reservations
+
+-
+A Host pushes back on using information available in their Airbnb profile (ex: Earnings or Calendar) as documentation for insurance, tax, local regulatory issues, or in cases where there is a legal or refund dispute
+
+-
+Host has issues related to incorrect address (registration status is denied or pending)
+
+|
+
+- Listing registration and regulations
+
+- Managing your calendar
+
+- Managing your listing details
+
+- Legal case against Airbnb
+
+- Collecting local taxes
+
+- Hosting regulations violation
+
+|
+
+
+=====
+
+
+If a user has an issue which they are unable to resolve by visiting Airbnb’s Help Centre or by submitting a reimbursement request to another user (e.g. from a guest to a host) via Airbnb’s Resolution Center, they can contact Customer Support (CS). CS Specialists will follow workflows and macros which will guide them to help resolve the users’ issues.
+
+These resources are designed to ensure consistency of approach to consumers, appropriate escalation and guidance on appropriate resolution or solutions which can be proposed to consumers.
+
+Where a complaint triggers the escalation criteria, the user’s ticket will be escalated to a specialised team called Regulatory Response (RR) for further handling. Issues escalated to the RR team include but are not limited to appeals from users against listing removals, consumer protection agency complaints and complaints about discrimination.
+
+Once a quarter, the Asia-Pacific CS Operations team meets with representatives from Trust, Legal (including the ACL Compliance Officer) and the business teams to review the complaint data, complaint trend analysis, insights into escalations and identify improvement opportunities.
+
+
+=====
+
+>
+
+- A case should be transferred to RR if any of the following is true about the review:
+
+- It claims that actions taken by a Host or a guest was discriminatory in nature or documents an experience where they were discriminated by a host or a guest
+
+- The user claims that the report is false and they are requesting removal for that reason
+
+- The user claims that they feel the review is skewed or negative due to the author’s discriminatory intent (ex: I think this host wrote me a negative review because they didn’t like that we were a gay couple)
+
+- It contains discriminatory language (ex: slurs) or negatively characterizes an individual based only on their protected group (ex: Chinese guests are the worst)
+
+- It negatively characterizes surroundings like neighborhood on the basis of a protected group (ex: this building felt unsafe as there were a lot of Mexicans walking around)
+
+Intellectual Property, Trademark, or Copyright violation report claims
+
+- Intellectual property violations, copyright or trademark violations occur only when one the following is true:
+
+- Reporter directly claims that some part of the review is a violation of copyright or trademark infringement
+
+- Reporter directly claims that someone copied protected works or plagiarized/pirated something in the review itself
+
+Note: For both the above conditions, refer to
+
+=====
+
+
+
+-
+If a person contacting us has sent CS a legal document addressed to Airbnb
+
+-
+If a user, lawyer, consumer association, regulator or advocacy group threatens legal action and/or media escalation in regards to Digital Accessibility issue
+
+-
+When a user contact and both of the following are true:
+
+-
+The user cites specific laws and
+
+-
+Ex: Australia Consumer Law, the Distance Selling Act, the Fair Housing Act, KFTC guideline /Korea Fair Trade Commission guideline, etc.
+
+-
+The user refers to a specific channel through which they will or have pursued the issue
+
+-
+Ex: China AIC, the State of Florida Attorney General's office, the Office of Consumer Affairs, Fairfax County Court, KCA , Korea Consumer Agency, Australian Competition and Consumer Commission (ACCC), etc.
+
+-
+An AU user alleges that Airbnb’s policies/terms/statements are:
+
+- In breach of laws or legal obligations
+
+- Illegal (Please note that the use of the term “illegal” on its own does not warrant transfer to RR)
+
+- An unfair contract term
+
+- Misleading or deceptive
+
+- Examples:
+
+- “Misleading cancellation policy”
+
+-
+
+=====
+
+>Canada - Registration and government regulations
+
+|
+British Columbia
+
+Host is receiving an “Address Mismatch” error message when trying to change the provincial registration address (regulations tab) to match the address in the provincial registration application, and the following is confirmed:
+
+The host is adding the exact address provided in the provincial registration application, but still gets an error.
+
+Host wants compensation due to new and strict laws affecting short-term rentals
+
+Ontario > Toronto
+
+If a host does not have an account or a market manager for their hotel or motel
+
+For other reasons to transfer and transfer steps, refer to the Registration and government regulations article > When to transfer to Regulatory Response section
+
+Quebec
+
+If the Host claims they have been blocked from short-term stays even though the information on their listing matches the information on their registration certificate
+
+Prince Edward Islands
+
+If a host does not have an account or a market manager for their hotel or motel
+
+|
+
+- Listing registration and regulations
+
+- Other privacy and sharing settings
+
+|
+
+
+=====
+
+>Data access or portability request
+
+|
+
+-
+When a representative of a consumer protection agency contacts us directly.
+
+-
+When a user attaches a letter from their lawyer or court documents.
+
+-
+When the person contacting us is a lawyer claiming to represent a user.
+
+-
+When a user cites specific laws in their message or email (ex: General Data Protection Regulation (GDPR) or California Consumer Privacy Act (CCPA)).
+
+-
+When a user refers to a specific channel in their message or email through which they'll or have pursued the issue. Ex: Better Business Bureau (USA), Consumer Financial Protection Bureau (USA), New York State Attorney General's Office (USA), American Arbitration Association (USA), New South Wales Fair Trading(Australia), Organización de Consumidores y Usuarios or OCU (Spain), Reclame Aqui (Brazil), and Procon (Brazil)
+
+-
+When a user wants to withdraw a deletion request which is raised within 7 days to raise a data access request online.
+
+-
+When a user’s message or email includes either of these phrases:
+
+=====
+
+>Mexico tax regulations
+
+|
+
+-
+Host threatens to involve regulator or initiate proceedings referencing data sharing with their tax authority
+
+-
+Host claims we have violated their privacy rights under GDPR or any other local laws
+
+-
+Host withholdings are incorrect and/or if the Host is looking for refund/reversal of their tax withholding
+
+-
+Do not escalate for refund/reversal if the host doesn’t have an RFC added or if the RFC was added after the payout was sent
+
+-
+Host is missing a withholding certificate or invoice
+
+-
+Host claims their certificates aren't stamped (timbrado)
+
+-
+Host pushes back on provisional and definitive payment
+
+-
+There are other complex tax related queries you can't resolve
+
+|
+
+- Taxes withheld from your payouts
+
+- VAT, JCT, or GST invoices
+
+- Other privacy and sharing settings
+
+|
+
+
+=====
+
+>Appeal account suspension
+|
+
+-
+If the suspended user is asking about Tax issues or data access/deletion requests
+
+-
+If there is a pushback from the user about their data subject rights
+
+-
+If you have redacted the Tier 4 suspension and the user is still suspended for:
+
+-
+Tier X: Discrimination
+
+-
+A user is suspended for:
+
+-
+Tier 4: Restricted/Prohibited Listings: Hotel Arbitrage
+
+-
+Tier 1 : Resource Abuse - Untrustworthy Report
+
+-
+Tier X: City Registration Violation
+
+-
+Tier X: Discrimination
+
+-
+Tier X: Guest Quality (ONLY in case of a neighbor complaint—there will be a Regulatory Response case on the user's Nova Case profile. Do not transfer any other Tier X: Guest Quality cases)
+
+| Appealing an account suspension or removal
+
+
+
+=====
+
+>Middle East and Africa - Registration and government regulations
+
+|
+Saudi Arabia
+
+-
+A host is reaching out because their private or shared room listing was suspended
+
+Dubai
+
+-
+If a host is reaching out because their private or shared room listing was suspended
+
+Turkiye
+
+-
+If a host informs us that they are compliant and can host short-term stays, but their listing was incorrectly changed to DENIED_PENDING status:
+
+-
+Confirm the host has followed the correct steps for reactivating their listing (adding the registration number to the platform), the license number format is correct, but the host is still getting an error
+
+-
+If a host informs that their listing is in DENIED status
+
+-
+Check the listing status before transferring
+
+|
+
+-
+Listing registration and regulations
+
+|
+
+
+=====
+
+section first)
+
+-
+Service and experience host, with VAT number verified in the account, has never received an email to access invoices
+
+-
+If a host requests missing VAT invoices for services or experiences from the immediate past month, ask them to wait.
+
+-
+For example, if a host reaches out at the beginning of May requesting invoices for April, they might just need to wait a little longer.
+
+-
+The user has incorrect country of residence info
+
+-
+Hosts request a change of residence to/from Brazil, Russia, or Belarus
+
+-
+Issues with Fapiao (China-specific invoices)
+
+-
+Hosts in the following countries were charged VAT incorrectly
+
+-
+Some territories are exempt from VAT or have special rates.
+
+-
+If a host reports missing GST from payouts for canceled or fulfilled reservations
+
+| VAT, JCT, or GST invoices
+
+|
+
+
+=====
+
+>Google form to input different PAN ID for different listings
+
+-
+If a Host requests to refund the tax amount for any payout that was deducted due to change in Country of residence (COR)
+
+-
+If a Hosts attaches a tax form indicating that they have been requested by us to upload this information
+
+Italy:
+
+-
+Host wants to opt-in or opt-out of withholding feature and unable to do it online (limit exhausted).
+
+-
+Host has already changed their opt in/opt out selection three times. Ex:
+
+-
+Host already opted in > then opted out > again opted in and now wants to opt out again
+
+-
+Host already opted out > then opted in > again opted out and now wants to opt in again
+
+|
+
+- Managing your calendar
+
+- Payout is less than expected
+
+- Taxes withheld from your payouts
+
+|
+
+
+=====
+
+>Listing or account ownership dispute
+
+|
+
+- If a user contacts us about a listing ownership dispute:
+
+- Take notes about the user's report—include details:
+
+- Name(s)
+
+- Email
+
+- Link to the listing
+
+- Specific claim/allegation
+
+- Kindly explain that a colleague on another team will review their case and be in touch.
+
+- Avoid making statements or promises about how we will handle their request
+
+- If a UK government authority, social housing landlord or lawyer representing the former contacts us regarding deactivating a listing for breaching the Prevention of Social Housing Fraud Act 2013 (social housing)
+
+- If the user who is contacting requests information regarding the practices and legal obligations of Airbnb that are beyond the scope of CS
+
+|
+Listing ownership dispute
+
+|
+
+
+=====
+
+>Data deletion request
+
+|
+
+- There is a partial deletion request from a user traveling to Japan
+
+- There is a pushback from a user about submitting the request through the portal
+
+-
+A user wants to cancel or stop their deletion request, and it is within 7 days
+
+- A ghosted user requests for data deletion
+
+- A third party contacts us to permanently delete the account of deceased or incapacitated
+
+- A guest requests to delete their sensitive data image that was sent to Host on Airbnb message thread
+
+- Note
+
+-
+Both guests and hosts have the ability to unsend any message within a 24-hour timeframe. This feature unsends the message in the message thread but does not permanently remove it from Airbnb systems
+
+- If a guest or host wishes to have their information permanently removed from Airbnb systems, they should escalate the issue to Regulatory Response. For more information, refer to this Help Center article:
+
+=====
+
+>Intellectual property (trademark and copyright) violation, plagiarism complaint, and requests about Airbnb’s trademarks (logo, name, brand)
+
+|
+
+- A user pushes back for permission to use Airbnb’s brand, trademark, name, or logo, or is reporting misuse of Airbnb’s trademarks, brand, name, or logo. (Note: Never grant permission to use Airbnb’s trademarks.)
+
+-
+If a user is reporting an intellectual property (trademark, brand, photos, copyright) is used without permission, violation or complaining of plagiarism, regardless of whether they have provided complete notice, the case should be transferred to Regulatory Response
+
+-
+A user reports that they haven't received a response to their report and it has been more than 30 days since they submitted complete notice
+
+| Reporting an intellectual property violation
+
+|
+
+
+=====
+
+>
+
+-
+If the guest reports that they feel discriminated against, or if the Host stops responding after a guest makes a request based on their disability. Reports of discrimination include: refusal of service, differential treatment, discriminatory language, hateful or offensive comment based on a user's disability or use of a Service Animal or Emotional Support Animal.
+
+-
+If a guest or host asks Airbnb to have a phone call as a reasonable accommodation or asks for some other type of reasonable accommodation under local law or equality or disability law due to Digital Accessibility concerns (including due to their disability).
+
+| Reporting an accessibility adjustment issue
+
+|
+Reporting an accessibility adjustment issue
+
+=====
+
+>Tax exemption request
+
+|
+
+-
+If a reservation is over and the guest requests exemption from a system-generated local tax charge in a market where Airbnb collects and remits, and the listing is not located in Italy
+
+-
+If a Host asks to opt out from local tax collection and remittance by Airbnb on their behalf and cite specific laws or documents
+
+-
+If a guest requests exemption from Canadian taxes and meet both of the following criteria:
+
+-
+Has a FN (First Nations) ID
+
+-
+The Host's listing is located on FN land
+
+-
+To determine whether a listing is located on First Nations land, refer to the Government of Canada's interactive
+
+=====
+
+
+The Legal team provides legal advice in relation to the complaint to the RR team. With the Legal team’s guidance, the RR team will conduct investigations and respond directly with the complainant, the complainant’s counsel, or the regulator with a view to resolving the dispute. The Legal team may also engage outside counsel as appropriate.
+
+If a complaint has been made to a court or tribunal, the Legal team may instruct outside counsel to act for Airbnb in legal proceedings.
+
+In the course of handling such complaints, the Legal team also pays special attention to trends which may be developing and work with relevant stakeholders to perform a root cause analysis.
+
+Where Airbnb’s processes are identified as being the root causes of such complaints, the Legal team will advise on changes to address the root causes of the complaints.
+
+
+=====
+
+>USA (United States of America) - Registration and government regulations
+
+|
+
+-
+If the Host has additional questions or concerns beyond the basic information available in the Help Center
+
+-
+If the Host has followed the correct steps to add their registration information to their listing but they are receiving an error message or the registration number is not appearing on their listing
+
+-
+If the Host wants to appeal a decision taken by the city
+
+-
+If a Host has issues related to incorrect address
+
+-
+If a Host gets an error message during the reactivation process
+
+| Listing registration and regulations
+
+|
+
+
+=====
+
+>Data privacy incident
+|
+
+- The user is unable to verify their phone number and the same number is verified on another user's account
+
+- The user has received a message on their phone number about a reservation they haven't made
+
+- The user is unable to create an account with their email, as it is added on another user's account
+
+- The user has received an email about a reservation they haven't made and they do not have an Airbnb account with verified email
+
+- A user contacts Airbnb about the deletion of their account without their consent, they complain about their account deletion, or user explicitly mentions deletion
+
+|
+Reporting a data privacy violation
+
+|
+
+
+=====
+
+>Areas where tax collection and remittance by Airbnb is available
+
+- If there is a pushback and the host demands a refund of a double payment
+
+New Zealand:
+
+- If the host wishes to apply for the opt-out exemption or change their exemption status.
+
+- The host mentioned they will consult or have consulted with IRD (tax office).
+
+- If a host eligible for the flat-rate credit has questions or concerns about GST charged and remitted.
+
+- Prohosts (non-GST registered) ask that they have listings that are GST registered though the account holder is not GST registered.
+
+Experiences and services
+
+United States:
+
+If a host says we are or are not applying sales tax as expected
+
+Before transferring, refer to the
+
+=====
+
+>Neglect and endangerment |
+
+-
+If there is a pushback from the user about their data rights:
+
+-
+If the request is related to taxes
+
+-
+If the appealing user's violation no longer qualifies for removal under the removal reason, but does require review by another team (ex: User was ghosted for sex work, but after reviewing the appeal, the incident falls under Non-discrimination policy needing Regulatory response review): after completing your appeal review, tell the user that we need to review with another team.
+
+|
+
+-
+Neglect and endangerment
+
+|
+Neglect and endangerment Neglect and endangerment
+
+=====
+
+>EU taxpayer information
+
+|
+
+-
+If the Host receives the error—Invalid format error while adding taxpayer information (TPI) even after following the correct format and steps per the Error while adding taxpayer information section
+
+-
+If the Host pushes back to unfreeze the payout and does not agree to add TPI
+
+-
+If the Host's payout is frozen and informs that they are not part of EU member state
+
+|
+Income tax reporting and taxpayer collection (Non-US)
+
+|
+
+
+=====
+
+>Offsite payment requests
+
+|
+
+-
+If the guest cites specific laws.
+
+-
+If the guest is requesting an exemption from a system-generated local tax charge in a market where Airbnb does collect and remit.
+
+-
+If the Host charges additional fees (ex: pet fees, extra cleaning fees) for a Service Animal (any location) or Emotional Support Animal (in New York State or California)
+
+|
+
+- Host is requesting money outside of Airbnb
+
+- Requesting a tax exemption because of local laws
+
+- Price breakdown
+
+|
+
+
+
+=====
+
+>Co-Host Network
+
+|
+
+-
+If a co-host has received governmental and/or regulator complaints
+
+-
+Ownership dispute between a host and network co-host
+
+-
+If a network co-host receives a complaint for not having the necessary licenses or registration to manage a property.
+
+-
+This is not related to listing registration, instead about a co-host not having the required licenses for co-hosting or managing a property
+
+|
+Co-hosting and hosting teams
+
+|
+
+
+=====
+
+>Major disruptive event cancellations
+
+|
+Transfer to Regulatory Response when resident of Australia requests a consequence-free cancellation and both the following are true:
+
+-
+They request to cancel under the Extenuating Circumstances or Major Disruptive Events policy, and
+
+-
+They booked their reservation before 6 June 2024 with a check-in date after that date
+
+|
+I need to cancel for a reason covered by Airbnb's Major Disruptive Events Policy
+
+|
+
+
+=====
+
+>(AirCare) Host Damage Protection requests
+
+|
+
+-
+If the reimbursement request mentions a Service Animal (SA) anywhere or an Emotional Support Animal (ESA) in the California and New York jurisdictions.
+
+-
+Any other relevant Regulatory Response related issue (ex: data privacy or sharing, consumer protection agency complaint, Legal case against Airbnb, etc.)
+
+|
+
+-
+Host damage protection requests for homes
+
+-
+About Host damage protection and insurance programs (AirCover for Hosts)
+
+|
+
+
+=====
+
+>Europe - Registration and government regulations
+
+|
+
+-
+If a Host's listing was removed due to short-term rental restrictions and pushes back requesting their listing to be reactivated
+
+-
+If a Host claims there is a discrepancy in the amount reported by Airbnb
+
+-
+If the Host has an issue related to adding or editing their registration number
+
+-
+If a Host is attempting to reactivate a listing that was deactivated and receiving an error message while adding their registration information
+
+- If a host's listing is not in the enforcement
+
+=====
+
+>Public harassment of Hosts
+
+|
+
+-
+If the incident falls under 'Discrimination' in the definitions listed in the 'Overview' tab of this workflow
+
+-
+Create a separate case for the discrimination incident and follow the transfer steps below:
+
+-
+If applicable, continue to work the Claims related issue using the workflow below
+
+-
+Government official contacts us
+
+-
+Confirmed report of authorities calling to a listing as a result of guest behavior
+
+| Bullying or harassment
+
+|
+
+
+=====
+
+>Australian Competition & Consumer Commission (ACCC) compensation
+
+|
+Reasons to transfer:
+
+-
+A user attaches a letter from their lawyer or court documents
+
+-
+The person contacting us is a lawyer claiming to represent a user
+
+-
+A user states they are going to file a complaint to the ACCC or another AU Consumer Body
+
+-
+Ex: NSW office of Fair Trading, Consumer Protection Western Australia, etc.
+
+-
+The user’s message/email includes either of these phrases:
+
+-
+
+
+=====
+
+>Sharing Economy Reporting Regime Australia
+
+|
+
+-
+If a user pushes back about the details shared by Airbnb with the Australian Taxation Office (ATO) and Sharing Economy Reporting Regime (SERR)
+
+-
+If a user threatens to involve a regulator or file a case against Airbnb for sharing data with ATO and/or SERR
+
+-
+If a user claims we have violated their privacy rights under General Data Protection Regulation (GDPR) or any other local laws
+
+| Reporting tax info to authorities
+
+|
+
+
+=====
+
+
+Complaints which are escalated to the RR team are handled with the benefit of workflows and macros. The RR team is empowered to resolve a variety of complaints without the direct input of the Legal team.
+
+The RR team produces a monthly report to the Legal team and the ACL Compliance Officer. This report sets out key issues and trends identified from the complaints escalated to Regulatory Response, including ACL issues.
+
+Certain complaints may necessitate further escalation from the Regulatory Response team to the Legal team. These include cases where a complainant is legally represented or makes legal threats.
+
+
+=====
+
+>Listing status eviction report
+|
+
+- If a host is requesting documentation that confirms that they are not actively hosting on Airbnb (US only)
+
+- Note: If the host needs assistance with cancellations, create a separate case for the documentation request for actively not hosting and assist them with the cancellations
+
+- If the host threatens legal action against Airbnb
+
+|
+
+- I'm no longer able to host this reservation
+
+- Check-in, checkout, and listing access
+
+- Rebooking a reservation
+
+|
+
+=====
+
+>Issues with listing accessibility features
+
+|
+
+-
+If the guest reports that they feel discriminated against
+
+-
+If a guest or host asks Airbnb to have a phone call as a reasonable accommodation or asks for some other type of reasonable accommodation under local law or equality or disability law due to Digital Accessibility concerns (including due to their disability)
+
+|
+Problems with accessibility amenities (grab bars, ramps, etc.)
+
+|
+
+
+=====
+
+>Major disruptive event cancellations
+
+|
+A resident of Australia requests a consequence-free cancellation and both the following are true:
+
+-
+They request to cancel under the Extenuating Circumstances or Major Disruptive Events policy, and
+
+-
+They booked their reservation before 6 June 2024 with a check-in date after that date
+
+|
+I need to cancel for a reason covered by Airbnb's Major Disruptive Events Policy
+
+|
+
+
+=====
+
+>Reasonable Adjustments
+
+|
+
+-
+If a guest threatens legal action against the Host or Airbnb as a result of their accommodation request not being fulfilled.
+
+-
+The request for reasonable accommodation is denied, and the guest reports it
+
+-
+There is lack of clarity whether the request and/or the timeline for the accommodation or modification is valid/reasonable
+
+-
+If a Host would like to appeal a listing removal:
+
+-
+Check for a listing level
+
+=====
+
+>Australian Tax Office data disclosure notification
+
+|
+
+-
+If the user is not a managed account Host and has a question or concern that is not covered in the FAQ provided below
+
+-
+If the user is not a managed account Host and wants to know about particulars regarding what data points are being shared with the ATO
+
+-
+If the user is not an Australian
+
+|
+Reporting tax info to authorities
+
+|
+
+
+=====
+
+>New York City - Regulations and registration requirements
+
+|
+
+-
+If a Host contacts us regarding any mismatch errors in relation to name, listing ID or listing address
+
+-
+If a Host pushes back to claim a Class B exemption for listings in New York City
+
+-
+If a Host is unable to enter their registration number for their listing due to Class B listing error
+
+| Listing registration and regulations
+
+|
+
+
+=====
+
+>Vulnerable Users
+
+|
+
+-
+Reports of slander, libel or defamation
+
+-
+In order to qualify for transfers, the reporter must use one of these words explicitly. If the reporter did not use one of these words, do not transfer.
+
+-
+Reports of discrimination
+
+-
+User attaches a letter from their lawyer or court documents
+
+| Questions about Airbnb's accessibility policies
+
+|
+
+
+=====
+
+>Guest travel insurance - USA
+
+|
+
+-
+A guest submits a data request
+
+-
+A guest reports a Nondiscrimination policy violation
+
+|
+
+-
+Purchasing travel insurance
+
+-
+Canceling travel insurance
+
+-
+Filing a new travel insurance claim
+
+-
+Help with an existing travel insurance claim
+
+|
+
+
+=====
+
+>Pregnancy and reproductive care
+
+|
+Reason to transfer:
+
+-
+All reports of discrimination related to pregnancy and/or reproductive care should be transferred to Regulatory Response regardless of whether the reservation is active or inactive
+
+|
+
+-
+Questions about Airbnb's Nondiscrimination Policy
+
+-
+Reporting discrimination
+
+|
+
+
+=====
+
+
+
+-
+When a user is getting a technical error while raising a data access or portability request. Ex : 404 error, 401 error, page crashed, or user entered correct OTP but received error.
+
+-
+A user contacts Airbnb about the deletion of their account without their consent, they complain about their account deletion, or user explicitly mentions deletion.
+
+|
+
+-
+Accessing or downloading your personal data
+
+|
+
+
+=====
+
+>We stand with #BlackLivesMatter campaign
+
+|
+
+-
+The user states that they do not agree with Airbnb's Nondiscrimination Policy and makes any comments or takes any action that would otherwise violate Airbnb’s Nondiscrimination Policy
+
+-
+If the user requests that their account be deleted in response to the campaign
+
+|
+Questions about Airbnb's Nondiscrimination Policy
+
+|
+
+
+=====
+
+>Stay Protection in Australia
+
+|
+
+-
+A guest submits a data request
+
+-
+A guest reports a Nondiscrimination Policy violation
+
+|
+
+-
+Purchasing travel insurance
+
+-
+Travel or reservation insurance
+
+-
+Help with an existing travel insurance claim
+
+-
+Canceling travel or reservation insurance
+
+|
+
+
+=====
+
+>Host Taxpayer collection (NON-US)
+
+|
+
+-
+If the host receives the error—Invalid format error while adding taxpayer information (TPI) even after following the correct format and steps per the Error made in taxpayer information section
+
+-
+If the host does not agree to add TPI or their payout is frozen
+
+| Income tax reporting and taxpayer collection (Non-US)
+
+|
+
+
+=====
+
+
+
+-
+The person contacting us has sent a Specialist a legal document addressed to Airbnb
+
+-
+A user threatens to take legal action
+
+-
+A user's inquiries are about the ACCC legal proceedings, or compensation issues
+
+-
+An AU user raises a complaint or query about currency related issues
+
+| Currency and exchange rates
+
+|
+
+
+=====
+
+>Restricted & prohibited listings
+
+|
+
+-
+Cases where Airbnb is required to restrict the listing because of a local law or because it presents a legal risk to users.
+
+-
+If a user contacts Airbnb and mentions slave quarters, slave dwellings, plantation homes or housing for enslaved people:
+
+| Reporting a listing that violates Airbnb's standards
+
+|
+
+
+=====
+
+>Legal or media threat or contact
+
+|
+
+-
+If a user attaches a letter from their lawyer or court documents
+
+-
+A letter written by the user is not equivalent to a letter from a lawyer.
+
+-
+The person contacting us is a lawyer or consumer body claiming to represent a user
+
+-
+The user’s email or letter includes either of these phrases:
+
+-
+
+=====
+
+>Hosting regulations violation
+
+|
+Reasons to transfer:
+
+-
+If the caller claims to represent local government, gather the following information:
+
+-
+Name.
+
+-
+Email.
+
+-
+Reason for contacting Airbnb.
+
+-
+If the person is calling in and is not an Airbnb user, see the workflow
+
+=====
+
+>
+
+- Do not include a macro or a message to the user
+
+- Do not tell them that you will be sending them to another team
+
+-
+Set group: Rr Ndp Tier1
+
+- Complete the transfer flow
+
+For inactive reservations:
+
+- Transfer the case to Regulatory response
+
+- Apply contact reason: reason: Reporting discrimination
+
+- Apply macro:
+
+=====
+
+>Nondiscrimination policy violations workflow
+
+-
+Do not transfer to the Regulatory Response team if, at any stage, the user claims to have been discriminated against because of wearing/not wearing masks
+
+-
+If a guest reports discrimination because of not getting vaccinated due to medical reason or religious exemption
+
+| NA
+
+|
+
+
+=====
+
+>Adding a payout method
+|
+if a Host is unable to update their payout method due to incorrect COR
+
+-
+Verify that the Host has received the email regarding updating their payout method
+
+-
+Apply contact reason: Collecting local taxes
+
+| Setting up a payout method
+
+|
+
+
+=====
+
+>Request an itinerary or receipt
+
+|
+
+-
+If the guest responds with a pushback citing certain laws for signing a document for legal matters (ex: travel visa purposes)
+
+|
+
+-
+Requesting an itinerary, receipt, or ticket
+
+-
+VAT, JCT, or GST invoices
+
+|
+
+
+=====
+
+>Nondiscrimination policy violations workflow
+
+-
+If the user has not made any reports of discrimination, do not transfer to Regulatory Response
+
+|
+Contagious disease concern
+
+|
+
+
+=====
+
+>Listings in disputed regions
+
+| If a user feels Airbnb’s policy is discriminatory. |
+
+-
+Legal case against Airbnb
+
+-
+Reporting discrimination
+
+|  | If a user contacts regarding the STR complaints in Portugal and Spain | Listing registration and regulations
+
+|
+
+
+=====
+
+>Creating a ticket for non-Airbnb users.
+
+-
+If a user shares an official government document or legal notice with us.
+
+-
+If a user report concerns about Hosting legitimacy (for non-trip/booking related) by citing specific law, transfer to Regulatory response.
+
+|
+Hosting regulations violation
+
+|
+
+
+=====
+
+>file. This applies when a host contacts us about the Spain Consumer Affairs Ministry email or a missing listing in Spain search results.
+
+|
+
+-
+Listing registration and regulations
+
+-
+I'm uncomfortable with this reservation
+
+-
+Other privacy and sharing settings
+
+|
+
+
+=====
+
+>Co-hosting
+| If a co-host gets governmental and regulatory complaints |
+
+-
+Co-hosting and hosting teams
+
+-
+Setting up a payout method
+
+-
+Payout is less than expected
+
+-
+Missing payouts
+
+-
+Confirming your business details
+
+|
+
+=====
+
+>launch tracker to check whether the experience or service category is a taxable category. The tracker information is for internal use only - do not share.
+
+|
+
+-
+VAT, JCT, or GST invoices
+
+-
+Payout details and earnings
+
+-
+Collecting local taxes
+
+|
+
+
+=====
+
+>Harassment and threats
+|
+
+- If the case you're reviewing qualifies as discriminatory language or is a violation of the nondiscrimination policy, transfer back to Regulatory Response team
+
+- If the language qualifies as discriminatory language or is a violation of the nondiscrimination policy
+
+- Check
+
+=====
+
+flag due to reasonable accommodation.
+
+-
+If the flag is located, transfer the case to the Regulatory Response team.
+
+-
+Select the contact reason: Reporting discrimination
+
+-
+If there is no flag, apply macro:
+
+=====
+
+>form filled out in attachments
+
+|
+Requesting a tax exemption because of local laws
+
+|
+
+| User who is reporting that they are the owner of the account knows the other party | Account ownership dispute
+
+|
+
+
+=====
+
+>Contact from consumer, regulatory agency contact, or tax authority
+
+|
+If the user claims they represent a regulatory or consumer protection agency:
+
+-
+Confirm if they have an Airbnb account
+
+-
+If not, refer to the
+
+=====
+
+>Guest standard house rule violations
+|
+The unauthorized pet(s) issue has been resolved and the host is requesting an exemption from hosting Assistance Animals
+|
+Host damage protection requests for homes
+
+Unauthorized guests or prohibited pets
+
+|
+
+
+=====
+
+>Community disturbance
+|
+Neighborhood Support tab:
+
+-
+If the neighbor complaint is about hosting legitimacy for Non-EEA listing
+
+-
+If the neighbor complaint is about hosting legitimacy for EEA listing, refer to the
+
+=====
+
+>Tax inquiry forms for short-term and contract workers
+
+| If CS is contacted by a service provider that has questions on the tax forms they’ve received, transfer to Regulatory Response. | Requesting service provider tax forms
+
+|
+
+
+=====
+
+>Suggestions will show after typing in the search input. Use the up and down arrows to review. Use enter to select. If the selection is a phrase, that phrase will be submitted to search. If the suggestion is a link, the browser will navigate to that page.
+
+
+
+=====
+
+>Missing payouts
+
+|
+
+-
+If the freeze is related to tax levy
+
+-
+If the user did not get a full payout due to tax withhold, tax levy
+
+| Missing payouts
+
+|
+
+
+=====
+
+>Airbnb Terms of Service
+|
+
+-
+User is requesting account deletion due to new Terms of Service
+
+-
+User is requesting a previous version of the Terms of Service
+
+| Terms of Service
+
+|
+
+
+=====
+
+>
+
+- Set group: Proactive rebooking
+
+- Complete the transfer flow
+
+- Create a new case and transfer to Regulatory Response:
+
+- Apply contact reason: Reporting discrimination
+
+- Apply macro:
+
+=====
+
+>Digital Services Act (EU) and Online Safety Act (UK) workflow.
+
+|
+
+-
+Reporting a party or event in an Airbnb listing
+
+-
+Neighbor complaint
+
+|
+
+
+=====
+
+>Health and safety requirements for Airbnb stays (COVID-19)
+
+|
+
+-
+Only transfer to Regulatory Response if any of the criteria qualify under the
+
+=====
+
+>Australian Competition & Consumer Commission (ACCC) compensation
+
+- If users from other regions reach out with concerns about “$”currency display (claim that confusion of currency display that the $ displayed on the page was other
+
+=====
+
+>Physical violence
+
+|
+
+- If there is a pushback from the user about their data rights
+
+- If the request is related to taxes
+
+|
+Physical assault
+
+|
+
+
+=====
+
+>Editing payout settings
+
+|
+
+-
+If a Host is unable to update their payout method due to incorrect COR
+
+| Editing your payout preferences
+
+|
+
+
+=====
+
+>India PAN ID or Tax Collected at Source (TCS) Requirements
+
+|
+If a guest pushes back and states that the added PAN ID is valid
+|
+Collecting local taxes
+
+|
+
+
+=====
+
+>Payout less than expected
+
+|
+If a Host contacts about a tax levy or garnishment on their payout
+|
+Payout is less than expected
+
+|
+
+
+=====
+
+>
+
+-
+Gather the person's name, email, and reason for contacting Airbnb to include in the notes
+
+| Consumer protection agency complaint
+
+|
+
+
+=====
+
+>Reasonable Adjustments workflow
+
+|
+
+- Finding and booking a reservation
+
+- About Airbnb Experiences
+
+- Managing your listing details
+
+- About Airbnb Services
+
+|
+
+
+=====
+
+>Reporting or blocking users
+
+|
+
+-
+If user reports issues related to discrimination or that they were blocked for discriminatory reasons, transfer per the
+
+=====
+
+>Currency and exchange rates |
+
+- If Australian Users reach out and have concerns about currency related dispute on the listings they are looking to reserve or have reserved, refer to
+
+=====
+
+>Spam or inappropriate messages
+
+|
+If a user reports any discriminatory message(s)
+|
+Reporting prohibited content
+
+|
+
+
+=====
+
+>Service Animal or Emotional Support Animal.
+
+Discrimination Reports
+
+- All discrimination claims should be handled by Regulatory Response, refer to
+
+=====
+
+>Nondiscrimination policy violations workflow
+
+-
+A user contacts you about booking a reservation with their Service or Assistance Animal, refer to the
+
+=====
+
+>About Airbnb Services and Experiences, booking, and accessibility
+
+|
+
+-
+A a user is reporting discrimination, refer to the
+
+=====
+
+>COVID-19 cancellation for South Korea
+
+|
+
+-
+If a user reports discrimination, please transfer to Regulatory response as per the
+
+=====
+
+
+All Airbnb team members have the option to escalate ACL issues directly to the ACL Compliance Officer. The Legal team will also escalate any serious ACL complaints to the ACL Compliance Officer.

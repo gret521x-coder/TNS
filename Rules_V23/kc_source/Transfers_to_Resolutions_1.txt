@@ -1,0 +1,715 @@
+
+
+| Contact reason | Transfer reason | Workflow
+
+| Appealing a listing suspension, denial, or removal |
+The homes host:
+
+- Wants to appeal their listing suspension that’s related to the Fake Inventory RAV action
+
+|
+
+- Appeal listing removal due to Fake Inventory RAV action
+
+|
+
+- Wants to appeal their listing status
+
+- Appeal is denied, but they’re pushing back
+
+|
+
+- Ground rules for homes hosts - overview and appeals
+
+| Managing your listing details |
+The homes host:
+
+- Has special requirements that aren’t in the standard house rules
+
+|
+
+- Manage your listing (and service removal requests)
+
+|
+
+- Has minimum night or date issues caused by rule-sets
+
+The pro host:
+
+- Wants to change booking requirements for multiple listings at once
+
+|
+
+- Professional hosting tools
+
+| Collecting local taxes |
+The person:
+
+- Has questions or issues regarding local taxes on listings, including collection, remittance, tax status, accounting tools, registration, disclosure, updating tax info, or is reporting problems with Airbnb’s tax process
+
+|
+
+- Taxes on listings
+
+- Registration and government regulations
+
+|
+
+-
+Has questions or issues about Permanent Account Number (PAN) ID
+
+|
+
+- India PAN ID or Tax Collected at Source (TCS) Requirements
+
+| Income tax reporting and taxpayer collection (Non-US) |
+The host:
+
+- Has questions about adding taxpayer information (TPI) for non-US countries
+
+|
+
+- Host Taxpayer collection (NON-US)
+
+|
+The person:
+
+- Has questions about the Italian Revenue Agency settlement
+
+|
+
+- Italy tax withholding
+
+|
+The host:
+
+- Contacts us about submitting, updating, accessing, or data sharing EU taxpayer info
+
+- Contacts us about their frozen payout due to missing taxpayer info (TPI)
+
+|
+
+- EU taxpayer information
+
+| Listing registration and regulations |
+The host:
+
+- Wants to register their short term rental (STR) listing with local authorities or claim an exemption from the requirement
+
+- Requests legal, regulatory, or financial advice or documentation related to their account, insurance, tax, or local compliance
+
+The person:
+
+- Inquires about the legality of hosting
+
+| Registration and government regulations
+
+| Taxes withheld from your payouts |
+The host:
+
+- Contacts us about tax withheld from their payout
+
+|
+
+- Tax withheld from payouts
+
+|
+The person:
+
+- Contacts us about income tax and VAT regulations in Mexico
+
+|
+
+- Mexico tax regulations
+
+| Missing payouts |
+The host:
+
+- Has questions or issues with missing, frozen, unreleased payouts, or has general payout questions
+
+|
+
+- Missing payouts
+
+|
+The person:
+
+- Is under compliance screening and their account is restricted, suspended, their payouts are frozen, or needs to upload screening documentation, or has the blocked from making a reservation (BFMR) flag
+
+|
+
+- Sanctioned countries, regions, Cuba travel, and Compliance screening
+
+| Setting up a payout method |
+The person:
+
+- Needs help or has questions about payout methods or host data collection
+
+|
+
+- Adding a payout method
+
+|
+
+- Needs help with a Plaid payout airlock
+
+|
+
+- Account Airlock
+
+
+
+=====
+
+
+
+| Contact reason | Transfer reason | Workflow
+
+| Confirming your reservation status |
+The person:
+
+- Needs help confirming reservation or payment status, or with confirmation emails
+
+|
+
+- Reservation status
+
+| AT, JCT, or GST invoices |
+The person:
+
+- Has issues with VAT invoices (Ex: accessing, downloading, missing, modifying, reporting incorrect details)
+
+- Questions about VAT applicability, charges, or verification
+
+- Requests to add or update a VAT registration number
+
+|
+
+- VAT, JCT or GST Inquiries
+
+| Sending and receiving money in the Resolution Center |
+The person:
+
+- Has questions about making, canceling, or reviewing Resolution Center requests.
+
+The guest:
+
+- Has a Resolution Center payment that fails
+
+- Inquires about a Resolution Center case opened by their host
+
+The host:
+
+- Requests additional payment or their payment via payout adjustment can’t be completed
+
+- Is making a host damage protection claim for a hotel booked through Airbnb Travel, LLC
+
+The pro host team member:
+
+- Wants to process a payment.
+
+|
+
+- Resolution Center
+
+| Reporting a fraudulent or fake listing |
+The guest :
+
+- Reports a fraudulent listing
+
+| Fraudulent Listings & Behavior
+
+
+
+=====
+
+
+
+| Contact reason | Transfer reason | Workflow
+
+| I'm uncomfortable with this reservation |
+The guest or host:
+
+- Wants help to cancel a reservation
+
+|
+
+- Cancellations by host for homes
+
+- Cancellations by guest for homes
+
+| Checking refund or reimbursement status |
+The person inquires about:
+
+- The status of a refund or reimbursement
+
+- Their original payment method (such as a credit card) has expired or been canceled
+
+|
+
+- Refund and reimbursement inquiries
+
+| Missing refund |
+The guest:
+
+- Is missing a refund on their payment method
+
+|
+
+- Missing refund
+
+| Refund eligibility and policies |
+A person:
+
+- Is waiting for a refund or reimbursement, including cases with expired or canceled credit cards
+
+|
+
+- Refund and reimbursement inquiries
+
+
+
+=====
+
+
+
+| Contact reason | Transfer reason | Workflow
+
+| Delete ticket or case |
+You've:
+
+- Created a mistake case
+
+- Pulled a spam case, or
+
+- The case content contains personally identifiable information (PII)
+
+|
+
+- Deleting tickets or cases
+
+| No known contact reason |
+You’re unable to identify the person’s issue due to lack of info, including:
+
+- Dropped call
+
+- Can’t authenticate the person
+
+- The person hasn’t explained their issue
+
+- The person doesn’t need support
+
+|
+
+- No known contact reason
+
+- Account authentication
+
+
+
+=====
+
+
+
+| Change log | Published date
+
+| PN-4175 | Consolidated all content under Introduction under a new All Teams tab | K Niveditha | Nov 4, 2026
+
+| Removed reference to archived 'Bottom 10% sweep' article | Lisa S | Nov 3, 2026
+
+| TU-19232 | Tune-up: Set default Translation/Publishing values – Transfers | AM | Nov 2, 2026
+
+| KM-45150 |  Booking and paying for reservations Table | Added a bullet | Prakriti | Apr 6, 2026
+
+| OCM-  | Refreshed full article including updating accurate CRs for transfers back to R1 | Sarah Miller | Sep 25, 2025
+
+| OCM-6601 | Updated page as part of Crystal Clear project | Added about the team section, updated when to to transfer section to Common transfers back to R1 list | Sarah Miller | Sep 25, 2025
+
+
+
+=====
+
+
+
+| Contact reason | Transfer reason | Workflow
+
+| How Airbnb reviews work |
+The person:
+
+- Has questions about our review policies
+
+|
+
+- How reviews work
+
+| [FOR FORMS ONLY] Requesting to remove a review you received |
+The guest or host:
+
+- Reports they accidentally gave a low host/guest rating
+
+|
+
+- Becoming a guest
+
+
+
+=====
+
+>VAT, JCT or GST Inquiries
+
+| Sending and receiving money in the Resolution Center |
+The person:
+
+- Has questions about making, canceling, or reviewing Resolution Center requests.
+
+The guest:
+
+- Has a Resolution Center payment that fails
+
+- Inquires about a Resolution Center case opened by their host
+
+The host:
+
+- Requests additional payment or their payment via payout adjustment can’t be completed
+
+- Is making a host damage protection claim for a hotel booked through Airbnb Travel, LLC
+
+The pro host team member:
+
+- Wants to process a payment.
+
+|
+
+-
+
+=====
+
+
+
+| Contact reason | Transfer reason | Workflow
+
+| Ground rules for hosts |
+The host:
+
+- Wants info or has disputes about reviews, ratings, ground rules, or listing issues
+
+|
+
+- Ground rules for homes hosts - overview and appeals
+
+
+
+=====
+
+>EU taxpayer information
+
+| Listing registration and regulations |
+The host:
+
+- Wants to register their short term rental (STR) listing with local authorities or claim an exemption from the requirement
+
+- Requests legal, regulatory, or financial advice or documentation related to their account, insurance, tax, or local compliance
+
+The person:
+
+- Inquires about the legality of hosting
+
+|
+
+=====
+
+
+This page provides a list of common contact reasons that are transferred back to Resolutions 1 (also known as R1, Res1, or Resolutions Level 1), along with their transfer criteria and related workflows. Since Resolutions 1 is the primary support for cases and handles hundreds of contact reasons, this page doesn’t include every reason supported by this team.
+
+
+=====
+
+>
+| Contact reason | Transfer reason | Workflow
+
+| Delete ticket or case |
+You've:
+
+- Created a mistake case
+
+- Pulled a spam case, or
+
+- The case content contains personally identifiable information (PII)
+
+|
+
+-
+
+=====
+
+
+
+- If the reservation includes travel insurance:
+
+- Refer to the Guest travel insurance - USA workflow
+
+- If the guest’s country of residence (COR) is Australia and the reservation includes stay protection:
+
+- Refer to the Stay Protection in Australia workflow
+
+
+
+=====
+
+>Reservation status
+
+| AT, JCT, or GST invoices |
+The person:
+
+- Has issues with VAT invoices (Ex: accessing, downloading, missing, modifying, reporting incorrect details)
+
+- Questions about VAT applicability, charges, or verification
+
+- Requests to add or update a VAT registration number
+
+|
+
+-
+
+=====
+
+>Deleting tickets or cases
+
+| No known contact reason |
+You’re unable to identify the person’s issue due to lack of info, including:
+
+- Dropped call
+
+- Can’t authenticate the person
+
+- The person hasn’t explained their issue
+
+- The person doesn’t need support
+
+|
+
+-
+
+=====
+
+>
+| Contact reason | Transfer reason | Workflow
+
+| Confirming your reservation status |
+The person:
+
+- Needs help confirming reservation or payment status, or with confirmation emails
+
+|
+
+-
+
+=====
+
+>
+| Contact reason | Transfer reason | Workflow
+
+| Ground rules for hosts |
+The host:
+
+- Wants info or has disputes about reviews, ratings, ground rules, or listing issues
+
+|
+
+-
+
+=====
+
+>Cancellations by guest for homes
+
+| Checking refund or reimbursement status |
+The person inquires about:
+
+- The status of a refund or reimbursement
+
+- Their original payment method (such as a credit card) has expired or been canceled
+
+|
+
+-
+
+=====
+
+>
+| Contact reason | Transfer reason | Workflow
+
+| I'm uncomfortable with this reservation |
+The guest or host:
+
+- Wants help to cancel a reservation
+
+|
+
+-
+
+=====
+
+>Collecting local taxes |
+The person:
+
+- Has questions or issues regarding local taxes on listings, including collection, remittance, tax status, accounting tools, registration, disclosure, updating tax info, or is reporting problems with Airbnb’s tax process
+
+|
+
+-
+
+=====
+
+>Missing payouts
+
+|
+The person:
+
+- Is under compliance screening and their account is restricted, suspended, their payouts are frozen, or needs to upload screening documentation, or has the blocked from making a reservation (BFMR) flag
+
+|
+
+-
+
+=====
+
+>
+| Contact reason | Transfer reason | Workflow
+
+| How Airbnb reviews work |
+The person:
+
+- Has questions about our review policies
+
+|
+
+-
+
+=====
+
+>Suggestions will show after typing in the search input. Use the up and down arrows to review. Use enter to select. If the selection is a phrase, that phrase will be submitted to search. If the suggestion is a link, the browser will navigate to that page.
+
+
+
+=====
+
+>Manage your listing (and service removal requests)
+
+|
+
+- Has minimum night or date issues caused by rule-sets
+
+The pro host:
+
+- Wants to change booking requirements for multiple listings at once
+
+|
+
+-
+
+=====
+
+>Italy tax withholding
+
+|
+The host:
+
+- Contacts us about submitting, updating, accessing, or data sharing EU taxpayer info
+
+- Contacts us about their frozen payout due to missing taxpayer info (TPI)
+
+|
+
+-
+
+=====
+
+
+This section lists the top contact reasons that are transferred back to Resolutions 1. Refer to it to help identify which contacts should be handled by Resolutions 1 from the start. Always review the relevant workflow to determine when and how to transfer.
+
+
+=====
+
+
+The Resolutions 1 (also known as Res1, R1 or Resolutions Level 1) team is our Tier 1 customer support group. They handle the bulk of initial contacts, aiming to resolve routine issues and questions, and transfer complex or specialty cases as needed.
+
+
+=====
+
+>Missing refund
+
+| Refund eligibility and policies |
+A person:
+
+- Is waiting for a refund or reimbursement, including cases with expired or canceled credit cards
+
+|
+
+-
+
+=====
+
+>How reviews work
+
+| [FOR FORMS ONLY] Requesting to remove a review you received |
+The guest or host:
+
+- Reports they accidentally gave a low host/guest rating
+
+|
+
+-
+
+=====
+
+>Appealing a listing suspension, denial, or removal |
+The homes host:
+
+- Wants to appeal their listing suspension that’s related to the Fake Inventory RAV action
+
+|
+
+-
+
+=====
+
+>Inbound and outbound calls (Nova Case) workflow > Call transfers tab
+
+
+
+=====
+
+>Appeal listing removal due to Fake Inventory RAV action
+
+|
+
+- Wants to appeal their listing status
+
+- Appeal is denied, but they’re pushing back
+
+|
+
+-
+
+=====
+
+During calls, transfer via Warm Transfer, if possible. As needed, refer to the Inbound and outbound calls (Nova Case) workflow > Call transfers tab
+
+=====
+
+>Guest travel insurance - USA workflow
+
+- If the guest’s country of residence (COR) is Australia and the reservation includes stay protection:
+
+- Refer to the
+
+=====
+
+
+
+- Apply macro:
+
+- Set group: Resolution 1
+
+- Complete the transfer flow
+

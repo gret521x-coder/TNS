@@ -1,0 +1,4389 @@
+
+People and roles
+
+|
+Term
+|
+Definition
+
+|
+Caregiver
+|
+A family member, legal guardian, or individual empowered by a family member, court, or other legal or administrative authority to look after a Child or animal.
+
+This can be an individual who is formally empowered to care for someone (e.g. a legally recognized parent), or someone who is informally in a Caregiver position (e.g. a co-traveler who temporarily supervises a Child in lieu of formal Caregivers).
+
+|
+Child
+|
+Individual less than 18 years old.
+
+| European Economic Area business Host |
+The Host has a Pro Host, EEA business Host, Key account, Managed Account (including Tier 1, Managed Tier 2, vacation rental), or other professional user flag
+
+and
+
+Their country of residence is:
+
+Austria
+
+Belgium
+
+Bulgaria
+
+Croatia
+
+Republic of Cyprus
+
+Czech Republic
+
+Denmark
+
+Estonia
+
+Finland
+
+France
+
+Germany
+
+Greece
+
+Hungary
+
+Iceland
+
+Ireland
+
+Italy
+
+Latvia
+
+Liechtenstein
+
+Lithuania
+
+Luxembourg
+
+Malta
+
+Netherlands
+
+Norway
+
+Poland
+
+Portugal
+
+Romania
+
+Slovakia
+
+Slovenia
+
+Spain
+
+Sweden
+
+Switzerland
+
+UK
+
+|
+Intimate Partner
+|
+An individual who:
+
+-
+Is a current or former spouse,
+
+-
+Is presently or was formerly in a state-registered partnership,
+
+-
+Is presently or ws formerly in an intimate, romantic, and domestic relationship, or
+
+-
+Has one or more biological or adopted Children with another Person
+
+|
+Person
+|
+Any adult (18+) or Child.
+
+|
+Pro Host
+|
+Host meeting at least one of the following conditions:
+
+-
+One or more listings connected through property-management software (API)
+
+-
+One or more listings are traditional hospitality listings (ex: hotel, boutique hotel, nature lodge)
+
+-
+One or more listings are managed by an Airbnb Host Management Company partner
+
+-
+HMC email domain: the user's email domain is associated with a known HMC partner
+
+-
+For the full list of HCM email domains, visit the list of HMCs
+
+-
+Host has 6+ active listings on our platform
+
+Examples of Pro Hosts may include:
+
+-
+Property managers
+
+-
+Hotels and serviced apartments hosts
+
+-
+Innkeepers
+
+-
+Bed and breakfast owners
+
+-
+Realtors with rental properties on the site
+
+|
+Victim
+|
+Individual who was the target of the accused in the reported incident.
+
+Incident types and status
+
+|
+Term
+|
+Definition
+
+|
+Life Safety incident
+|
+Any situation where we have reason to believe that a Person presents an ongoing risk to the physical safety of another Person in connection with using the Airbnb platform.
+
+Actions, events, and behaviors
+
+|
+Term
+|
+Definition
+
+|
+Attempt
+|
+Taking substantial steps toward committing an act of physical violence, but the act is not completed (e.g. swinging or throwing a vase and missing).
+
+|
+Incidental and Reactive Physical Contact
+|
+Physical contact that is neither likely nor intended to cause injury and that occurs in response to a privacy violation (e.g. pushing past someone who is blocking access to the door), or to try to regain access to one’s property (e.g. grabbing for your phone after it has been taken and knocking someone’s hand in the process).
+
+|
+Self-Defense
+|
+The use of force necessary to protect oneself or one’s family from imminent harm, where the Person responds to an attack or potential attack in a way that is proportional to the threat faced.
+
+A situation is Self-Defense if all of the following are true:
+
+-
+Person has a reasonable belief of immediate danger to themselves or their family member
+
+-
+Force used to prevent harm is proportional to the threat
+
+-
+Force is necessary to prevent the harm
+
+Examples of Self-Defense:
+
+-
+Pushing someone away after being grabbed by the collar
+
+-
+Responding to a shove with a shove to create distance
+
+-
+Using a firm shove to create distance from someone who has raised a fist and is within striking range
+
+-
+Tripping an attacker to give yourself/others time to run
+
+-
+Restraining another Person when they are actively trying to punch someone
+
+-
+Person A is on one side of a lawn with a stun gun, which can be used at long range. Person B is on the opposite side of the lawn and throws a rock at Person A instead of running away.
+
+-
+Kicking attacker’s legs to stop them from advancing
+
+-
+Pushing someone out of your private room after they entered without your permission and/or refuse to leave when asked
+
+Not considered Self-Defense:
+
+-
+Actions taken after the threat has ended or in retaliation
+
+-
+Use of force that exceeds the level of threat
+
+-
+Continuing or escalating a conflict instead of preventing the harm
+
+-
+Use of force in response to a verbal conflict alone
+
+Examples not considered Self-Defense:
+
+-
+Following someone and punching them after they punched you first and then walked away
+
+-
+Slapping someone after they insulted you
+
+-
+Responding to a raised fist by escalating with a Weapon
+
+-
+Continuing to push someone while arguing instead of walking away
+
+|
+Physical Acts of Intimidation
+|
+Physical behavior that reasonably leads another Person to fear for their safety.
+
+This can include behaviors like:
+
+-
+Aggressive physical posturing
+
+-
+Invading personal space
+
+-
+Making threatening gestures
+
+Levels of harm
+
+|
+Term
+|
+Definition
+
+|
+Minimal Physical Harm
+|
+Injuries that are minimal in nature and do not significantly impact a Person's health or physical well-being (e.g. a temporary red mark, a scratch).
+
+| Moderate Injury |
+Injuries generally requiring treatment not involving an overnight hospital stay.
+
+Examples:
+
+-
+Cuts or scrapes not rising to the level of a “deep open wound”
+
+-
+Small burns (first/second degree)
+
+-
+Sprains
+
+-
+Bruises
+
+-
+Dislocated shoulder
+
+-
+Simple fractures such as finger/toe fractures not requiring surgery
+
+-
+Concussions not requiring overnight hospitalization
+
+-
+Injuries not rising to the level of a Severe Injury
+
+|
+Severe Injury
+|
+Injury generally requiring an overnight hospital stay.
+
+Examples:
+
+-
+Deep open wounds
+
+-
+Dismemberment
+
+-
+Crushing
+
+-
+Multiple bone fractures
+
+-
+Fractured spine, hip, or pelvis
+
+-
+Open/compound fractures or fractures requiring surgery
+
+-
+Suffocation/poisoning resulting in loss of consciousness
+
+-
+Brain bleeding/hemorrhaging
+
+-
+Severe burns (third/fourth degree)
+
+|
+Substantial Physical Pain
+|
+Physical pain that significantly affects a Person’s physical comfort or well-being.
+
+Examples of Substantial Physical Pain include, but are not limited to, pain resulting from being slapped, punched, strangled or poisoned.
+
+Actions that cause Substantial Physical Pain may differ for a Child and an adult (e.g. a light push against an adult wouldn’t qualify, but the same light push could cause Substantial Physical Pain in a Child).
+
+Other policy and platform terms
+
+|
+Term
+|
+Definition
+
+|
+Content Policy
+|
+Rules for prohibited User-Generated Content on the Airbnb platform, including all platform surfaces, such as: message threads, listing pages, profile pages, reviews, and photos, and all mediums, including video, photo (including digital and AI-generated images), audio, and written content.
+
+|
+Weapon
+|
+Any object that can be used to inflict harm.
+
+This includes objects that are inherently Weapons like firearms, as well as objects that are not inherently Weapons but are used by the accused to inflict or Attempt to inflict harm. For example, rocks, sticks, plates, vases, pots or pans.
+
+This also includes a Person using an animal as a Weapon (ex: telling the animal to attack).
+
+
+
+=====
+
+
+
+Reporter
+
+Introduce yourself and gain consent to record
+
+-
+Make a call and briefly introduce yourself
+
+-
+Your name
+
+-
+Your department
+
+-
+Ask if the user is comfortable with having the call recorded for quality and training purposes and notify them that we will use the information they share to investigate their report
+
+-
+If they do not consent, stop recording and continue with call
+
+-
+Refer to the Account authentication workflow for more guidance on authentication
+
+-
+Example script:
+
+-
+"Hi __, my name is __ from Airbnb’s Safety team. Am I speaking with _reporter_?
+
+-
+“We received your report about a _insert_physical_violence_concern_ at a recent reservation and we’re calling to gain a better understanding and provide support. Before we begin, I want to let you know that this call is being recorded for training and quality purposes. Are you comfortable with this?”
+
+-
+If they do not consent: Stop recording and continue the call
+
+Confirm immediate safety
+
+-
+Ask whether the reporter or Victim is safe:
+
+-
+Example script:“
+
+- Are you in a safe place, or do you need help relocating?”
+
+-
+If needed:
+
+-
+Help with finding a safe place or support rebooking
+
+-
+Refer to the Reservation rebooking for homes article
+
+-
+Suggest contacting law enforcement or emergency services for immediate support
+
+Set call expectations
+
+State the purpose and context for the call:
+
+-
+You'll ask questions to understand what happened
+
+-
+Let them know that they can pace the call as needed—take pauses or stop at any time if they don't feel comfortable
+
+-
+Messaging or email are also available if preferred
+
+Gather information
+
+-
+If the incident details were already provided:
+
+-
+Summarize their report and ask for confirmation, do not make the reporter repeat details
+
+-
+Example script:
+
+- "To confirm, you reported [summary of incident]. Is this accurate?"
+
+-
+If the incident details were not provided:
+
+-
+Ask:
+
+- "Could you share more about what happened?"
+
+-
+Ask clarifying questions as needed:
+
+-
+Limit to no more than 5 questions to avoid overwhelming the reporter
+
+-
+Incident details:
+
+-
+What happened
+
+-
+When and where did it happen
+
+-
+If a third party reporter:
+
+-
+Name & age of victim
+
+-
+Relationship to reporter or listing
+
+-
+Reservation code (if known)
+
+-
+Relationship between accused & victim
+
+-
+Accused information:
+
+-
+Name & reservation info
+
+-
+Interactions:
+
+-
+Specific actions or words between parties
+
+-
+Evidence:
+
+-
+Do you have any photos, videos, or documents of the incident that you can share?
+
+-
+If law enforcement is mentioned:
+
+-
+Ask for a copy of the police report with personal data removed:
+
+-
+Refer to the Personally Identifiable Information article for more information
+
+-
+If law enforcement wants to contact Airbnb:
+
+-
+Share the LERT Portal link
+
+Explain next steps and close
+
+-
+Offer to remove or block the review associated with reservation
+
+-
+Refer to the Assessing a review removal request article
+
+-
+Reconfirm their email address for follow-up
+
+-
+Inform the reporter you will investigate and follow up via email
+
+-
+Thank the reporter for reporting and helping keep the community safe
+
+Accused
+
+Introduce yourself and gain consent to record
+
+-
+Introduce yourself, your department, and ask about call recording consent.
+
+-
+Example script:"Hi [USER_FIRST_NAME], my name is [AGENT_ALIAS] from Airbnb’s Safety team. We received a report [Severe or Moderate: about a physical interaction during a recent reservation | Minor: of an interaction that made someone feel uncomfortable or unsafe during their reservation.] We are calling to learn more about the situation. Please note that this call will be recorded for training, quality, and investigation purposes. Are you comfortable with this?"
+
+-
+If yes: Continue the call
+
+-
+If no: Stop the recording and continue with the call
+
+Set call expectations
+
+-
+If temporary restrictions were applied:
+
+-
+Explain that the restriction is temporary while the investigation is ongoing
+
+-
+Example script: "Your account access has been temporarily limited while we complete our review.”
+
+-
+Explain the call purpose and flow:
+
+-
+You'll ask questions to understand what happened
+
+-
+The call should take under 10 minutes
+
+-
+If uncomfortable, they can pause or stop at any time
+
+Privacy boundaries
+
+Do not share:
+
+-
+The reporter’s name or contact information
+
+-
+The reporter’s identifying details beyond the reservation associated with the report
+
+-
+The reporter’s testimony beyond what is necessary to describe the allegation
+
+If the accused asks for the reporter’s identity, let them know that we don't share information about the Person who submitted the report.
+
+Gather information
+
+-
+Ask open-ended and clarifying questions as needed to understand the incident:
+
+-
+Incident details:
+
+-
+Can you walk me through what happened from your perspective?
+
+-
+What led up to the incident?
+
+-
+Interactions:
+
+-
+Specific actions or words between parties
+
+-
+Evidence:
+
+-
+Do you have any photos, videos, or documentation that may help clarify what happened?
+
+-
+If you are waiting on evidence from the accused for a Severe violation:
+
+- Explain that reservations may be impacted based on that timeline
+
+- If the issue is not addressed within 24 hours, explain that reservations beginning within 72 hours may be canceled
+
+-
+Document all relevant details
+
+Explain next steps and close
+
+-
+Inform them that a thorough investigation will be conducted
+
+-
+Reconfirm their email address for the follow-up
+
+-
+Confirm you will send a follow-up email
+
+-
+Thank them for their time & cooperation
+
+
+
+=====
+
+
+
+|
+Evidence type
+|
+Weighs toward SOP met
+|
+Weighs toward SOP not met
+
+| Documentation |
+Documentation supports the violation:
+
+-
+Photo, audio, or video recording taken during or after the incident indicates a violation occurred
+
+-
+Law enforcement report indicates a violation occurred
+
+Examples:
+
+-
+Security footage showing the physical altercation and supporting the reporter’s version of events
+
+-
+A picture showing injuries after the incident consistent with the reporter’s claim
+
+-
+Police report confirming a reporter’s story
+
+|
+Documentation does not support the violation:
+
+-
+Photo, audio, or video recording taken during or after the incident indicates a violation did not occur
+
+-
+Law enforcement report indicates a violation did not occur
+
+Examples:
+
+-
+Video shows the accused talking but not the reported act
+
+-
+Photo of a faded bruise that appears old and unlikely to have come from a recent incident
+
+-
+Police report that does not support the incident
+
+| Admissions |
+The accused admits to the reported violation in writing, video, or audio.
+
+Examples:
+
+-
+Host admits to the violation in message threads (ex: “I’m sorry I hit you, please don’t report me.”)
+
+-
+Guest leaves a review admitting their actions and apologizing for their behavior in the incident
+
+|
+The reporter admits in writing, video, or audio that the reported violation did not occur.
+
+Example:
+
+-
+Host admits to making up the report in message threads (ex: “I made that up so you’d get banned.”)
+
+| Credibility of parties and statements |
+Examples:
+
+-
+The reporter witnessed the incident firsthand (and there’s no reason to doubt their credibility)
+
+-
+Witness testimony supports the reporter’s account
+
+-
+Accused history shows patterns of physical violence, physical intimidation, or violent threats (ex: previous flags; private feedback; criminal record for related behavior)
+
+-
+The reporter does not have previous false reports, and there are no signs of a motivated claim
+
+|
+Examples:
+
+-
+Incident reported as a suspicion or secondhand information
+
+-
+Witnesses contradict the report or each other
+
+-
+The report comes after a negative review or complaint
+
+-
+Significant changes in the reporter or accused’s story
+
+-
+The reporter has previously made false reports
+
+-
+The reporter claims physical violence after being accused of another violation
+
+-
+The reporter’s account is vague and lacking details that are standard in cases of physical violence (e.g., where on their body physical contact occurred)
+
+Common standard of proof scenarios
+
+Use the table below to help guide your decisions when documentation is not available or when you are unsure whether the standard of proof has been met.
+
+|
+Evidence
+|
+Example
+|
+Outcome
+
+| Accused unresponsive |
+The reporter claims the accused slapped him. The accused is unresponsive to multiple calls and messages.
+
+No evidence of false reports in the reporter’s past or any other credibility issues.
+
+No other evidence provided or relevant account history.
+|
+SOP met
+
+-
+No denial from accused and credible story from reporter
+
+|
+Allegation alone
+|
+The reporter claims the accused slapped him. The accused denies this, but confirms they had a verbal argument.
+
+No other evidence provided and no relevant account history.
+|
+SOP not met
+
+-
+There’s no reason to doubt either version of events
+
+| Allegation and detailed report |
+The reporter claims the accused slapped him and provides a detailed report of what happened. The accused denies this.
+
+No other evidence provided and no relevant account history.
+|
+SOP not met
+
+-
+A detailed report can contribute to a determination of “SOP met”, but on its own the fact that the report is detailed isn’t sufficient for SOP met
+
+| Allegation and prior unrelated offense or report |
+The reporter claims the accused slapped him. The accused says he never touched the reporter.
+
+The accused has one prior violation for having an undisclosed security camera.
+|
+SOP not met
+
+-
+A prior violation for an undisclosed security camera doesn’t make it more likely than not that the accused slapped someone
+
+| Allegation and prior reports/violations relating to violence of threats |
+The reporter claims the accused slapped him. The accused denies this.
+
+The accused has one prior violation for shoving a guest.
+|
+SOP met
+
+-
+A prior report of violence or threats similar to the reporter’s claim weighs heavily toward meeting the SOP
+
+| Competing credible allegations for Moderate or Minor violations |
+The reporter claims the accused pushed him. The accused claims the reporter pulled her hair. When asked, both deny they touched the other person.
+
+No other evidence provided and no reason to doubt either party’s credibility (e.g., no prior reports/violations relating to violence or threats or no indication of a motivated accusation).
+|
+SOP not met
+
+-
+There’s insufficient evidence to support one claim over the other
+
+-
+Note both accounts
+
+|
+Competing credible allegations for Severe violations
+
+Note: When one account makes a credible allegation of a Severe violation and the other makes a credible allegation of a Moderate or Minor violation, evaluate the situation under this SOP scenario.
+|
+The reporter (host) claims the accused slapped her. The accused (guest) claims the reporter punched him. When asked, both deny they touched the other person.
+
+Reporter (host) has had 40 reservations without any violence- or threat-related incidents. Accused (guest) has had 5 reservations without any incidents.
+
+No other evidence is provided and there is no reason to doubt either party’s credibility.
+|
+SOP met
+
+-
+For Severe violations with competing allegations but no reason to doubt either user’s credibility, specialists should enforce based on which party has completed more reservations without incidents of violence or threats.
+
+-
+In this example, since the reporter (host) has the stronger track record without any violence, their denial is more credible. The accused (guest) account should be removed.
+
+
+
+=====
+
+
+Violations
+
+|
+Severity
+|
+What happened
+|
+What to look for
+|
+Examples
+
+(meant to guide decisions and are not limited to these exact situations)
+
+| Severe |
+Physical contact with a Person or animal, with or without a Weapon, that causes or reasonably could cause serious harm (Substantial Physical Pain).
+
+or
+
+An aggravated Attempt to make that contact
+|
+
+- Physical contact that carries a high risk of harm
+
+- Pain that would significantly impact a person’s physical comfort or well-being
+
+- Aggravated Attempt at contact when any of the following are true:
+
+- Use of a Weapon
+
+- More than one Attempt
+
+- Not in response to violence or Attempted violence (i.e., no Self-Defense)
+
+- Targets a vulnerable individual (i.e., Child, pregnant person, elderly person, disabled person)
+
+- Committed by a group against an individual
+
+Note:  Holding but not using a weapon while attempting physical violence doesn’t qualify as Aggravated.
+|
+Applies to adult, child, and animal Victims
+
+-
+Slapping in the face
+
+-
+Punching
+
+-
+Kicking
+
+-
+Strangling or choking, even briefly
+
+-
+Someone twisting an arm behind another Person’s back
+
+-
+Drugging someone
+
+-
+Shooting someone
+
+-
+Hitting someone with a hard object
+
+-
+Putting a cigarette out on someone
+
+-
+Poking someone in the eye
+
+-
+Biting
+
+-
+Using an animal as a Weapon against someone else (ex: instructing the dog to “sic” another person)
+
+-
+Hitting with a vehicle
+
+-
+False imprisonment (ex: locking someone in a room; tying someone up; keeping someone in a home through use of a Weapon)
+
+Applies to adults Victims only
+
+-
+Kidnapping (ex: forcing or taking someone to another location against their will; moving or transporting someone without consent)
+
+Applies to Child Victims only
+
+Physical contact that would not qualify as Severe for an adult may qualify as Severe for a Child.
+
+Examples include:
+
+-
+A hard flick to the ear or forehead
+
+-
+A firm grab on the arm that isn’t in the context of Minor Child Discipline
+
+-
+A sharp pinch
+
+-
+A shove
+
+- Snapping a rubber band against a Child’s skin
+
+-
+Pulling a Child's hair
+
+-
+Purposefully dropping a Child
+
+-
+A third party spanked a Child (ex: host spanks guest's Child)
+
+- Scratch that draws blood
+
+Aggravated Attempt
+
+-
+Swinging a bat at someone’s head or shooting at someone and missing
+
+-
+Continuing to try and punch someone who is running away from you
+
+-
+Attempting to kick someone in the chest after they verbally insult you
+
+-
+Driving a car toward someone but missing them
+
+| Moderate | Physical contact or Attempt with a Person or animal that causes or could cause minor injury (Minimal Physical Harm) |
+
+- Injury that reasonably would not significantly impact a person’s physical comfort or well-being
+
+- Limited force
+
+- No lasting or serious harm
+
+|
+Applies to adult, Child, and animal Victims
+
+-
+A poke in the arm, ribs or chest
+
+-
+Spitting at someone
+
+-
+Flicking water in someone’s face
+
+-
+Blocking driveway with a boulder or car and saying “you’re not leaving here until you pay for the damage”
+
+-
+Swatting at someone’s phone to stop them from recording
+
+-
+Child on child violence (e.g. two 12 year olds get in a fist fight at a listing)
+
+Applies to adult and animal Victims
+
+Some injuries that qualify as Moderate for adults will be considered Severe for a Child. Examples include:
+
+-
+A hard flick on the ear or forehead
+
+- A firm grab on the arm
+
+- A sharp pinch
+
+- A shove
+
+-
+Snapping a rubber band against someone's skin
+
+-
+Pulling someone’s hair
+
+-
+Scratch that draws blood
+
+| Minor | No physical contact, but behavior creates fear of harm (Physical Acts of Intimidation) |
+
+- Aggressive physical behavior (i.e. posturing or gesturing) without making contact or using threatening language
+
+- Invading personal space in a way that would reasonably cause fear
+
+|
+
+- Standing over someone while they're seated, leaning in close
+
+- Pointing or jabbing a finger close to someone’s face
+
+- Clenching fists in a threatening manner
+
+- Slamming hands down on a table or desk
+
+- Pacing aggressively
+
+- Standing in an exit or blocking it with their body
+
+- Following someone too closely
+
+- Closely talking loudly in someone’s face
+
+- Staring down someone in close proximity
+
+- Cornering someone in a room
+
+- Puffing out their chest
+
+
+
+=====
+
+
+
+Moderate injuries and medical reimbursements
+
+Reasons to transfer
+
+-
+Moderate injuries
+
+-
+Medical reimbursement requests
+
+-
+Community Crisis Management (CCM) requests to handle the injury and property reimbursement simultaneously
+
+How to transfer
+
+-
+Check if a Host liability insurance (HLI) or Experiences & Services liability insurance (ELI) claim exists for the reservation
+
+-
+If no HLI or ELI claim exists:
+
+-
+Provide the Insurance intake form and ask the user to complete it
+
+-
+After the form is completed, Claims will contact the user directly
+
+-
+Refer to the Transfers to Claims article > Safety tab for more details
+
+-
+Safety will continue with case actions and final enforcement
+
+Host property damage and cleaning reimbursements
+
+Reasons to transfer
+
+-
+Host property damage
+
+-
+Cleaning costs reimbursement requests
+
+How to transfer
+
+-
+Continue the Safety case actions and complete final enforcement
+
+-
+If needed, return to Apply temporary restrictions to continue your investigation
+
+-
+Create a new case and apply the Problems with guests > Reporting an injury or property damage > Host damage protection requests for homes contact reason
+
+-
+Refer to the Transfers to Claims article > Safety tab and apply the correct transfer macro
+
+Guest stolen or damaged property
+
+Reasons to transfer
+
+-
+Guest stolen or damaged property
+
+How to transfer
+
+-
+Continue the Safety case actions and complete final enforcement
+
+-
+If needed, return to Apply temporary restrictions to continue your investigation
+
+-
+Create a new case
+
+-
+Select the appropriate contact reason
+
+-
+Apply macro:
+
+-
+Set group: Claims
+
+-
+Who: Host or Guest
+
+-
+Reservation code: Add a relevant reservation code
+
+-
+Add notes and complete the transfer
+
+The transfer will be blocked if a reservation code is not added.
+
+
+
+=====
+
+
+
+| If the report is… | Use this article? | Use instead
+
+|
+Physical contact, or Attempted physical contact against a Person or animal, with or without a Weapon
+
+Includes: A Person using an animal as a Weapon (ex: telling the animal to attack)
+| Yes | —
+
+| Physical intimidation (ex: blocking exits with your body) | Yes | —
+
+| Physical violence at a disruptive gathering | Yes (see next column for additional actions) | Also use Community disturbance
+
+| Physical violence and another policy violation | Yes, if this policy directs the most severe outcome | —
+
+| Drugging of an adult or animal | Yes | —
+
+|
+Kidnapping of an adult
+
+or
+
+Kidnapping of a Child or vulnerable adult by someone other than a Caregiver
+| Yes | —
+
+| Kidnapping of a Child or vulnerable adult by a Caregiver | No | Neglect and endangerment
+
+| Neglect or endangerment without physical violence | No | Neglect and endangermentNeglect and endangerment
+
+| Harm, neglect, or unsafe conditions involving an animal, not involving physical or Attempted physical contact by a person | No | Neglect and endangerment
+
+| Threats, with or without a Weapon, with no accompanying Attempt at physical violence (ex: holstered Weapon, holding but not swinging a Weapon) | No | Harassment and threatsHarassment and threats
+
+| Weapon discharged but not aimed at someone or at a listing (e.g. shooting a gun into the air as part of a celebration; shooting cans in a backyard) | No | Community disturbanceCommunity disturbance
+
+| Undisclosed or unsecured firearm or projectile present but not used, fired, or pointed at a Person | No | Weapons and Dangerous Objects
+
+| Threats or violence between Intimate Partners | No | Intimate partner violence
+
+| Violence connected to sexual assault or misconduct | No | Sexual assault and misconductSexual assault and misconduct
+
+| Animal harms a Person or animal | No | AnimalsAnimals
+
+| Terrorism-related acts | No | Dangerous Organizations - Escalate to UKO
+
+
+
+=====
+
+
+
+Use this section to understand why the user is appealing and whether it’s eligible under this workflow.
+
+Check for duplicate or prior appeals
+
+-
+Check for another open appeals case for the same user/enforcement
+
+-
+If a duplicate appeals case is open, follow: Nova Case handbook > Case Handling tab > Case ownership and duplicate cases
+
+-
+If a duplicate case is not open:
+
+-
+Continue to the next step
+
+-
+Check for a previous unsuccessful appeals case for the same enforcement
+
+-
+A prior appeal that reached a final decision is considered unsuccessful
+
+-
+If such a case exists:
+
+-
+Review the repeat appeal for:
+
+-
+New information
+
+-
+Change in circumstances
+
+-
+Recent Airbnb policy revamp
+
+-
+If the user meets criteria to qualify for an appeal, assess under the latest policy version
+
+-
+If the user does not meet the criteria to qualify for an appeal and the final decision remains unchanged:
+
+-
+Include the appeals mapping and information reviewed in the notes
+
+-
+Apply macro:
+
+-
+Solve the case
+
+-
+If no previous unsuccessful appeal exists:
+
+-
+Review the current appeal for:
+
+-
+Inaccurate policy enforcement
+
+-
+Corrected information
+
+-
+Qualifying circumstances
+
+Check for an open Safety case
+
+-
+If a safety case is open and the user is asking for investigation updates:
+
+-
+Add a note to the ongoing Safety case:“User asking for updates about an open case, [APPEALS CASE ID]. Additional details shared by the user on the appeals case: [summary].”
+
+-
+Attach any files or evidence from the appeals case to the Safety case
+
+-
+Close your appeals case as duplicate
+
+-
+If a safety case is open and the final decision is already made, or no safety case is open:
+
+-
+Continue reviewing the appeal per this workflow
+
+Check for suspended under investigation flags
+
+-
+If there is a suspended under investigation flag:
+
+-
+If there is both a primary suspension and a suspended under investigation flag for the same incident:
+
+-
+Redact the suspended-under-investigation flag
+
+-
+Continue reviewing the primary removal appeal
+
+-
+If there is a Tier 4 suspended under investigation flag for a different incident:
+
+-
+Proceed to Multiple tier 4 suspensions
+
+-
+If there is only a suspended under investigation flag:
+
+-
+Treat it as a primary removal and proceed with the appeals flow
+
+
+
+=====
+
+
+
+|
+Scenario
+|
+What you review / next steps
+
+| User is re-appealing (same enforcement)
+|
+Check for:
+
+-
+New information
+
+-
+Change in circumstances
+
+-
+Recent policy revamp
+
+Always use the latest policy version for appeals.
+
+If none apply, go to the Case resolution section and follow the Appeals criteria not met steps.
+
+| Ineligible appeal |
+The suspension reason is not Safety Primary T4 or Non-discrimination.
+
+Route to the correct team.
+
+| Eligible for appeal – primary T4 only |
+Review the removal under all three appeal criteria:
+
+-
+Inaccurate policy enforcement
+
+-
+Corrected information
+
+- Qualifying circumstances
+
+| Eligible for appeal – secondary suspension only | Review connections using the Connected Accounts with Circumvention risk workflow.
+
+| Multiple eligible primary T4 suspensions |
+Review all removals under all three appeal criteria:
+
+-
+Inaccurate policy enforcement
+
+-
+Corrected information
+
+- Qualifying circumstances
+
+Approve the appeal only if all eligible suspensions are cleared; otherwise, deny.
+
+| Eligible for appeal – primary T4 and secondary suspension |
+Review primary removal under all three appeal criteria:
+
+-
+Inaccurate policy enforcement
+
+-
+Corrected information
+
+- Qualifying circumstances
+
+If any criteria are met, review the secondary suspension via Connected Accounts with Circumvention risk workflow.
+
+| T4 suspension and Tier 1, 2, 3, or X |
+Investigate eligible T4 first.
+
+If reversed, escalate other tiers to the correct teams.
+
+Approve only if all suspensions are reversed; otherwise deny.
+
+
+
+=====
+
+
+
+|
+Violation severity
+|
+Enforcement if SOP met
+
+|
+Severe
+
+Physical contact or aggravated Attempt that causes or reasonably could cause Substantial Physical Pain
+| Account removal
+
+|
+Moderate
+
+Physical contact or Attempt that causes or reasonably could cause Minimal Physical Harm
+|
+1st time: Final warning
+
+2nd time: Account removal
+
+If a Child is involved: Proceed to Consult Community and Product Policy (CPP)
+
+|
+Minor
+
+Physical Acts of Intimidation; no physical contact, but behavior creates reasonable fear of harm
+|
+1st time: Warn and educate
+
+2nd time: Final warning
+
+3rd time: Account removal
+
+If a Child is involved: Proceed to Consult Community and Product Policy (CPP)
+
+|
+No violation
+
+Self-Defense, Incidental Reactive Physical Contact, Minor Child discipline, or SOP not met
+| No enforcement action, proceed to No violation
+
+
+
+=====
+
+
+Reasons to consult
+
+-
+Attempted physical violence (not aggravated)
+
+-
+An Attempt to make physical contact that could cause Substantial Physical Pain is reported and does not meet the aggravated attempt criteria
+
+-
+If the Attempt involves the aggravated criteria below, do not escalate and continue handling as a Severe violation within this workflow:
+
+-
+Use of a Weapon
+
+- Holding but not using a weapon while attempting physical violence doesn’t qualify as Aggravated
+
+-
+More than one Attempt
+
+-
+Not in response to violence or Attempted violence (i.e., no Self-Defense)
+
+-
+Targets a vulnerable individual (i.e., Child, pregnant person, elderly person, disabled person)
+
+-
+Committed by a group against an individual
+
+-
+Cases involving children
+
+-
+Any violation involving a Child that does not result in account removal.
+
+-
+Spanking a Child
+
+-
+Reports of a parent or Caregiver spanking a Child
+
+-
+Account removals involving Pro Hosts
+
+-
+If the enforcement decision maps to account removal
+
+-
+Reports that mention a user’s personal characteristics
+
+-
+Including race, nationality, religion, or sexual orientation
+
+-
+Examples:
+
+-
+“He was following me around the room closely and had a strong foreign accent and I just felt really scared”
+
+-
+“She was clearly gay and so I told her I wasn’t interested in her, and then she got really aggressive and shoved me hard”
+
+-
+Child-on-Child violence resulting in host account removal
+
+-
+If a host will be removed (i.e., a second moderate violation) due to an incident involving multiple children
+
+-
+Example: The 10 year old Child of a host gets in a physical fight with the 8 year old Child of the guest, resulting in scratches and bruises for both
+
+How to consult
+
+Before consulting:
+
+- Consult with a team lead or team coordinator
+
+-
+Confirm restrictions are in place on the accused’s account, such as:
+
+- CBA flag
+
+-
+Tier 4: Under Investigation
+
+-
+Blocked from making reservations (BFMR)
+
+- Complete contact attempts to the reporter and the accused
+
+Consulting process:
+
+-
+Follow the Consulting the Community and Product Policy team article
+
+-
+Paste the consultation results and recommendation into case notes
+
+-
+Include a screenshot of your consultation or question
+
+-
+Resolve the case based on CPP’s recommendation
+
+
+
+=====
+
+
+Use this section to confirm when a behavior does not violate policy.
+
+| Scenario | What to assess based on available information | Examples | Notes
+
+| Self-Defense |
+
+- User has a reasonable belief of immediate danger to themselves or another
+
+- Force used to prevent harm is proportional to the threat
+
+- Force is necessary to prevent the harm
+
+|
+
+- Pushing someone away after being grabbed by the collar
+
+- Responding to a shove with a shove to create distance
+
+- Using a firm shove to create distance from someone who has raised a fist and is within striking range
+
+- Tripping an attacker to give yourself/others time to run
+
+- Restraining another Person when they are actively trying to punch someone
+
+- Person A is on one side of a lawn with a stun gun, which can be used at long range. Person B is on the opposite side of the lawn and throws a rock at Person A instead of running away.
+
+- Kicking at attacker’s legs to stop them from advancing
+
+| If Self-Defense cannot be established, assess each Person’s actions independently under Severe, Moderate, or Minor violations.
+
+| Incidental and Reactive Physical Contact |
+
+- Light contact that happens in only the following three scenarios:
+
+- While trying to take back one’s own property (ex: phone);
+
+- While pushing past someone blocking one’s path; or
+
+- As an immediate reaction to a privacy violation (ex: pushing someone out as they attempt to enter the room)
+
+|
+
+- Pushing past a Person who is blocking access to their belongings
+
+- Swiping at someone's hand and making contact after their wallet is taken
+
+- Reaching for their phone while someone holds it up to read their messages and knocking the Person’s wrist
+
+- Pulling at a bag that someone has grabbed, causing the Person to stumble
+
+- Scooting past someone in a narrow space and brushing against them
+
+- Pushing someone out of a bedroom as they attempt to enter without permission
+
+|
+The accused claiming that physical violence is “accidental” is not sufficient to map to Incidental and Reactive Physical Contact.
+
+For example, angrily slamming a desk and “accidentally” causing a heavy object to fly off and hit someone in the head does not qualify. That conduct would be considered a Severe violation since it does not meet the rest of the criteria for Incidental and Reactive Physical Contact.
+
+| Minor Child discipline |
+
+- Any physical contact involved is minimal and doesn’t cause injury
+
+- It falls within generally accepted caregiving norms
+
+|
+
+- Grabbing a Child's arm to keep them from touching something
+
+- A Caregiver giving a Child a time out
+
+- Holding a Child's hands to stop them from hitting or throwing
+
+- Firmly but gently holding a Child's shoulders to make direct eye contact during discussion of bad behavior
+
+| —
+
+
+
+=====
+
+
+
+| Change log | Published date
+
+| PN-4177: Removed China-only handling restriction > Safety tab| Srishti | Nov 18, 2026
+
+| TU-19226: Tune up: Set default Translation/Publishing values | Srishti | Oct 29, 2026
+
+| Added contact reason to article and Safety tab sections | Quilla | Sep 21, 2026
+
+| TU-16929: Updated transfer headings to align with style guide > All teams tab | Srishti | Aug 31, 2026
+
+| Fixed typo, "ttempt" to "attempt" | Aug 6, 2026
+
+| PN-3129: Pushback changes | Srishti | Jul 10, 2026
+
+| PN-3129: Updated Case handling pend guidelines| Srishti  | Jul 2, 2026
+
+| KM-44143: Updated "Add note" > Final determination table > Appeals tab |Srishti | Jun 8, 2026
+
+| KM-44143: Updated 'Add note: User appealed intimate partner violence - decision reversed' > Final determination > Appeals tab |Srishti | May 21, 2026
+
+| PN-3352: Deprecated Post Survey section > Safety tab | Srishti | May 20, 2026
+
+| Safetyhub deprecation| Archived Urgent tab| Janki | Apr 16, 2026
+
+| OCM-8492: Post launch feedback of pend guidelines > Safety tab| Srishti | Feb 11, 2026
+
+| KM-44188| Urgent tab> How it works—receiving inbound calls and messages> Updated 2nd callout point no 2 and deleted the 2nd point from the workflow section| Srishti | Jan 28, 2026
+
+| OCM-8492 | Safety tab > Pend guidelines updated | Snedden Buthello | Dec 18, 2025
+
+| OCM-8417 | Safety & GI tabs |Added the "When to Transfer to Trust" section and the "Content Policy" definition, respectively. | Pardeep Malik  | Dec 11, 2025
+
+| KM-36843: Added a “Note” Under Safety tab > Final actions section > Note: If the user continues to pushback and you need to apply a final decision | Joyson | Dec 3, 2025
+
+| OCM-7042: Implementation of revised Connected Accounts and Circumvention policy|Janki | Nov 19, 2025
+
+| TS consults safety revamp: Removal of TS approval for tailored pushback macro|Janki | Nov 11, 2025
+
+| OCM-6601 | Urgent tab > Receiving an urgent call: Greet and state your role section | Updated references to Transfers (General) since it was archived | Sarah Miller | Nov 3, 2025
+
+| KM-43213: Removed third attempt for accused under the communication section|Janki | Oct 21, 2025
+
+| KM-43213: Removed safety SLA instructions while contacting the accused| Janki | Oct 9, 2025
+
+| Safety TTR reduction by reducing contact time form 72 to 48 hours|Janki | Oct 8, 2025
+
+| KM-42792:| Account removal section > Accused > changed instructions for rebooking assistance for partners and internal | Snedden Buthello | Sep 29, 2025
+
+| OCM-8332 | Safety tab > Case management guidelines | Updated directions for canceled/deactivated/suspended accounts | Prateek Goyal | Sep 26, 2025
+
+| KM-42766 | Safety tab > Initial actions section | Added note for Connected accounts | Prateek Goyal | Sep 22, 2025
+
+| OCM-8340 | Safety tab > Replaced instances of CBA with Cancel as TSP | Prateek Goyal | Sep 17, 2025
+
+| KM-42729 | Safety tab > Communication table | embedded no information available macro | Prateek Goyal | Sep 8, 2025
+
+| KM-41444 - Updated note safety tab | Communicate and investigate section | callouts 1st point  | Sep 4, 2025
+
+
+
+=====
+
+
+
+-
+Identify connected accounts
+
+-
+More than one scenario may apply
+
+-
+Cancel reservations
+
+-
+More than one scenario may apply
+
+-
+Permanently suspend the account
+
+-
+Remove any CBA flag on listing or BFMR flag on the account
+
+-
+Apply suspension: Tier 4: Physical Assault
+
+-
+Reactive/proactive: Reactive
+
+-
+Case/queued review (QR): Case
+
+-
+ID for case/queued review: Insert the case number
+
+-
+Add note: "Report of physical violence. [Add short description of the incident and number of occurrences]. Ref case#: [case number]"
+
+-
+Select Add decision to complete the suspension
+
+-
+Notify the accused of account removal
+
+-
+Inform the accused of account actions and consequences, such as canceled reservations
+
+-
+Apply macro:
+
+-
+If messaging was used, send a follow up message to let the accused know the email contains further actions:
+
+-
+Apply macro:
+
+-
+Close the message thread after notification
+
+- Proceed to Close with the reporter
+
+
+
+=====
+
+
+
+-
+Review all reasonably available evidence
+
+-
+Review statements from the victim, reporter (if not the victim), accused, and witnesses
+
+-
+Review supporting documentation (ex: photos, audio, video, messages, reviews, law enforcement reports)
+
+-
+Assess credibility
+
+-
+Evaluate the consistency and credibility of the statements provided
+
+-
+Check if what third party witnesses saw supports or conflicts with the report
+
+-
+Consider each user’s behavior history (ex: prior similar violations, history of false reports)
+
+-
+If you suspect a false report:
+
+-
+Refer to the Resource Abuse article
+
+- Weigh all evidence together
+
+-
+Example of weighing evidence:
+
+-
+The reporter provides a firsthand account (weighs in favor of SOP met), but
+
+-
+A witness contradicts the account, and
+
+-
+The reporter changed their story once.
+
+-
+Outcome: When weighing all three factors, it is not more likely than not that the violation occurred and the standard of proof would not be met.
+
+-
+Make a determination
+
+-
+Is it more likely than not the violation occurred?
+
+-
+Yes: Standard of proof met, proceed to Determine the enforcement
+
+- No: Standard of proof not met, proceed to No violation
+
+
+
+=====
+
+
+
+-
+Check if the suspension reason is safety-related and in scope
+
+-
+Violations not covered by safety appeals should be routed to the correct team
+
+-
+Consult your supervisor on how to transfer a case if the information is not available in the applicable contact reason
+
+-
+Safety Primary Tier 4 suspension reasons eligible for appeals under this workflow:
+
+-
+Sexual misconduct
+
+-
+Security cameras and recording devices
+
+-
+Violent threats
+
+-
+Physical violence (Physical assault)
+
+-
+Intimate partner violence (Domestic violence)
+
+-
+Bullying and harassment
+
+-
+Physical privacy intrusion (Privacy violations)
+
+-
+Sex work
+
+-
+Trafficking or exploitation (Human trafficking or Child exploitation)
+
+-
+Abuse of vulnerable populations
+
+-
+Hosting safety for services and experiences
+
+-
+Listing safety (Unsafe listings)
+
+-
+Resource abuse
+
+-
+Drugs
+
+-
+Weapon and dangerous objects
+
+-
+Dangerous animals
+
+-
+Community disturbance (Parties and events)
+
+-
+Tier X - Discrimination
+
+-
+If the suspension reason is on this list:
+
+-
+Proceed to The appeals process
+
+-
+If the suspension reason is not on this list:
+
+-
+The appeal is ineligible under this workflow
+
+- Proceed to Ineligible appeals
+
+
+
+=====
+
+
+
+-
+If the user is only secondary suspended:
+
+-
+Review connections to the primary suspended user using the Connected Accounts with Circumvention risk workflow.
+
+-
+If the appealing user does not qualify for removal per the above workflow:
+
+-
+Remove the secondary suspension.
+
+-
+Proceed to The appeals process and follow the Qualifying circumstances steps.
+
+-
+If the appealing user does qualify for removal:
+
+-
+Proceed to Case resolution and follow the Appeals criteria not met steps.
+
+-
+Do not send the account removal macro from the Connected Accounts workflow.
+
+-
+For multiple secondary suspensions:
+
+-
+Review each one; if any should be upheld, the appeal criteria is not met, and you should deny the appeal.
+
+-
+Proceed to Case resolution and follow the Appeals criteria not met steps.
+
+-
+If the secondary suspension is a duplicate account:
+
+-
+Treat the case as a primary suspension appeal and continue the workflow.
+
+- Follow the Connected Accounts with Circumvention risk if your mapping leads to a duplicate account.
+
+
+
+=====
+
+
+
+After completing enforcement, update the reporter on the outcome and resolve the case.
+
+-
+Resolve refunds, payouts, and reimbursements:
+
+-
+Process applicable refunds or payouts:
+
+-
+Refer to the Safety refund and payout guidelines for reservations article
+
+-
+If the reporter is a host and is requesting reimbursement for:
+
+-
+Property damage, loss, or additional cleaning:
+
+-
+Refer to the Transfers > Claims section
+
+-
+A lock change (not related to damage):
+
+-
+Refer to the Safety/Claims - Reimbursements for hosts article
+
+-
+Follow up with the reporter:
+
+-
+Apply the correct macro to notify the reporter of the outcome:
+
+-
+If no violation was found:
+
+-
+Apply Note flag with the note: "[Note] Reviewed per the Physical Violence policy, no enforcement actions taken. Ref case#: [case_number]. Listing ID: [Listing_ ID].”
+
+-
+If a violation was found:
+
+-
+Solve the case
+
+
+
+=====
+
+
+
+-
+If the appeal form is blank:
+
+-
+Apply macro:
+
+-
+If there is no reply:
+
+-
+After 72 hours:
+
+-
+Apply macro:
+
+-
+After 24 more hours (total ~96 hours):
+
+-
+Apply macro:
+
+-
+Document the initial appeals mapping in case notes
+
+-
+Solve the case
+
+-
+If the user is unsure what deactivation means or they are unaware they have been deactivated:
+
+-
+For secondary ghosting only:
+
+-
+Apply macro:
+
+-
+If the user responds confused or frustrated about being removed, the appeals process can begin
+
+-
+If no response within 72 hours:
+
+-
+Document initial appeals mapping in the notes
+
+-
+Solve the case
+
+-
+For primary ghosting (or primary and secondary ghosting):
+
+-
+Apply macro:
+
+-
+If the user responds confused or frustrated about the decision to remove them, the appeals process can begin
+
+-
+If no response within 72 hours:
+
+-
+Document initial appeals mapping in the notes
+
+-
+Solve the case
+
+
+
+=====
+
+
+
+Reasons to transfer
+
+-
+The user has a note on the violation or clear instructions, such as:
+
+-
+Escalate the matter to UKO, or
+
+-
+Do not engage with the user. Escalate the matter to Trust
+
+-
+Appeals criteria is met and proactive signals were a part of the original removal
+
+-
+Example: [BFMR with a Trust related note, Red light review denied, background check or any other review denied on the Trust tab], User knowledge operations (UKO) must confirm this determination
+
+How to transfer
+
+-
+Transfer the appeal to UKO by creating a Jira case and note it is an appeal
+
+-
+UKO will review to for any signs the user is still engaging in the activities that led to the ban
+
+-
+UKO will update the case notes with a decision within 8 hours
+
+-
+Set the case as pending per the Nova Case handbook article > Set case to pending section while UKO reviews
+
+-
+Proceed to Case resolution > Final Determination and take the action based on the UKO investigation
+
+If the user meets the appeals criteria, the appeal is assessed under the most current policy, even if it changed after the user was removed.
+
+
+
+=====
+
+
+
+-
+Notify the accused that the review is complete:
+
+-
+Apply macro:
+
+-
+Apply the Note flag with note:
+
+-
+If the accused has an Airbnb account, add:
+
+-
+"[Note] Reviewed per the Physical Violence Policy, no enforcement actions taken. Ref case#: [case number]. Listing ID: [Listing_ID]”
+
+-
+If the accused is a third-party or unknown user, add to the guest and host accounts:
+
+-
+"[Note] Person involved in Safety sensitive case related to case: __INSERT_CASE_LINK__”
+
+-
+Remove any account or listing restrictions applied during the investigation, including those on duplicate accounts
+
+-
+Confirm if the user tried to bypass the restrictions
+
+-
+Refer to the Connected Accounts with Circumvention risk article
+
+- Proceed to Close with the reporter
+
+
+
+=====
+
+
+
+|
+Appeals categorization
+|
+Appeals criteria met
+
+| Inaccurate policy enforcement |
+
+- Apply macro:
+
+- Add note: “User appealed physical violence  removal – decision reversed – INSERT CASE NUMBER”
+
+- Redact the suspension and Blocked From Making Reservations (BFMR) from the user's profile
+
+If the appeals criteria are met, but a less severe violation is determined, proceed to Appeals criteria met - less severe violation.
+
+| Corrected information |
+
+- Apply macro:
+
+- Add note: “User appealed physical violence removal – decision reversed – INSERT CASE NUMBER”
+
+- Redact the suspension and BFMR from the user's profile
+
+If the appeals criteria are met, but a less severe violation is determined, proceed to Appeals criteria met - less severe violation.
+
+| Qualifying circumstances |
+
+- Apply macro:
+
+- Add note: “User appealed physical violence removal – decision reversed – INSERT CASE NUMBER”
+
+- Redact the suspension and BFMR from the user's profile
+
+If the appeals criteria are met, but a less severe violation is determined, proceed to Appeals criteria met - less severe violation.
+
+
+
+=====
+
+
+
+Use this when you’ve reviewed the original enforcement and appeal content and still need more detail before applying appeals criteria.
+
+-
+Apply macro:
+
+-
+If there is no reply:
+
+-
+After 72 hours:
+
+-
+Apply macro:
+
+-
+After 24 more hours:
+
+-
+Apply macro:
+
+-
+Document initial appeals mapping in the notes.
+
+-
+Solve the case.
+
+-
+Once additional information is received:
+
+-
+The SLA for a final decision is 72 hours from receipt.
+
+-
+Apply macro:
+
+-
+If the 72-hour SLA will not be met:
+
+-
+Decide how much extra time is needed.
+
+-
+Inform the user of the new timeline.
+
+-
+Apply macro:
+
+-
+If the user asks for a status update and you still need more time:
+
+- Apply macro:
+
+
+
+=====
+
+
+
+Reasons to transfer
+
+-
+There is a pushback from the user about their data rights
+
+-
+The request involves taxes
+
+How to transfer
+
+For pushback about their data rights:
+
+-
+Choose the correct contact reason:
+
+-
+Accessing or downloading your personal data for issues related to accessing, porting, or modifying personal data
+
+-
+Deleting your personal data from Airbnb for issues related to deleting personal data or a user’s account
+
+-
+Reporting a data privacy violation for data privacy violations
+
+-
+Apply macro:
+
+-
+Set group: Rr General Tier1
+
+-
+Use the transfer guide to select the user’s region (per the country of residence listed in their Airbnb profile)
+
+-
+The guide will suggest the correct Rr Data group based
+
+For tax-related requests:
+
+-
+Select contact reason: Collecting local taxes
+
+-
+Apply macro:
+
+-
+Set group: Rr General Tier1
+
+-
+Add notes and complete the transfer steps
+
+
+
+=====
+
+
+Who to contact
+
+-
+If the reporter is not the Victim:
+
+-
+Start with the reporter before contacting the Victim
+
+-
+If the Victim has an Airbnb account, contact them directly using the reporter contact attempt steps below
+
+-
+If the Victim does not have an Airbnb account and additional details are required from them for the investigation, ask if the Victim wants to speak with Airbnb
+
+-
+If they do, ask if the reporter can share the Victim’s contact information with us
+
+-
+If the reporter shares the Victim’s contact information, contact the Victim
+
+- If the reporter doesn’t share the Victim’s contact information, continue to investigate with the evidence that you have
+
+- If you don’t have enough evidence to identify a potential policy violation, solve the case
+
+- If the reporter identifies other affected parties (ex: additional guests, non-booking guests, third parties) with Airbnb accounts, contact them as needed to investigate and support them
+
+- Follow the contact attempt guidance and use the associated macros below for the reporter, the victim, and any additional affected parties
+
+- After completing the contact attempts, proceed to Contact the accused
+
+
+
+=====
+
+
+
+|
+Report includes
+|
+Action
+
+| A Severe Injury or death of a user, co-traveler, or third-party | Transfer to Internal Tier 3 Safety as urgent
+
+| A legitimate Legal or media threat or contact is present and a Stakeholder notification is required | Transfer to Internal Tier 3 Safety as urgent
+
+| Terrorism-related acts | Transfer to Internal Tier 3 Safety as urgent
+
+| An account or listing suspension appeal, including when cure and confirm steps were not completed | Proceed to the Appeal account suspension workflow > When to transfer to Safety Appeals section
+
+
+
+=====
+
+
+
+-
+Educate the accused and issue a warning:
+
+-
+Apply macro:
+
+-
+Apply the Strike flag with note: “Educate and warning issued for Physical Violence policy violation. [Insert_violation_category_and_evidence_type_and_number_of_occurrences]. Ref case#: [Case_number]. Listing ID: [Listing_ID]”
+
+-
+Remove any account or listing restrictions applied during the investigation, including those on duplicate accounts
+
+-
+Confirm if the user tried to bypass the restrictions
+
+-
+Refer to the Connected Accounts with Circumvention riskConnected Accounts with Circumvention risk article
+
+- Proceed to Close with the reporter
+
+
+
+=====
+
+
+
+Reasons to transfer
+
+-
+A potential Content Policy Violation
+
+-
+A user or third party request to remove user-generated content (e.g., messages, listing photos) that may violate the Content Policy
+
+How to transfer
+
+-
+Create a new case for Trust
+
+-
+Apply contact reason:
+
+-
+Terrorism-related acts: (Internal use) Trust > UKO > Dangerous organization affiliation
+
+-
+Content Policy violations: Reporting prohibited content
+
+-
+Apply macro:
+
+-
+Add notes
+
+-
+Set group: Trust
+
+-
+Complete the transfer
+
+-
+If needed, return to Apply temporary restrictions to continue your investigation of the physical violence report
+
+
+
+=====
+
+
+
+The enforcement outcome is incorrect because the policy was applied incorrectly, the evidence was not properly evaluated, or the policy has changed.
+
+To be eligible under this category, at least one of the following must be true:
+
+-
+Additional information or documentation is provided that shows the original enforcement decision was incorrect
+
+-
+Example: New video evidence shows no physical contact occurred, contradicting the original finding of a physical violation violation
+
+-
+The issue type and applicable policy were incorrectly identified, and the policy was applied in error
+
+-
+Example: The case was handled as a physical violence violation, but the behavior was more closely aligned to a violent threat violation
+
+-
+The violation categorization was incorrectly applied, resulting in an enforcement action more severe than for the accurate category
+
+-
+Example: The case was categorized as a Severe physical violence violation when it more accurately met the definition for a Moderate physical violence violation
+
+-
+The enforcement mapping was incorrect, resulting in a more severe enforcement than appropriate
+
+-
+Example: The violation was correctly identified, but mapped to account removal instead of a final warning per policy guidelines
+
+-
+The type of enforcement action for the same violation has changed due to a policy update, and is now mapped to a less severe action or no action
+
+-
+Example: The violation previously mapped to account removal, but now maps to a warning under updated policy guidance
+
+
+
+=====
+
+
+
+|
+Situation
+|
+Guidance
+
+| Initial outreach | Contact the user according to the SLAs defined in Triaging urgent escalations.
+
+| Language barrier |
+Use the Language interpreter service article.
+
+-
+Let the interpreter know the call may be sensitive in nature and request careful, empathetic translation.
+
+| Case transfer | Refer to the Safety transfers: Hand off and case watch article if a case requires immediate attention at the end of your shift or meets transfer criteria during communication.
+
+| Call procedures | Follow the Inbound and outbound calls (Nova Case) article for call authentication and communication best practices.
+
+
+
+=====
+
+
+
+-
+Educate the accused and issue a final warning:
+
+-
+Apply macro:
+
+-
+Apply the Strike flag with note: “Final warning issued for Physical Violence Policy violation. [Insert_violation_category_and_evidence_type_and_number_of_occurrences]. Ref case#: [Case_number]. Listing ID: [Listing_ID]”
+
+-
+Remove any account or listing restrictions applied during the investigation, including those on duplicate accounts
+
+-
+Confirm if the user tried to bypass the restrictions
+
+-
+Refer to the Connected Accounts with Circumvention risk article
+
+- Proceed to Close with the reporter
+
+
+
+=====
+
+
+
+Action: Suspend the account
+
+-
+Check the reservation status:
+
+-
+No active reservation:
+
+-
+Apply suspension: Tier 4: Under investigation
+
+-
+This allows you to communicate with the user via phone and email
+
+-
+Active reservation:
+
+-
+Apply Blocked from making reservations (BFMR) flag
+
+-
+This allows you to communicate with the user via messaging
+
+-
+Add note:"Tier 4 incident reported. Safety ongoing investigation. Ref: __INSERT_CASE_LINK__"
+
+-
+Use the Connected Accounts with Circumvention risk article to identify duplicate accounts
+
+- Proceed to Cancel active and upcoming reservations
+
+
+
+=====
+
+
+
+Since removal, new or corrected information has become available that would have changed the original outcome (i.e., if it had been available at the time, the decision would have been different).
+
+To be eligible under this category, at least one of the following must be true:
+
+-
+Additional documentation is provided that falls into “proof that violation did not occur” or “additional facts suggest violation did not occur” (per the standard of proof section of the governing policy), where:
+
+-
+It releases the accused from responsibility and/or confirms the absence of a violation
+
+-
+Example: A police report identifies a different individual as the accused
+
+-
+Example: The accused provides a link to the reporter’s social media where they admit to fabricating the report
+
+-
+It confirms a less severe violation or “no violation” categorization
+
+-
+Example: A video is provided showing the accused was acting in Self-Defense
+
+-
+It confirms business-specific contextual factors that affect how the violation is evaluated or enforced
+
+-
+Example: Evidence confirms the incident occurred in a shared space listing where the host is co-located, which triggers a different enforcement pathway than a private listing
+
+-
+Example: Documentation confirms the accused was acting as a co-host, rather than the primary host, which affects how the violation is evaluated and enforced
+
+
+
+=====
+
+
+
+Warm transfer (available 24/7 in English)
+
+-
+Place user on hold and consult Safety
+
+-
+Authenticate and notify the user:“Is it okay if I place you on hold for a few minutes while I consult with my team?”
+
+-
+Start a warm transfer to consult with a Safety Specialist.
+
+-
+Create a case on the user’s profile (if none exists).
+
+-
+Prepare key information for the Safety Specialist:
+
+-
+Confirm you’ve completed account authentication
+
+-
+Case ID
+
+-
+Reservation code
+
+-
+Brief answers to:
+
+-
+What is the issue?
+
+-
+Is the guest/host safe?
+
+-
+Is the reservation ongoing?
+
+-
+After the consult:
+
+-
+Either retrieve the call or complete the transfer to Safety.
+
+-
+If connected with a Safety Specialist:
+
+-
+Assign the case directly to that Safety Specialist.
+
+-
+Complete case notes with:
+
+-
+Call summary
+
+-
+Relevant links
+
+-
+Contact reason
+
+-
+Any updates to the case
+
+Complete an urgent transfer if a warm transfer is not available
+
+Examples:
+
+-
+The user contacted us via messaging
+
+-
+A warm transfer fails
+
+-
+The Person on the phone does not speak English
+
+Urgent transfer flow:
+
+-
+Gather details about the scenario and provide support options.
+
+-
+Inform the user that a specialized team will contact them soon.
+
+-
+Apply macro:
+
+-
+Update the contact reason
+
+-
+Add the relevant reservation code
+
+-
+Set group: Safety Tier1
+
+-
+Add notes and complete the transfer flow
+
+
+
+=====
+
+
+
+Reasons to transfer
+
+- A user is Suspended Tier X: Compliance
+
+How to transfer
+
+-
+Update the notes with the reason for transfer
+
+-
+Set the group: Compliance
+
+-
+Remove non-compliance tags
+
+-
+Examples: T2, T3, T4, or any tags referring to Safety, Regulatory Response, or any other area apart from Compliance
+
+-
+Remove any ‘zephyr’ tags or ‘mass action’ tags
+
+-
+Add case tags: tx_compliance_nr_ghost and tx_compliance
+
+-
+Complete the transfer steps
+
+If you identify any Airbnb transactions that appear suspicious or lack a valid booking reason:
+
+-
+Select the Financial Crimes option in the Compliance Referral Form
+
+-
+Refer to the Transfers to Payments Compliance article as needed
+
+
+
+=====
+
+
+Reporter and accused
+
+-
+Check who reported the issue (ex: guest, host, Pro Host, co-traveler, neighbor, third party)
+
+-
+If law enforcement reported the issue, refer to the Law Enforcement contact article
+
+-
+Identify the individual reported as the accused
+
+Report details
+
+-
+Identify the reported issue (ex: violation type, location, time, current status)
+
+-
+Check any evidence (ex: photos, videos, documents, police report references)
+
+-
+Use Google search and EXIF data to confirm they are real and not taken from the internet
+
+-
+Confirm if the timestamp matches the report details
+
+Account and case history
+
+-
+Review call and case notes
+
+-
+Review messages between the parties as necessary to assess the reported incident
+
+-
+Review Resolution Center case details
+
+-
+Check for prior admin flags or strikes
+
+
+
+=====
+
+
+
+Action: Deactivate the listing
+
+-
+From listing page, go to the Overview tab
+
+-
+Choose Edit
+
+-
+Select Deactivate listing > Yes, deactivate it now
+
+-
+Go to Flags > Admin Flags
+
+-
+Add CBA flag with note: "Tier 4 incident reported. Safety ongoing investigation. Ref. case: __INSERT_CASE_NUMBER__"
+
+-
+Use the Connected Accounts with Circumvention risk article to identify duplicate accounts
+
+- Proceed to Cancel active and upcoming reservations
+
+
+
+=====
+
+
+
+Reasons to transfer
+
+Internal Tier 2 Safety should transfer in the following cases:
+
+-
+Severe Injury or death of a user, co-traveler, or third party
+
+-
+A legitimate legal or media risk is present and a stakeholder notification is required
+
+-
+Refer to the Legal or media threat or contact workflow
+
+- Terrorism-related acts
+
+How to transfer
+
+-
+Refer to the Stakeholder notification criteria within the Stakeholder notification article
+
+-
+Apply macro:
+
+-
+Set group: SAFETY_TIER3_ESC
+
+-
+Add notes and complete the transfer
+
+
+
+=====
+
+
+
+|
+If
+|
+Then
+
+| A reservation is in-progress or begins within 24 hours | Refer to Airbnb-Initiated Cancellations to determine if the reservation should be canceled
+
+| Upcoming reservation(s) begin between 24 hours and 7 days |
+
+- Cancel the reservation(s) as TSP with a full refund
+
+- Select Trust and Safety with rebooking as the cancellation reason per the Nova cancellation reasons article
+
+- For reservations within 48 hours, a rebooking email is sent
+
+- Confirm a rebooking coupon was created
+
+- If not:
+
+- Create a new coupon for the required amount
+
+- Refer to the Expense approvals guidelines article
+
+- Assist the guest with rebooking:
+
+- Refer to the Reservation rebooking for homes article
+
+| Upcoming reservation(s) begin after 7 days |
+
+- Cancel the reservation(s) as TSP with a full refund
+
+- Select Trust and Safety without rebooking as the cancellation reason per the Nova cancellation reasons article
+
+
+
+=====
+
+
+
+Reasons to transfer
+
+-
+An outstanding payout is unresolved
+
+-
+An ongoing investigation is unresolved
+
+-
+Update the ongoing investigation case with any additional info from the Appeals case, and solve the Appeals case
+
+-
+An appeal requires a full Safety investigation because the original investigation was not completed due to one or more users being unresponsive to the original specialist.
+
+-
+A legitimate legal or media threat is made due to the incident report
+
+-
+
+-
+A threat of self-harm or violence is made
+
+-
+Prioritize addressing the immediate safety risk
+
+-
+For further guidance, refer to the Suicide and self-harm article
+
+- The user is currently suspended and is making
+
+How to transfer
+
+Transfer using the Transfers to Safety article.
+
+
+
+=====
+
+
+
+The user shares compelling new information that lowers risk in this specific case and under future policy updates.
+
+Eligibility criteria
+
+To be eligible under this category, at least one of the following must be true:
+
+-
+Insufficient evidence and no pattern of safety violations:
+
+-
+The original report did not include documented proof of a violation, and
+
+-
+The appealing user does not have multiple reports of safety-related violations on their account
+
+-
+Exception: Prior violations may be allowed if those reports also meet the appeals criteria
+
+-
+Resource abuse update:
+
+-
+Since the initial report, the original reporter has received a strike or been permanently removed for resource abuse, and all of the relevant conditions in the Resource Abuse workflow are met
+
+-
+Connected accounts:
+
+-
+The appealing user was removed due to connection to the accused (ex: spouse, roommate), and they now provide documentation confirming they have severed the relationship with the accused
+
+
+
+=====
+
+
+When to contact the accused
+
+Active reservations:
+
+-
+Wait until the reporter has checked out or the service/experience has ended and they confirm they are safe.
+
+Inactive reservations or unresponsive reporter:
+
+-
+After the reservation check-out date or the service/experience has ended.
+
+Privacy boundaries
+
+Do not share:
+
+-
+Reporter or victim’s name or contact information
+
+-
+Reporter or victim’s identifying details
+
+-
+Reporter or victim’s testimony beyond what is necessary to describe the allegation
+
+If the accused asks for the reporter’s identity, explain that we don't share additional information about the reporting party.
+
+
+=====
+
+
+
+|
+If
+|
+Then
+
+| Enough information is available to map to a violation |
+
+- Apply macro:
+
+- Proceed to Contact the accused
+
+| Not enough information is available to map to a violation |
+
+- Apply macro:
+
+- Do not speak with the accused
+
+- Solve the case
+
+| Reporter wants to drop the case |
+
+- Send a follow up message:
+
+- Apply macro:
+
+- Continue investigating
+
+- Do not contact the reporter again
+
+- Delay contacting the accused until after the guest checks out
+
+
+
+=====
+
+
+
+-
+If the appeals case includes sensitive personal information, delete the case per the Deleting tickets or cases article
+
+-
+Always use the latest policy
+
+-
+Appeals must be assessed against the most up-to-date version of the relevant policy
+
+-
+The current policy may be different from the one used at the time of removal
+
+-
+Review what the original specialist did (accused and reporter cases):
+
+-
+Was documentation requested when it should have been?
+
+-
+Was the information and documentation correctly assessed against the Standard of Proof?
+
+-
+Was the correct enforcement policy applied?
+
+-
+Was the violation category correctly identified?
+
+-
+Were aggravating factors assessed appropriately?
+
+-
+Does the appeal fall under the following criteria mentioned in below sections:
+
+-
+Blank appeals form
+
+-
+Additional information needed
+
+
+
+=====
+
+
+A physical violence safety issue occurs when one Person inflicts or Attempts to inflict physical harm on another Person or animal. It also includes using one’s body to instill fear of physical harm.
+
+Purpose
+
+Use this article to:
+
+- Review reported physical violence violations
+
+- Take the correct enforcement action
+
+When to use
+
+Internal Safety Specialists should use this article when receiving reports about:
+
+- Physical contact, or Attempted physical contact against a Person or animal, with or without a Weapon
+
+- Physical intimidation (ex: someone blocks an exit with their body)
+
+- Physical violence at a disruptive gathering (map here first and then to Community disturbance)
+
+Partner Tier 1 Safety should transfer these cases to Internal Safety Tier 2 as urgent.
+
+Refer to the General information tab for the Boundaries of this article.
+
+
+=====
+
+
+
+-
+For inaccurate policy enforcement only:
+
+-
+If a reinstated user is a host seeking compensation for loss of booking income:
+
+-
+A full payout can be given from the date of the first canceled booking up to 14 days later
+
+-
+Apply macro:
+
+-
+There is no compensation for appeals granted under Corrected information or Qualifying circumstances:
+
+-
+Apply macro:  (for communication of result without compensation)
+
+-
+If the user is unhappy with the amount of compensation or with not being compensated:
+
+-
+Apply macro:
+
+-
+Cease further communication with the user about compensation
+
+
+
+=====
+
+
+
+Action: Deactivate the listing
+
+-
+Go to the listing page, choose Edit status
+
+-
+Select Deactivate listing > Yes, deactivate it now
+
+-
+Go to Quality > Admin Flags
+
+-
+Add CBA flag with note: “Safety ongoing investigation. Listing involved in report deactivated. Ref case#: __INSERT_CASE_NUMBER__”
+
+- Proceed to Cancel active and upcoming reservations
+
+
+
+=====
+
+
+
+|
+Accused user type
+|
+Action
+
+| Guest |
+
+- Cancel the reservation(s) as TSP with a full refund
+
+- Select Trust and Safety without rebooking as the cancellation reason per the Nova cancellation reasons article
+
+| Host |
+
+- Cancel their guest’s reservation(s) as TSP with a full refund
+
+- Select Trust and Safety with rebooking as the cancellation reason per the Nova cancellation reasons article
+
+- Reservations within 72 hours get a rebooking email directing them to rebook
+
+- Confirm the rebooking coupon was created:
+
+- If missing:
+
+- Create a new coupon for the required amount
+
+- Refer to the Expense approvals guidelines article
+
+- Assist the impacted guest with rebooking
+
+- Refer to the Reservation rebooking for homes article
+
+
+
+=====
+
+
+Account history
+
+-
+Admin flags, or strikes for both parties
+
+-
+Prior cases involving the parties, including cases filed by either
+
+-
+Account age and past platform usage
+
+-
+Public and private review feedback
+
+Case evidence
+
+-
+Photos, videos, or documents
+
+-
+Use Google search and EXIF data to confirm they are real and not taken from the internet
+
+-
+Confirm if the timestamp matches the report details
+
+-
+Law enforcement report
+
+-
+Message threads between parties
+
+-
+Third-party testimony
+
+
+
+=====
+
+
+
+|
+If
+|
+Then
+
+| The reporter answers |
+
+- After the call, complete all immediate support actions
+
+- Refer to the Reservation rebooking for homes article for rebooking assistance and immediate support actions
+
+- Send a follow up message:
+
+- Apply macro:
+
+-
+Proceed to Contact the accused
+
+| The reporter does not answer |
+
+- Send a follow up message:
+
+- Apply macro:
+
+-
+Set the case to pending per the Safety case handling guidelinesarticle > Safety Internal tab > Pend guidelines section
+
+- Cancel reservations starting within the next 72 hours for Severe violations
+
+
+
+=====
+
+
+
+Use this section to determine the level of physical violence involved.
+
+-
+Identify the kind of physical contact that occurred or was Attempted
+
+-
+Assess the level of harm that was or could have been caused
+
+-
+If the harm was Attempted, determine if it was aggravated or not
+
+-
+Select the highest applicable severity level
+
+- If unsure, go to the General Information tab for term definitions
+
+
+
+=====
+
+
+
+-
+If the account has several Tier 4 suspensions or both “suspended under investigation” and a primary suspension:
+
+-
+If both relate to the same event:
+
+-
+Redact the under investigation flag
+
+-
+Focus on the primary appeal
+
+-
+If they are for different events:
+
+-
+Review each suspension separately using the appeal criteria
+
+-
+If all eligible suspensions are cleared:
+
+-
+Approve the appeal
+
+-
+If any valid suspension remains:
+
+- Deny the appeal and close the case using macro:
+
+
+
+=====
+
+
+
+-
+Review the report details and relevant account context
+
+-
+If a report mentions a user’s personal characteristics (ex: race, nationality, religion, sexual orientation), proceed to Consult Community Product and Policy
+
+-
+When complete or if you identify an emergency in progress or Life Safety incident at any point, proceed to Check for emergencies in progress and Life Safety
+
+
+
+=====
+
+
+
+-
+If, upon review of the appeal, you determine that the violation did occur but should have warranted a less severe enforcement action:
+
+-
+Go to the Safety tab and follow the appropriate steps and macros for the less severe enforcement:
+
+-
+Warn and educate or Final warning
+
+- No violation (accused) or (reporter), as applicable
+
+
+
+=====
+
+
+
+|
+Reservation status or request
+|
+Action
+
+|
+
+- Reservation is in progress or starts within 24 hours, and
+
+- Initial mapping leads to account removal
+
+| Follow the Airbnb-Initiated Cancellations article
+
+|
+
+- Non-violating guest wants to cancel an in-progress reservation, and
+
+- Airbnb-initiated cancellation criteria is not met
+
+|
+
+- Cancel the reservation per the Airbnb-Initiated Cancellations article
+
+- If the guest needs help rebooking:
+
+- Follow the Reservation rebooking for homes workflow
+
+- If the guest requests a refund:
+
+- Let the guest know that a refund decision will depend on the investigation outcome
+
+
+
+=====
+
+
+
+|
+Situation
+|
+Action
+
+| If the issue is an emergency in progress |
+
+- Refer to the Emergency in progress article
+
+- Submit the EIP & Life Safety Notification Form within 60 minutes of case assignment
+
+- Refer to the Stakeholder notification article for next steps on the Life Safety assessment
+
+| If the issue is not an emergency in progress |
+
+- Continue to Transfers and consultations
+
+
+
+=====
+
+
+
+Reasons to transfer
+
+-
+Partner Tier 1 Safety should transfer any physical violence case
+
+How to transfer
+
+-
+Apply macro:
+
+-
+Set group: SAFETY_TIER2_ESC
+
+-
+Add notes
+
+-
+Complete the transfer
+
+For Premium Support cases:
+
+-
+Set group: SAFETY_TIER2
+
+-
+Do not close the case as a duplicate
+
+
+
+=====
+
+
+
+- Use the information gathered so far to:
+
+- Identify what violation category has been reported
+
+-
+
+- Assess any evidence provided in the initial report
+
+-
+
+- Determine whether the reported issue would violate policy:
+
+- If the reported issue would not violate policy:
+
+- Discontinue the investigation
+
+- Determine that no violation occurred
+
+- Proceed to No violation found
+
+- If the reported issue may violate policy:
+
+- Proceed to Apply temporary restrictions
+
+
+
+=====
+
+
+Do not contact or engage the accused if any of the following apply to them:
+
+-
+Account is canceled or deactivated
+
+-
+Contact information is deleted
+
+-
+SENSITIVE - DO NOT CONTACT flag is present in the Nova profile
+
+-
+Account is removed with a primary or secondary suspension and has no active or upcoming reservations
+
+-
+Exception: If the suspension is Tier 4 ("under investigation"), the accused may be contacted.
+
+If the account is later reactivated or the suspension is lifted during the investigation, resume communication with the accused and continue the workflow steps as usual.
+
+
+=====
+
+
+
+|
+If
+|
+Then
+
+| The accused answers |
+
+- After the call, apply macro:
+
+| The accused does not answer |
+
+- Apply macro:
+
+-
+Set the case to pending per the Safety case handling guidelines article > Safety Internal tab > Pend guidelines section
+
+- Cancel reservations starting within the next 72 hours for Severe violations
+
+
+
+=====
+
+
+If report is received via phone call
+
+If you are on a call with the user:
+
+If report is received via email or messaging
+
+
+
+=====
+
+
+
+-
+If the suspension reason is not on the Safety Primary Tier 4 list or Non-discrimination, the appeal is ineligible under this workflow
+
+-
+Route the case to the correct team for review and enforcement:
+
+-
+Example: User removed for overstaying guest:
+
+-
+Search Knowledge Center for the relevant violation
+
+-
+Transfer to the correct team using the proper contact reason and process
+
+-
+Some teams (ex: Trust) may not have Atrium access; transfer via Jira when needed
+
+-
+If escalation requires another form, follow that process
+
+-
+If unsure, ask your supervisor
+
+
+
+=====
+
+
+
+-
+If the account has both Tier 4 and Tier 1, 2, 3, or X suspensions:
+
+-
+Investigate the eligible Tier 4 suspension first
+
+-
+If the Tier 4 removal is upheld, deny the appeal
+
+-
+If the Tier 4 is reversed, escalate the remaining tiers to the appropriate team and keep the case pending
+
+-
+Approve the appeal only if all suspension reasons are reversed
+
+-
+If any valid suspension that is covered by the Appeals team remains, deny the appeal and close with the standard macro
+
+-
+If a valid suspension is not covered by the Appeals team, route the case to the correct team for review and enforcement
+
+
+
+=====
+
+
+Treat the issue as an emergency in progress if either condition below applies:
+
+-
+Imminent threat:
+
+-
+An immediate or imminent threat that could result in death or serious physical harm within the next several hours
+
+-
+This usually requires urgent action by emergency services, such as medical, fire, or law enforcement
+
+-
+Ongoing safety risk:
+
+-
+A Person presents an ongoing risk to someone’s physical safety in connection with using the Airbnb platform, where Airbnb can influence the outcome
+
+
+
+=====
+
+
+
+If the appeals criteria is not met:
+
+-
+Apply macro:
+
+-
+Complete notes with the reason
+
+-
+If the user pushes back, apply macro:
+
+- If the user pushes back a second time, apply macro:  (this states the decision is final and cannot be reversed at this time)
+
+
+
+=====
+
+
+
+If the report involves a services reservation at a homes listing, and the accused is not the homes host:
+
+-
+Contact the homes host before continuing the investigation:
+
+-
+Apply macro:
+
+-
+Respond to requests for investigation details from the host
+
+-
+Apply macro:
+
+
+
+=====
+
+>Resource Abuse article
+
+- Weigh all evidence together
+
+-
+Example of weighing evidence:
+
+-
+The reporter provides a firsthand account (weighs in favor of SOP met), but
+
+-
+A witness contradicts the account, and
+
+-
+The reporter changed their story once.
+
+-
+Outcome: When weighing all three factors, it is not more likely than not that the violation occurred and the standard of proof would not be met.
+
+-
+Make a determination
+
+-
+Is it more likely than not the violation occurred?
+
+-
+Yes: Standard of proof met, proceed to
+
+=====
+
+
+
+-
+Volume tier Specialists will only get the Safety tier 1 group option.
+
+-
+The transfer tool may change the final group based on your answers; follow the tool’s final routing.
+
+-
+When the tool asks, mark case as urgent or non-urgent according to:
+
+-
+Active reservation: Urgent
+
+- Inactive reservation: Non-urgent
+
+
+
+=====
+
+
+
+-
+If the user requests a call:
+
+-
+Reply in the case using macro:
+
+-
+If the user requests a phone call due to accessibility (ex: visually impaired):
+
+-
+Escalate the case to a supervisor for guidance.
+
+-
+If the user mentions any disability:Consult your supervisor before following thePhone support for accessibility requests article.
+
+
+
+=====
+
+
+Reporter
+
+-
+Identify missing details required for the investigation, evidence, information, or credibility gaps
+
+-
+Identify what information is missing to move the investigation forward
+
+-
+Check available rebooking options in case the reporter wants to leave the listing
+
+Accused
+
+-
+Review the report and details gathered from the reporter
+
+-
+Identify what information is missing to move the investigation forward
+
+
+
+=====
+
+
+
+-
+Use the table below to make the final determination.
+
+-
+Once you have made your final decision, select Reject or Redact under the Restrictions tab on the case.
+
+For edge case scenarios or gray areas for any categorization, consult with the Community and Product Policy team.
+
+
+
+=====
+
+
+
+- Account holder is a newsworthy figure:
+
+- For our purposes, all people who yield Google News search results are newsworthy figures
+
+- Threatened or known publication of negative information to media outlets or social media where the claimant represents a credible visibility risk. This includes but is not limited to:
+
+- Significant social media presence (i.e. 10k+ followers)
+
+- Regulatory complaint: Any contact made by a public authority or government agency (i.e. form submission, legal complaint, etc.)
+
+- Confirmed media or legal involvement (i.e. already published in the news or if we receive an attorney’s letter)
+
+- Threatened litigation: the claimant is represented by an attorney who indicates a formal complaint will be filed in relation to the case
+
+
+
+=====
+
+
+
+-
+Open the Transfer tool
+
+-
+Apply macro:
+
+-
+Update the contact reason
+
+-
+Add a relevant reservation code
+
+-
+Set group: Safety Tier1
+
+-
+Add notes and complete the transfer flow
+
+
+
+=====
+
+
+
+If a homes host was notified because the service reservation took place in their listing:
+
+-
+Apply macro:
+
+-
+If the homes host asks for investigation details:
+
+- Apply macro:
+
+
+
+=====
+
+
+Person involved in a listing who is not the account holder.
+
+Includes, but is not limited to:
+
+-
+Assistants
+
+-
+Building managers
+
+-
+Staff or team members
+
+-
+Service providers
+
+-
+Anyone participating in or supporting a listing (home, service, or experience)
+
+
+
+=====
+
+
+Refer to the Communication guidelines in the General Information tab for details on what to do before and during your calls.
+
+
+=====
+
+
+Regional requirements apply when canceling reservations
+
+-
+EU or UK (guest country of residence): Refer to the Guest travel insurance - EU/UK workflow.
+
+- Australia (guest country of residence): Refer to the Stay Protection in Australia workflow.
+
+
+
+=====
+
+
+
+-
+Apply macro:
+
+-
+Update the contact reason
+
+-
+Add a relevant reservation code
+
+-
+Set group: Safety Tier1
+
+-
+Add notes and complete the transfer flow
+
+
+
+=====
+
+
+
+-
+Confirm if the initial mapping is a Severe violation
+
+-
+If yes, select the accused user type below to determine the correct restriction
+
+- If not, do not apply a restriction and proceed to Communication and information gathering
+
+
+
+=====
+
+
+Applying the standard of proof
+
+-
+Determining if the standard of proof has been met is not about finding one piece of direct evidence.
+
+-
+One factor that supports a report does not necessarily mean the standard of proof has been met.
+
+-
+Assess all of the reasonably available information together and determine whether, taken as a whole, is it more likely than not that the violation happened.
+
+
+
+=====
+
+
+
+-
+A user or third party reports that physical violence or Attempts at physical violence happened during a reservation.
+
+- Physical violence includes:
+
+-
+Physical contact, or Attempted physical contact against a Person or animal, with or without a Weapon
+
+-
+Physical intimidation (ex: blocking exits with your body)
+
+-
+Physical violence at a disruptive gathering
+
+
+
+=====
+
+
+
+-
+Only trained Specialists for physical violence appeals should use this workflow
+
+-
+For appeals cases, choose contact reason:
+
+-
+Your account and reviews > Login, verification, and security > Appealing an account suspension or removal
+
+-
+If an appeal comes from SOS, follow this workflow
+
+
+
+=====
+
+
+Pro Host guidelines
+
+If a Pro Host’s policy violation results in account removal:
+
+- Consult Community and Product Policy before taking action.
+
+- If CPP confirms account removal, update the account manager and stakeholders before taking action.
+
+-
+Refer to the Managed and software connected Pro Hosts with a Safety or a Claims case article.
+
+
+
+=====
+
+
+Pro Host guidelines
+
+If you are canceling more than 20 reservations for a Pro Host, update the account manager and stakeholders before taking action.
+
+- Refer to the Managed and software connected Pro Hosts with a Safety or a Claims case article.
+
+
+
+=====
+
+
+Always assess appeals under all three criteria, whether the appeal is new or repeat.
+
+-
+Inaccurate policy enforcement
+
+-
+Corrected information
+
+-
+Qualifying circumstances
+
+You’re answering:
+
+“Does this appeal meet at least one valid basis to change the original enforcement?”
+
+
+=====
+
+
+
+- Use the table below to identify transfers based on the current case details
+
+- If none apply, proceed to Initial violation assessment
+
+
+
+=====
+
+>
+Privacy boundaries
+
+Do not share:
+
+-
+Reporter or victim’s name or contact information
+
+-
+Reporter or victim’s identifying details
+
+-
+Reporter or victim’s testimony beyond what is necessary to describe the allegation
+
+If the accused asks for the reporter’s identity, explain that we don't share additional information about the reporting party.
+
+
+=====
+
+
+If the accused has active or upcoming reservations within the next 72 hours:
+
+- Use the sections below to determine if a cancellation is needed
+
+- Once complete or if none apply, proceed to Communication and information gathering
+
+
+
+=====
+
+
+After completing all contact attempts to the reporter and the accused, proceed to Final violation assessment.
+
+
+=====
+
+
+Partner Tier 1 Safety:
+
+-
+Transfer all cases to the Internal Tier 2 Safety team
+
+-
+For active reservations, transfer as urgent
+
+
+
+=====
+
+
+
+-
+Use the table below to determine the appropriate enforcement action
+
+- Check if Community and Product policy should be consulted before taking any action
+
+
+
+=====
+
+
+Return to the Transfers > Claims section for details.
+
+
+=====
+
+
+
+-
+Cancel the reservation(s) as TSP with a full refund
+
+-
+Choose the Trust and Safety without rebooking cancellation reason per the Nova cancellation reasons article
+
+
+
+=====
+
+
+Refer to Final Decision > Issuing a final decision.
+
+
+=====
+
+
+Apply when both are true:
+
+-
+Reservation starts within 24-72 hours
+
+-
+The initial mapping indicates a Severe violation
+
+
+
+=====
+
+
+Use this section to:
+
+-
+Identify the correct violation category
+
+-
+Check if standard of proof is met
+
+-
+Choose the right enforcement action
+
+
+
+=====
+
+
+Transfers can be identified at different points in the investigation.
+
+-
+Some are clear based on the initial case details.
+
+-
+Others become clear as you gather more information.
+
+
+
+=====
+
+
+
+-
+Refer to the Safety case handling guidelinesarticle > Resolution section for pushback
+
+-
+Solve the case
+
+
+
+=====
+
+
+If the reporter pushes back on the outcome, refer to the Final Decision article > Issuing a final decision section
+
+
+=====
+
+
+Some transfer scenarios are not identified from the initial case details.
+
+Follow any guidance in the workflow that directs you back to this section, and refer to the team sections below to determine the appropriate transfer.
+
+
+=====
+
+>Safety refund and payout guidelines for reservations article
+
+-
+If the reporter is a host and is requesting reimbursement for:
+
+-
+Property damage, loss, or additional cleaning:
+
+-
+Refer to the Transfers >
+
+=====
+
+), the accused may be contacted.
+
+If the account is later reactivated or the suspension is lifted during the investigation, resume communication with the accused and continue the workflow steps as usual.
+
+
+
+=====
+
+>Safety/Claims - Reimbursements for hosts article
+
+-
+Follow up with the reporter:
+
+-
+Apply the correct macro to notify the reporter of the outcome:
+
+-
+If no violation was found:
+
+=====
+
+>Consult Community and Product Policy (CPP)
+
+|
+Minor
+
+Physical Acts of Intimidation; no physical contact, but behavior creates reasonable fear of harm
+|
+1st time:
+
+=====
+
+>Enforcement if SOP met
+
+|
+Severe
+
+Physical contact or aggravated Attempt that causes or reasonably could cause Substantial Physical Pain
+|
+
+=====
+
+>Consult Community and Product Policy (CPP)
+
+|
+No violation
+
+Self-Defense, Incidental Reactive Physical Contact, Minor Child discipline, or SOP not met
+| No enforcement action, proceed to
+
+=====
+
+>Communication guidelines in the General Information tab for details on what to do before and during your calls.
+
+
+
+=====
+
+>Suggestions will show after typing in the search input. Use the up and down arrows to review. Use enter to select. If the selection is a phrase, that phrase will be submitted to search. If the suggestion is a link, the browser will navigate to that page.
+
+
+
+=====
+
+>
+
+- Determine whether the reported issue would violate policy:
+
+- If the reported issue would not violate policy:
+
+- Discontinue the investigation
+
+- Determine that no violation occurred
+
+- Proceed to
+
+=====
+
+
+Use this section once you’ve confirmed:
+
+-
+You are the correct owner,
+
+-
+The case is in scope for safety appeals.
+
+
+
+=====
+
+>Transfer to Internal Tier 3 Safety as urgent
+
+| An account or listing suspension appeal, including when cure and confirm steps were not completed | Proceed to the
+
+=====
+
+>Review the report details and relevant account context
+
+-
+If a report mentions a user’s personal characteristics (ex: race, nationality, religion, sexual orientation), proceed to
+
+=====
+
+[Note] Reviewed per the Physical Violence policy, no enforcement actions taken. Ref case#: [case_number]. Listing ID: [Listing_ ID].”
+
+-
+If a violation was found:
+
+=====
+
+>Account removal
+
+|
+Moderate
+
+Physical contact or Attempt that causes or reasonably could cause Minimal Physical Harm
+
+=====
+
+> workflow > When to transfer to Safety Appeals section
+
+
+
+=====
+
+>Transfer all cases to the Internal Tier 2 Safety team
+
+-
+For active reservations, transfer as urgent
+
+
+
+=====
+
+>Consult Community Product and Policy
+
+-
+When complete or if you identify an emergency in progress or Life Safety incident at any point, proceed to
+
+=====
+
+>Stakeholder notification article for next steps on the Life Safety assessment
+
+| If the issue is not an emergency in progress |
+
+- Continue to
+
+=====
+
+>Determine the enforcement
+
+- No: Standard of proof not met, proceed to
+
+=====
+
+
+Use the table below to understand how different types of information support or do not support the standard of proof.
+
+
+=====
+
+
+Before determining the final outcome:
+

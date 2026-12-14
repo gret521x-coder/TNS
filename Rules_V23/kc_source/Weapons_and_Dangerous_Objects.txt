@@ -1,0 +1,1678 @@
+
+
+- For multiple suspensions, there is a limit of three primary suspensions, if a user has four suspensions or more, their appeal criteria is not met and appeal is automatically denied
+
+- Proceed to the Appeals criteria not met section and follow the steps
+
+- Safety contact reasons which can currently be appealed are:
+
+-
+Neglect and endangerment (Vulnerable populations)
+
+-
+Bullying and harassment
+
+-
+Community disturbance (Parties and events)
+
+-
+Dangerous animals
+
+-
+Drugs
+
+-
+Hosting safety for services and experiences (Experience unsafe hosting)
+
+-
+Intimate partner violence (Domestic violence)
+
+-
+Listing safety (Unsafe listings)
+
+-
+Physical privacy intrusion (Privacy violations)
+
+-
+Physical violence (Physical assault)
+
+-
+Resource abuse
+
+-
+Security cameras and recording devices
+
+-
+Sex work
+
+-
+Sexual misconduct (Sexual assault)
+
+-
+Tier X - Discrimination
+
+-
+Trafficking or exploitation (Human trafficking or Child exploitation)
+
+-
+Violent threats
+
+-
+Weapon and dangerous objects (Weapon(s) reported)
+
+- If there are multiple tier 4 primary suspensions which can be appealed and TBD:
+
+- Review all the suspensions simultaneously for Inaccurate policy enforcement first
+
+- Determine if allI the suspensions should be reversed after this review
+
+- Apply macro:
+
+- If any of the suspensions remain after that review, refer to each of the violations within the one macro
+
+- Apply macro:
+
+- If the user doesn't respond after 72 hours:
+
+- Apply macro:
+
+- If the user doesn't respond after 24 hours:
+
+- Apply macro:
+
+- Document initial appeals mapping in the case notes
+
+- Solve the case
+
+- After completing a review of the Appeals Criteria under Corrected information and Qualifying circumstances, if any of the suspensions remain, communicate the decision to the user
+
+- Apply macro:
+
+- If all suspensions are redacted per Appeals Criteria, communicate reinstatement to the user
+
+- Go to the Final determination, and apply one of the removal reversed macros under one of the categories which the appeal was successful
+
+- For the other suspension appeals where the appeal(s) were successful too, document the appeal criteria which was met in the case notes
+
+- If each removal was investigated by a Safety Specialist AND each decision to remove was communicated to the user:
+
+- Review all the suspensions simultaneously for Inaccurate policy enforcement first
+
+- If the communicated removal still stands after the Inaccurate policy enforcement review, only request information from the user for the suspension of which they are aware. Do not reference other incidents for which they are suspended
+
+- Apply macro:
+
+- If the user doesn't respond after 72 hours:
+
+- Apply macro:
+
+- If the user doesn't respond after 24 hours:
+
+- Apply macro:
+
+- Document initial appeals mapping in the case notes
+
+- Solve the case
+
+- If the communicated removal does not qualify for appeal after all reviews, communicate appeal criteria is not met:
+
+- Apply macro:
+
+- If only one of the removals was investigated by a Safety Specialist and therefore only one removal notice was communicated to the user:
+
+- If the communicated removal does qualify for appeal after a complete review, but the second/third suspensions which were not initially investigated require a full investigation, transfer the case to Safety
+
+- Apply macro:
+
+- Change contact reason to the suspension reason for the issue that was not initially fully investigated by a Safety Specialist
+
+- Set group: Safety Tier1
+
+- Add notes and complete the transfer flow
+
+- If the user does qualify to be removed per the  policy, proceed to the Appeals criteria not met section and follow the steps
+
+- If a user is appealing a primary suspension due to connections with the actual user who was suspended due to weapon(s) reported, review connections to primary suspended user using the  policy
+
+
+
+=====
+
+
+
+- Check if there are any other cases open related to this case:
+
+- Refer to theNova Case handbook > Case Handling tab > Case ownership and duplicate cases section
+
+- If an appeal has already been submitted and the user was unsuccessful in their appeal, the appeal case will have the Final Decision banner beside the case status.
+
+- If information provided qualifies for an appeal, proceed as per normal appeals flow process
+
+- If the final decision to remain unchanged:
+
+- Document appeals mapping and information reviewed within the notes
+
+- Apply macro:
+
+- Solve the case
+
+- Review user’s repeat appeal for a possible new information and/or change in circumstances
+
+- If the user's account was suspended because they failed to complete the Final warning or Cure and Confirm steps required to reactivate their account
+
+- Move to the Safety tab and follow steps of "Final warning" in "Final actions" section
+
+- Check if there is a suspended under investigation flag on the account:
+
+- If there is both a primary suspension and a suspended under investigation for the same incident, redact the suspended under investigation and continue reviewing the appeal of primary removal.
+
+- If there is a tier 4 suspension under investigation which refers to a different incident than the primary flag, proceed to the multiple tier 4 suspension process.
+
+- If there is only a suspended under investigation flag, treat it as a primary removal and proceed with the appeals flow.
+
+- Evaluate the account to see if it is eligible for Appeal under this workflow:
+
+- Safety Primary Tier 4 suspension reasons eligible for Appeal:
+
+-
+Abuse of vulnerable populations (Vulnerable populations)
+
+-
+Bullying and harassment
+
+-
+Community disturbance (Parties and events)
+
+-
+Dangerous animals
+
+-
+Drugs
+
+-
+Hosting safety for services and experiences (Experience unsafe hosting)
+
+-
+Intimate partner violence (Domestic violence)
+
+-
+Listing safety (Unsafe listings)
+
+-
+Physical privacy intrusion (Privacy violations)
+
+-
+Physical violence (Physical assault)
+
+-
+Resource abuse
+
+-
+Security cameras and recording devices
+
+-
+Sex work
+
+-
+Sexual misconduct (Sexual assault)
+
+-
+Tier X - Discrimination
+
+-
+Trafficking or exploitation (Human trafficking or Child exploitation)
+
+-
+Violent threats
+
+-
+Weapon and dangerous objects (Weapon(s) reported)
+
+- If the user is appealing any primary or secondary combination of the above suspension reasons and do not have any other Tier 4 removals or other Tiers of suspensions:
+
+- Proceed to the Order of operations table for order of reviewing primary and secondary suspensions.
+
+- If the user is appealing a primary weapon(s) reported suspension and they have any other ineligible primary tier 4 suspension on their account:
+
+- Appeal criteria is not met and appeal is denied.
+
+- Proceed to the Appeals criteria not met section and follow the steps.
+
+- If the user is appealing a primary weapon(s) reported ghosting and they have a secondary ineligible ghosting Tier 4 on their account
+
+- Review the secondary ghosting under the  policy
+
+- If this secondary ghosting was incorrectly applied, remove secondary ghosting and continue to investigate the eligible Tier 4 ghosting.
+
+- If this secondary ghosting was correctly applied, the entire appeal is denied:
+
+- Proceed to the Appeals criteria not met section and follow the steps.
+
+- If the user is appealing a primary weapon(s) reported ghosting and an ineligible Tier 4 ghosting, the entire appeal is denied:
+
+- Proceed to the Appeals criteria not met section and follow the steps.
+
+- If the user is appealing a weapon(s) reported suspension (primary or secondary) and they have any other primary suspension (Tier 1, 2 , 3 or X) on their account:
+
+- Appeal criteria is not met and appeal is denied.
+
+- Proceed to the Appeals criteria not met section and follow the steps.
+
+- If the Appeal form submitted is blank:
+
+- Apply macro:
+
+- If there is no reply after 72 hours:
+
+- Apply macro: Removal appeals:: Blank Form - Final Reminder
+
+- If there is no reply after 24 hours:
+
+- Apply macro: Removal appeals:: No Response - Appeal Case Closed
+
+- Document initial appeals mapping within the notes
+
+- Solve the case
+
+- If the user is unsure what deactivation means or unaware that they have been deactivated:
+
+- For secondary ghosting only: Apply macro:
+
+- If the user responds confused or frustrated about the decision to remove them from the platform, then the appeal process can begin.
+
+- If the user does not respond within 72 hours
+
+- Document initial appeals mapping within the notes
+
+- Solve the case
+
+- For primary or combination of primary and secondary ghosting:
+
+- Apply macro:
+
+- If the user responds confused or frustrated about the decision to remove them from the platform, then the appeal process can begin.
+
+- If the user does not respond within 72 hours
+
+- Document initial appeals mapping within the notes
+
+- Solve the case
+
+
+
+=====
+
+
+
+|
+Term
+|
+Definition
+
+| Life Safety incident | Any situation where we have reason to believe that a human being presents an ongoing risk to the physical safety of another human being in connection with using the Airbnb platform.
+
+| Ongoing Life Safety incident | Any life safety situation that is currently happening, continuing to exist, or with the potential to happen or develop, where Airbnb has an opportunity to influence the outcome.
+
+| Inactive Life Safety incident | Any situation where the risk of life safety is no longer present and there is no indication of future physical harm.
+
+| Pro host (relevant to Safety service only) | A Host must satisfy at least one of the following conditions to qualify as a Pro Host:
+
+- They have 6 or more active listings
+
+- They have at least one listing connected via an API
+
+- They list a hotels and serviced apartments listing (ex: hotel, boutique hotel, nature lodge, etc.)
+
+- Exception: If the listing is a BnB listing and the host only has 1 active listing, then the listing is considered a Homes Host Listing
+
+- They have a listing that is managed by an Airbnb Host Management Company (HMC) partner
+
+- HMC email domain: The users email domain is associated with a known HMC (Host Management Company) partner. (Example: @bookmewell.tech, @weguest.com, @hostmaker.com, @voyajoy.com, @hosttonight.com)
+
+- For the full list of HCM email domains, visit the List of HMCs (Host Management Companies).
+
+- For more information about the Pro Host, refer to the Becoming a Pro Host workflow
+
+| Ammunition | A bullet, cartridge, magazine, clip, or projectile capable of being fired from a Firearm.
+
+| Dangerous objects |
+Objects that can cause grievous bodily harm such as deep cuts, torn members of the body, serious damage to internal organs, or fractured or dislocated bones.
+
+Examples include, but are not limited to:
+
+- fireworks
+
+- axes
+
+- machetes
+
+- bows and arrows
+
+-
+BB guns or airsoft guns
+
+| Firearms | A device, designed to be used as a weapon, from which a projectile is expelled through a barrel by the force of an explosion or other form of combustion. This includes, but is not limited to pellet guns, spring guns, and/or pneumatic guns.
+
+| Firearms replica | A device that is so substantially similar in coloration and overall appearance to a Firearm as to lead a reasonable person to perceive that the device is a Firearm.
+
+| Non-functioning Firearms | A Firearm that is no longer functioning and is incapable of discharging Ammunition either by blunting or by deliberate malfunction.
+
+| Non-Lethal Self-Defense Device |
+Devices that are explicitly designed and primarily employed to incapacitate assailants, generally have reversible effects, and are intended to minimize the chance of fatality or permanent injury.
+
+Examples include, but are not limited to:
+
+- mace
+
+- tasers
+
+- pepper spray
+
+- stun guns
+
+| Safely stored |
+
+- Firearm (guest): Unloaded and locked by a device or container that either makes the Firearm reasonably unfireable or inaccessible to individuals other than the Firearm’s owner (or their designees). Note: A guest that discharges a Firearm at a listing, or in close vicinity to a listing, has a Firearm that is not safely stored.
+
+- Ammunition (host/guest): Locked in a device or container that is inaccessible to individuals other than the owner (or their designees).
+
+- Non-lethal self-defense devices and Dangerous Objects (host/guest): Kept in a reasonably safe manner.
+
+- What is reasonably safe will depend on the object. Ex: A kitchen knife can be stored in a reasonably safe manner if it is in a drawer or knife block while an ax can be stored in a reasonably safe manner if it is kept with an ax sheath or in a space not easily accessible to children.
+
+| Secured |
+Firearm (host):
+
+A Firearm that is not reasonably accessible to individuals other than the Firearm’s owner (or their designees) by being kept in an immovable, opaque, and locked container.
+
+Note: A host that discharges a Firearm at a listing or in close vicinity to a listing, has a Firearm that is not secured.
+
+| Unsecured |
+
+- Host: A Firearm that is not Secured (host).
+
+- Guest: A Firearm that is not Safely Stored (guest).
+
+- Host and guest: Ammunition, Dangerous Objects, or Non-Lethal Self-Defense Device that is no Safely Stored (host/guest).
+
+| Undisclosed |
+
+- Host: Presence of the Firearm, Non-functioning Firearm or Firearm Replica is not clearly disclosed in the listing description
+
+- Guest: Presence of the Firearm, Non-functioning Firearm, Firearm Replicas, or Dangerous Object is not disclosed to the host in advance of check-in
+
+| Unauthorized |
+
+- Guest: The host does not consent to allowing guest’s Firearms in the house rules or provides consent in advance of check-in.
+
+- Host and guest: The Firearm is in an Entire home listing or a Room listing that accommodates more than one booking at a time.
+
+| Content policy | This policy establishes rules for the types of User-Generated Content that are prohibited on the Airbnb platform. This policy applies to all Airbnb platform surfaces, including Message Threads, Listing Pages, Profile Pages, Reviews, and Photos, and all mediums, including video, photo (including digital and AI-generated images), audio, and written content.
+
+
+
+=====
+
+
+
+|
+Appeals categorization
+|
+Evidence level
+
+|  |
+Appeals criteria met
+|
+Appeals criteria not met
+
+| Inaccurate policy enforcement |
+For edge case scenario or gray areas,Consulting the Community and Product Policy team
+
+| If appeals criteria met:
+
+- Apply macro:
+
+- Add note: User appealed weapons reported removal - decision reversed.
+
+- Redact the suspension and Blocked from making reservations from the user's profile.
+
+If appeals criteria met, but less severe violation:
+
+- Apply macro: and move to less severe violation for further instructions on amending the macro.
+
+| If appeals criteria not met:
+
+- Apply macro:
+
+- Complete notes with reason
+
+- If user pushes back to removal upheld macro:
+
+- Apply macro:
+
+- If the user pushes back for the second time:
+
+- The final decision macro includes a banner beside the case status, indicating that this is the final decision and the decision cannot be reversed at this time.
+
+- Apply macro:
+
+| Corrected information |
+For edge case scenario or gray areas,Consulting the Community and Product Policy team
+
+| If appeals criteria met:
+
+- Apply macro:
+
+- Add note: User appealed weapons reported removal - decision reversed.
+
+- Redact the suspension and Blocked from making reservations from the user's profile.
+
+If appeals criteria met, but less severe violation:
+
+- Apply macro: and move to less severe violation for further instructions on amending the macro
+
+| If appeals criteria not met:
+
+- Apply macro:
+
+- Complete notes with reason
+
+- If user pushes back to removal upheld macro:
+
+- Apply macro:
+
+- If the user pushes back for the second time:
+
+- The final decision macro includes a banner beside the case status, indicating that this is the final decision and the decision cannot be reversed at this time.
+
+- Apply macro:
+
+| Qualifying circumstances | For edge case scenario or gray areas, Consulting the Community and Product Policy team
+
+| If after policy review, appeals criteria met:
+
+- Apply macro:
+
+- Add note: User appealed weapons reported removal - decision reversed.
+
+- Redact the suspension and Blocked from making reservations from the user's profile.
+
+If appeals criteria met, but less severe violation:
+
+- Apply macro: and move to less severe violation for further instructions on amending the macro
+
+| If appeals criteria not met:
+
+- Apply macro:
+
+- Complete notes with reason
+
+- If user pushes back to removal upheld macro:
+
+- Apply macro:
+
+- If the user pushes back for the second time:
+
+- The final decision macro includes a banner beside the case status, indicating that this is the final decision and the decision cannot be reversed at this time.
+
+- Apply macro:
+
+
+
+=====
+
+
+
+|
+Violation(s)
+|
+Example(s) of Satisfactory Cure and Confirm
+
+| Host or guest failed to:
+
+- Properly disclose the presence of a Firearm, Non-functioning Firearm, or Replica of a Firearm.
+
+|
+
+- The host updates their listing description or reservation request to clearly disclose the presence of these items.
+
+- The accused confirms in writing that they will disclose their weapon for future stays.
+
+- The host consents to allowing firearms in the PDP or house rules
+
+| Guest failed to properly disclose the presence of ammunition or a dangerous object. |
+
+- The guest confirms to Airbnb in writing that they will disclose the object in the future.
+
+|
+Guest brought a Firearm, Ammunition, or a Dangerous Object to a listing although the Host expressed in advance of reservation beginning that they do not allow such objects at their listing
+|
+
+- The guest confirms in writing to Airbnb and the Host that they have removed the violating item from the listing, and will not bring the item to an Airbnb listing in the future.
+
+| Guest brought a Firearm to a Rooms listing that can accommodate more than one booking at a time |
+
+- The guest confirms in writing to Airbnb and the Host that they have removed the Firearm from the listing, and informs Airbnb that they will not bring a Firearm to a Rooms listing in the future.
+
+| Host failed to Secure or guest failed to Safely Store a(n):
+
+- Unloaded Firearm;
+
+- Dangerous Object; or
+
+- Non-Lethal Self-Defense Devices.
+
+| The accused provides a picture of or written confirmation that:
+
+- (Host or Guest) The Unloaded Firearm in a gun safe or in a lockable storage container
+
+- (Guest only) The Unloaded Firearm is locked so that it is unfireable or inaccessible to individuals other than the Firearm’s owner.
+
+- Note: This can be done by placing the Firearm in a lockable storage container or by placing trigger lock on the Firearm.
+
+- The kitchen knife is in a drawer/knife block
+
+The accused provides written confirmation that:
+
+- The pepper spray will remain secured in a bag for the remainder of the stay.
+
+- They will take efforts to keep the reported Dangerous Object stored in a manner where it is reasonably inaccessible and cannot injure an individual. For example:
+
+- A kitchen knife is in a drawer/knife block
+
+- An ax is in a sheath
+
+- The propane/gasoline is in a separate location from where children can access and away from open flames
+
+| Possession of firearm, non-lethal self-defense devices is prohibited by applicable law. |
+
+- The accused confirms in writing that they have removed the prohibited item from the listing.
+
+- The host or guest provides documented evidence that they now legally possess the item.
+
+Note: Before taking action, escalate these cases to the Community and Commercial Policy team for review.
+
+| Host or guest failed to safely store firearm ammunition. |
+
+- The accused confirms in writing that they have properly stored the firearm ammunition.
+
+- The accused provides a photo of the Firearm Ammunition in a container that has a lock on it.
+
+| Host allowed a guest to bring a Firearm to a Rooms listing that can accommodate more than one booking at a time |
+
+- Specialist informs the guest in the Airbnb Message Thread to remove the Firearm from the listing or they will cancel the reservation, and
+
+- The host confirms in writing that they will not allow a guest to bring a Firearm to a listing in the future.
+
+
+
+=====
+
+
+Covered in other policies:
+
+- If the report is of physical violence or attempted physical violence involving a firearm or an object wielded as a weapon (ex: kitchen knives, bats, axes), proceed to the Physical violence workflow.
+
+-
+Ex: Host throws a vase and hits the guest in the head
+
+-
+Ex: Host attempts to shoot a gun at a guest and misses
+
+-
+If a person or animal is shot with a firearm, raise a stakeholder notification
+
+- Refer to the Stakeholder notification workflow
+
+- If the report is of violent or graphic content intentionally directed at another user through the message thread or other forms of offline communication, proceed to the Harassment and threats workflow.
+
+- Ex: Sending a photo of a gun pointed at the camera in the message thread during a dispute regarding a refund.
+
+- If the report is of a threat with a weapon with no physical contact or attempt to make contact, proceed to the Harassment and threats workflow.
+
+- Ex: Host says “I’m going to bash your head in if you don’t get off my property” while holding a bat by their side, but never swinging the bat
+
+- Ex: “I’m going to shoot you if you say another word” while having a gun holstered at the hip but never removed from the holster
+
+- If the report is of a weapon being fired for fun or as part of a game (ex: firing the weapon in the air in celebration; shooting a gun at bottles in the backyard of a listing), but not aimed at a person, animal, or listing, proceed to the Community disturbance workflow.
+
+- If someone discharges a firearm, raise a stakeholder notification.
+
+- Refer to the Stakeholder notification workflow
+
+- If the report is about a caregiver pointing a firearm or projectile at a vulnerable individual, proceed to Neglect and endangerment.
+
+- If the report is of violent or graphic imagery on the platform or in a listing, then proceed to Transfers to Trust workflow.
+
+- If the incident occurred in relation to a third party break-in, enforce listing under the Listing safety workflow.
+
+
+
+=====
+
+
+
+| Change log | Published date
+
+| PN-4177: Removed China-only handling restriction > Safety tab| Srishti | Nov 18, 2026
+
+| TU-19226: Tune up: Set default Translation/Publishing values | Srishti | Oct 29, 2026
+
+| PP-32937 | updated the boundaries in the general information tab | Quilla | Sep 30, 2026
+
+| KM-46408: Removed the ref of Personality conflicts workflow > General info tab | Srishti | Sep 9, 2026
+
+| TU-16929: Updated transfer headings to align with style guide > Safety tab> Appeals tab> R1 tab| Srishti | Aug 31, 2026
+
+| PP-34046| Removed FIFA updates| Aakansha | Jul 30, 2026
+
+| PN-3129: Pushback changes | Srishti | Jul 10, 2026
+
+| PN-3129: Updated admin note macros| Srishti | Jul 7, 2026
+
+| PN-3129: Updated Case handling pend guidelines| Srishti  | Jul 3, 2026
+
+| PN 3939: Updated the "Community and Commercial Policy" name to "Community and Product Policy"| Srishti | Jun 22, 2026
+
+| KM-45954: Updated the definition of Dangerous objects > General info | Srishti  | Jun 11, 2026
+
+| PP-32840 | Updated General info > Boundaries to align with new Physical violence policy launch | Quilla | Jun 10, 2026
+
+| PP-34046| FIFA callout added| Aakansha  | Jun 2, 2026
+
+| PN-3352: Deprecated Post Survey section > Safety tab | Srishti | May 20, 2026
+
+| KM-44779: Safety tab > When to transfer back section updated related to PS and non PS content | Arpit | Apr 29, 2026
+
+| Safetyhub deprecation| Archived Urgent tab| Janki | Apr 16, 2026
+
+| KM-43391: Updated the header in definitions table > General tab | Srishti | Mar 6, 2026
+
+| OCM-8492: Post launch feedback of pend guidelines > Safety tab| Srishti | Feb 11, 2026
+
+| KM-44188| Urgent tab> How it works—receiving inbound calls and messages> Updated 2nd callout point no 2 and deleted the 2nd point from the workflow section| Srishti | Jan 29, 2026
+
+| OCM-8492 | Safety tab > Pend guidelines updated | Snedden Buthello | Dec 17, 2025
+
+| Safety TTR reduction by reducing contact time |Janki | Dec 11, 2025
+
+| OCM-8417 | Safety & GI tabs |Added the “When to Transfer to Trust” section and the “Content Policy” definition, respectively. | Pardeep Malik | Dec 11, 2025
+
+| KM-36843: Added a “Note” Under Safety tab > Solve the weapons and dangerous objects issue section > Note: If the user continues to pushback and you need to apply a final decision | Joyson | Dec 3, 2025
+
+| OCM-7042 | Safety tab > Implementation of revised Connected Accounts and Circumvention policy | Prateek Goyal | Nov 19, 2025
+
+| TS consults safety revamp: Removal of TS approval for tailored pushback macro|Janki | Nov 11, 2025
+
+| OCM-8332 | Safety tab > Identify the issue related to the Weapons and Dangerous Objects policy section | Updated directions for canceled/deactivated/suspended accounts | Prateek Goyal | Sep 26, 2025
+
+| OCM-8340 | Safety tab > Replaced instances of CBA with Cancel as TSP | Prateek Goyal | Sep 17, 2025
+
+
+
+=====
+
+
+
+Reasons to transfer:
+
+- If there is a pushback from the user about their data rights
+
+- If the request is related to taxes
+
+- If the appealing user's violation no longer qualifies for removal under the removal reason, but does require review by another team (ex: user was ghosted for sex work, but after reviewing the appeal, the incident falls under Non-discrimination policy needing Regulatory Response review): after completing your appeal review, tell the user that we need to review with another team.
+
+Transfer steps:
+
+- If there is pushback from the user about their data rights:
+
+- Apply contact reason:
+
+- For issues related to accessing, porting, or modifying personal data, select Accessing or downloading your personal data
+
+- For issue related to deleting personal data or a user’s account, select Deleting your personal data from Airbnb
+
+- For data privacy violations, select Reporting a data privacy violation
+
+- Apply macro:
+
+- Set group: Rr General Tier1
+
+- When prompted by the transfer guide, select the region in which the user is located (as per the country of residence listed in their Airbnb profile)
+
+- The guide will recommend the correct Rr Data group based on your selection
+
+- If the request is related to taxes:
+
+- Apply contact reason: Collecting local taxes
+
+- Apply macro:
+
+- Set group: Rr General Tier1
+
+- If the appealing user's violation no longer qualifies for removal under the removal reason but requires review by another team (ex: user was ghosted for sex work, but after reviewing the appeal, the incident falls under Non-discrimination policy needing Regulatory Response review): after completing your appeal review, tell the user that we need to review with another team.
+
+- Apply contact reason: Reporting discrimination
+
+- Apply macro:
+
+- Set group: Rr General Tier1
+
+- Add notes and complete the transfer flow
+
+
+
+=====
+
+
+
+- Inform the user of the cure and confirm steps required to be taken by them in order for their account to be reactivated:
+
+- Refer to Cure and confirm table below for the necessary documents/conditions that must be met to satisfy the cure and confirm in the macro below
+
+- Apply macro:
+
+- If cure and confirm notification is sent via email:
+
+- Inform the user via messaging (if any communication happened over messaging) to refer to the email sent for further actions
+
+- Apply macro:
+
+- If the user replies with acceptance statement and has completed the cure and confirm steps:
+
+- Apply flag: Strike with note: "[ WARNING] User has been educated on Weapons policy. Ref case#: __Insert_Case_Number__"
+
+- Redact suspension or flag: Tier 4: Under Investigation, Blocked from making reservations or CBA flag as applicable
+
+- Inform the user of case conclusion and issue warning and resolve:
+
+- Apply macro:
+
+- Solve the case
+
+- If the user does not reply or does not complete cure and confirm steps within 48 hours:
+
+- Send the follow up message or email, as per the type of restriction (ex: BMFR or Under investigation) applied on the accused’s account
+
+- Apply macro:
+
+- If the user pushes back to cure and confirm:
+
+- Apply macro:
+
+- If the user does not respond in the next 24 hours:
+
+- Send the follow up message or email, as per the type of restriction
+
+- If the accused has not responded within 24 hours of the above follow up,
+
+- leave the Tier 4: Under Investigation, Blocked from making reservations or CBA flag as applicable and close the case. If the accused successfully completes the cure and confirm in the future, their account or listing may be reactivated
+
+- Apply macro:
+
+
+
+=====
+
+
+
+- Inform the user of the cure and confirm steps required to be taken by them in order for their account to be reactivated, with the macro associated to the violation category:
+
+- Refer to the Cure and confirm table below for the necessary documents/conditions that must be met to satisfy the cure and confirm in the macro below
+
+- Apply macro:
+
+- If cure and confirm notification is sent via email:
+
+- Inform the user via messaging (if any communication happened over messaging) to refer to the email sent for further actions
+
+- Apply macro:
+
+- If the user replies with acceptance statement and has completed the cure and confirm steps:
+
+- Apply flag: Strike with note: "[FINAL WARNING] User has been educated on Weapons policy. Ref case#: __Insert_Case_Number__"
+
+- Redact suspension or flag: Tier 4: Under Investigation, Blocked from making reservations or CBA flag as applicable
+
+- Inform the user of case conclusion and issue final warning and resolve:
+
+- Apply macro:
+
+- Solve the case
+
+- If the user does not reply or does not complete cure and confirm steps within 48 hours:
+
+- Send the follow up message or email
+
+- Apply macro:
+
+- If the user pushes back to cure and confirm:
+
+- Apply macro:
+
+- Set the case to pending for 24 hours
+
+- If the accused has not responded in the next 24 hours:
+
+- Send the follow up message or email
+
+- If the accused has not responded within 24 hours of the above follow up, leave the Tier 4: Under Investigation, Blocked from making reservations or CBA flag as applicable and close the case. If the accused successfully completes the cure and confirm in the future, their account or listing may be reactivated
+
+- Apply macro:
+
+
+
+=====
+
+
+
+- The request is related to an outstanding payout.
+
+- The request is related to an ongoing investigation
+
+- Update the ongoing investigation case that'll remain open with any additional info from the appeals case, and solve the appeals case that's not needed.
+
+- Appeals that require full investigation due to users being unresponsive to the original specialist.
+
+- A legitimate legal or media threat is made due to incident reports.
+
+Definition of legitimate legal or media threat:
+
+- Account holder is a newsworthy figure:
+
+- For our purposes, all people who yield Google News search results are newsworthy figures
+
+- Threatened or known publication of negative information to media outlets or social media where the claimant represents a credible visibility risk. This includes but is not limited to:
+
+- Significant social media presence (i.e. 10k+ followers)
+
+- Regulatory complaint: Any contact made by a public authority or government agency (i.e. form submission, legal complaint, etc.)
+
+- Confirmed media or legal involvement (i.e. already published in the news or if we receive an attorney’s letter)
+
+- Threatened litigation: the claimant is represented by an attorney who indicates a formal complaint will be filed in relation to the case
+
+- Update the notes with the reason for transfer
+
+- Apply macro:
+
+- Change contact reason: Safety, discrimination, and violations reports > Reporting a personal safety or privacy issue > Weapon(s) reported
+
+- Set group: Safety Tier1
+
+- Complete the transfer flow
+
+The user is currently suspended and is making
+
+- Update the note with the reason for transfer
+
+- Apply macro:
+
+- Apply contact reason: Safety, discrimination, and violations reports > Report a personal safety or privacy issue > Violent threats
+
+- Set group: Safety Tier1
+
+- Complete the transfer flow
+
+
+
+=====
+
+
+
+Review the message thread to determine if the weapon was disclosed prior to booking
+
+- If the weapon was disclosed prior to booking in the message thread and the guest would like to cancel process a cancel by guest, if the guest has the weapon and the host would like to cancel, process a cancellation by Host.
+
+- Apply macro:
+
+- Create a separate case for the user with the weapon and transfer to Safety to ensure the user has a securing device to secure the weapon.
+
+- In the notes include:
+
+- Summary of the issue and steps taken to investigate
+
+- Any related CS case links
+
+- Any relevant notes to the Safety issue only
+
+- Apply macro:
+
+- If the weapon was not disclosed prior to booking in the message thread:
+
+- Review if the user has any prior flags that they were educated about our weapons policy.
+
+- If there are no prior flags:
+
+- Educate the user on our weapons policy.
+
+- Add an admin flag (Note) to the Host’s account that says: “User has been educated about weapons in the listing.”
+
+- Process a cancellation by admin.
+
+- Macros:
+
+-
+
+-
+
+- If there are prior flags:
+
+- Cancel the reservation by Host if the Host has the weapon, or cancel by guest if the guest has a weapon.
+
+- Macros:
+
+-
+
+-
+
+- Create a separate case and transfer urgently to Safety:
+
+- In the notes include:
+
+- Summary of the issue and steps taken to investigate
+
+- Any related CS case links
+
+- Any relevant notes to the Safety issue only
+
+- Apply macro:
+
+
+
+=====
+
+
+
+- If the user specifically requests a call:
+
+- Apply macro:
+
+- Make an outbound call only when the final decision has been given via email, not during the appeals process
+
+- Only make an outbound call to them if the user is allowed back onto the platform—see Call guide for assistance
+
+- If you require further information to complete your investigation after completing the review for Inaccurate policy enforcement:
+
+- Apply macro:
+
+- If the user doesn't respond after 72 hours:
+
+- Apply macro:
+
+- If the user doesn't respond after 24 hours:
+
+- Apply macro:
+
+- Document initial appeals mapping within the case notes
+
+- Solve the case
+
+- Once the additional information is received from the user to complete the appeals process, the SLA for a final decision is 72 hours:
+
+- Apply macro:
+
+- If you know the SLA of 72 hours will not be or has not been met:
+
+- Decide how much extra time the assessment will take
+
+- Let the user know that there is an updated timeline
+
+- Apply macro:
+
+- If the user requests a status update and you require more time to come to a final decision:
+
+- Apply macro:
+
+- Based on the information received from the user, does the appeal fall under either of the following two criteria
+
+
+
+=====
+
+
+
+- If the user is only secondary suspended, review connections to primary suspended user with the  policy
+
+- If the appealing user does not qualify to be removed per  policy , the secondary suspension should be removed. Go to the Final determination and follow the instructions under Removal reversed - Qualifying circumstances.
+
+- If the appealing user does qualify to be removed per  policy , proceed to the Appeals criteria not met section and follow the steps.(Do not send the Account removal macro in the Connected accounts workflow as well)
+
+- If multiple secondary suspensions exist, review each one of them to determine if they should be upheld. If any of them should be upheld, appeal criteria is not met and appeal is denied. Proceed to the Appeals criteria not met section and follow the steps.
+
+- If the secondary suspension is a duplicate account, treat the case as you would treat a primary suspension appeal, proceed with the appeals flow.
+
+
+
+=====
+
+
+
+Reasons to transfer:
+
+- If the case is a follow-up from a suspended user or suspension appeals case:
+
+- Add note: Ghosting appeals
+
+- Apply contact reason: Your account and reviews > Login, verification, and security > Appealing an account suspension or removal
+
+- Complete the transfer flow
+
+- If user reports that they found a secured weapon (host) or safety stored weapon (guest) in the listing that is disclosed and the listing is an Entire home or a Room listing that accommodates a maximum of one booking at a time:
+
+- If the case does not have Premium support banner, or does not involve a Premium Support-eligible reservation, if yes:
+
+- Set group: Resolutions 2
+
+- Apply contact reason: Safety, discrimination, and violations reports > Report a personal safety or privacy issue > Weapon(s) reported
+
+- Complete the transfer flow
+
+-
+If the case has a Premium Support banner, or involves a Premium Support-eligible reservation
+
+- If yes, transfer the case to the Premium Support team
+
+- Apply contact reason: Safety, discrimination, and violations reports > Report a personal safety or privacy issue > Weapon(s) reported
+
+- Apply macro:
+
+- Select another team should handle it
+
+- Set group: Premium Support
+
+- Add notes and complete the transfer flow
+
+
+
+=====
+
+
+
+If a user or third party reports the presence of an undisclosed and/or unsecured weapon in the listing or a weapon being carried by someone associated with the listing.
+
+Transfer all reservations urgently:
+
+- For a call: Transfer via Warm Transfer, refer to the Transfers to Safetyworkflow
+
+- For email or messaging, transfer Urgently:
+
+- Ping Safety Expert to transfer the case
+
+- If there is no response in 10 minutes:
+
+Transfer flow
+
+- Open the Transfer tool
+
+- Apply macro:
+
+- Update the contact reason
+
+- Add a relevant reservation code
+
+- Set group: Safety Tier1
+
+- Add notes and complete the transfer flow
+
+
+
+=====
+
+
+
+If a user or third party reports the presence of an undisclosed and/or unsecured weapon in the listing or a weapon being carried by someone associated with the listing.
+
+Transfer all reservations urgently:
+
+- For a call: Transfer via Warm Transfer
+
+- For email or messaging, transfer Urgently:
+
+- Ping Safety Expert to transfer the case
+
+- If there is no response in 10 minutes:
+
+- Note:
+
+- Transfer tool may change the final group depending on the questions you answered and the final group selection should be as per transfer tool only.
+
+- Mark case as urgent/non-urgent in transfer tool when requested under questions as per the table above in the workflow.
+
+If unsure whether this case qualifies for this Contact reason, consult the Safety dispatch team as Experts [All teams].
+
+
+
+=====
+
+
+Use the language "we" rather than “I” during the call
+
+Listen to the user however there is no need to substantiate or provide additional information
+
+Don’t allow the call to continue longer than 10 minutes
+
+"After a thorough review of your appeal and the information you provided, we’ve approved your request to rejoin the Airbnb community."
+
+If the user is a Host: "Your listings on your account have been automatically reactivated."
+
+If the user requests more information about the initial accusation: “We understand you are frustrated however we are unable to provide you with any more information."
+
+If the user is unhappy with compensation given: "We are unable to offer any further reimbursement other than what was previously reimbursed to you. These bookings were canceled based on the information we had at the given time and were taken for the safety of our community."
+
+Thank the user for speaking with you
+
+
+=====
+
+
+
+- If the report is regarding  “User-Generated Content”, that may be a Content Policy Violation
+
+- If a user or third party is requesting to remove content from the Airbnb platform (messages, listing photos, etc.) which may violate the Content Policy
+
+Note: Trust will only handle the Content Policy violation part of reports, however, Safety Specialists should continue to work on their part of the report as per the relevant safety policy and apply enforcement actions wherever applicable.
+
+Transfer flow
+
+- Create a new case
+
+- Apply CR: Reporting prohibited content
+
+- Add Notes
+
+- Open the Transfer tool
+
+- Apply macro:
+
+- Set group: Trust
+
+- Complete the transfer flow
+
+
+
+=====
+
+
+
+|
+Order of operations
+
+| Eligible for appeal, secondary suspension only  | Review account under  policy
+
+| Multiple eligible for appeal, primary tier 4 suspensions | Review all removals under all three Appeal Criteria
+
+| Eligible for appeal primary tier 4 suspension only | Review removal under all three Appeal Criteria (Inaccurate policy enforcement, Corrected Information, Qualifying circumstances)
+
+| Eligible for appeal primary tier 4 suspension and secondary suspension | Review primary removal under all three Appeal Criteria and if any are successful, then review secondary suspension under  policy
+
+
+
+=====
+
+
+Circumstances have changed and/or compelling new information has surfaced which lowers our concern for risk of future policy violations.
+
+[Not Exhaustive]  Ex:
+
+- Untrustworthy Reporter: Since the initial report, the Original Reporter has received an account strike or has been permanently removed for untrustworthy report, per the Untrustworthy Report and Claims Policy, and also:
+
+- The original report did not include documented proof of violation AND
+
+- The Appealing User does not have multiple reports of Safety-related policy violations noted on their account.
+
+- Changes in User Connection: The Listing has changed owners AND the new owner is not connected to the previous owner.
+
+Corrective Action Taken: The Appealing User submits documentation to confirm that the associated issue (that led to the removal) has been rectified.
+
+
+=====
+
+
+
+The original enforcement outcome is not accurate, either because the policy was applied incorrectly or because of a policy update.
+
+If you determine the user has met the appeals criteria, go to Final determination to take action on their account.
+
+If you determine the appeals criteria is not met for Inaccurate policy enforcement, and you require further information to complete your investigation move to the next section - Investigate and communicate.
+
+
+
+=====
+
+
+
+Anyone who reaches out should be afforded an opportunity to provide new information and have that information considered using most up to date policy and appeals criteria
+
+- Review the actions taken by the original Specialist, including accused and reporter cases.
+
+- Was documentation requested when it should have been?
+
+- Was the information and documentation provided correctly assessed against the burden of proof?
+
+- Was the correct enforcement policy applied?
+
+- Was the violation category correctly identified?
+
+- Context assessment (aggravating/mitigating factors)
+
+- Does the appeal fall under the following criteria mentioned in below sections
+
+
+
+=====
+
+
+For inaccurate policy enforcement: If a reinstated user is a Host seeking compensation for the loss of booking income, a full payout can be given, beginning from the date of the first canceled booking until 14 days later.
+
+- Apply macro:
+
+There is no compensation for either corrected information or qualifying circumstances.
+
+- Apply macro:
+
+If the user is unhappy with the amount they were compensated or they were not compensated at all:
+
+- Apply macro:
+
+
+
+=====
+
+
+
+Check if the user has an EEA Host tag on their account and mentions P2B or is asking about their P2B rights:
+
+- Apply macro:
+
+- Solve the case
+
+If a user contacts CS to exercise any of the following rights:
+
+- Account or data deletion request
+
+- Data access request
+
+- Data portability request
+
+- Direct them to the Help Center article: I'm an Airbnb user, how do I exercise my data subject rights?
+
+
+
+=====
+
+>Content Policy Violation
+
+- If a user or third party is requesting to remove content from the Airbnb platform (messages, listing photos, etc.) which may violate the Content Policy
+
+Note: Trust will only handle the Content Policy violation part of reports, however, Safety Specialists should continue to work on their part of the report as per the relevant safety policy and apply enforcement actions wherever applicable.
+
+Transfer flow
+
+- Create a new case
+
+- Apply CR: Reporting prohibited content
+
+- Add Notes
+
+- Open the Transfer tool
+
+- Apply macro:
+
+=====
+
+
+
+- Inform the users of case conclusion and no violation found:
+
+- For the reporter, apply macro:
+
+- For the accused, apply macro:
+
+- Apply flag: Note both the reporter and the accused profiles with note: "User has been educated on our weapons policy. Ref. case: __Insert_Case_Number__"
+
+- Redact suspension or flag: Tier 4: Under Investigation, Blocked from making reservations or CBA flag as applicable
+
+- Solve the case
+
+
+
+=====
+
+
+
+- Hosts and guests are not allowed to have firearms in listings unless possession complies with applicable laws, the Firearms are clearly disclosed, Safely Stored (guest) or Secured (host), and the listing accommodates only one booking at a time.
+
+- Hosts and guests are allowed to have Ammunition and Dangerous Objects (like a bow and arrow, fireworks, or an axe) as long as they are Safely Stored in a reasonably safe manner.
+
+- Hosts and guests are also allowed to have Non-Lethal Self-Defense Devices (like pepper spray) at a listing as long as they are safely stored in a reasonably safe manner.
+
+
+
+=====
+
+
+
+For active (urgent) cases:
+
+- Apply macro:
+
+- Update the contact reason
+
+- Add a relevant reservation code
+
+- Set group: SAFETY_TIER2_ESC
+
+- Add notes and complete the transfer flow
+
+For inactive (non-urgent) cases:
+
+- Apply macro:
+
+- Update the contact reason
+
+- Add a relevant reservation code
+
+- Set group: SAFETY_TIER2
+
+- Add notes and complete the transfer flow
+
+
+
+=====
+
+
+Upon review of the appeal, it is established that the violation committed by the appealing user should have warranted a less severe enforcement action (ex.final warning, strike or educate and note account)
+
+In the Final determination box use the appropriate macro related to the appeals category which the user is being reinstated under, amend this macro to include language from the macro related to the less severe enforcement action:
+
+
+=====
+
+
+"After reviewing all of the information provided, our appeals team has decided to uphold our original decision. This is for the safety of our community. We understand you are frustrated however we are unable to provide you with any more information"
+
+Use the language "we" rather than "I" during the call
+
+Listen to the user however there is no need to substantiate or provide additional information
+
+After they have spoken, reiterate that this is the final decision and they are unable to submit another appeal
+
+Thank the user for speaking with you
+
+
+=====
+
+
+
+If during the review of the case, you identify any transactions processed by Airbnb which appear to be suspicious or where no legitimate booking reason exists:
+
+- Select the Financial Crimes option in the Compliance Referral Form
+
+- As needed, refer to the Transfers to Payments Compliance page
+
+
+
+=====
+
+
+
+If the user is: Suspended Tier X: Compliance:
+
+- Update the notes with the reason for transfer
+
+- Set the group: Compliance
+
+- Remove all case tags related to any Tier other than Compliance. Ex: T2, T3, T4 tags, any tags referring to Safety, Regulatory Response, or any other area apart from Compliance. Remove any ‘zephyr’ tags or ‘mass action’ tags.
+
+- Add case tags: tx_compliance_nr_ghost and tx_compliance
+
+- Complete the transfer flow
+
+
+
+=====
+
+
+In all weapons policy violations that map to “cure and confirm,” the user is required to take action to remediate the violation. This includes the accused providing documented evidence confirming that:
+
+- They have read the Weapons policy, and
+
+- They will comply with the Weapons policy moving forward. The below table provides non-exhaustive guidance for what evidence specialists can suggest to users to satisfy this requirement.
+
+
+
+=====
+
+
+
+If there are any secondary suspensions, review those before communicating the decision to the user. If any of the secondary suspensions remain, proceed to Appeals criteria not met section as mentioned in the table below.
+
+Follow the table below to make the final determination.
+
+
+
+=====
+
+
+
+- ID match* + account name match OR FMQ/Profile photo match OR 8 or more points on Fraud trace
+
+- Profile photo hash + account name match + any other virtual or presence signal(s)
+
+- Same first and last name + same DOB + any other virtual or presence signal(s)
+
+- Account name match + Sign-up and booking chronology + any strong virtual or presence signal(s)
+
+- Account holder self-identifies as duplicate (e.x. in communication with CS)
+
+
+
+=====
+
+
+A weapon reported can be identified if a user/third party is reporting the presence of an undisclosed or unsecured firearm/projectile in the listing. This includes replica devices and self defense devices. To be secured the weapon must be either in inaccessible storage (gun safe, locked in off limits rooms) or with a visible locking device (cable or trigger lock). A weapon being carried by an individual is not secure.
+
+
+=====
+
+
+
+If the user specifically requests a call:
+
+Introduce yourself (use your alias name) and state the following:
+
+Your team
+
+Calls will be recorded for quality and training purposes and confirm if they agree
+
+State you are regarding the recent appeal which they submitted
+
+The call shouldn’t take longer than 10 minutes
+
+
+=====
+
+
+
+- If user is on the phone, warm transfer to Safety.
+
+- If user emailed, transfer urgently to Safety.
+
+- In the notes include:
+
+- Summary of the issue and steps taken to investigate
+
+- Any related CS case links
+
+- Any relevant notes to the Safety issue only
+
+- Apply macro:
+
+
+
+=====
+
+
+
+- Create two cases:
+
+- Keep one to address other issues.
+
+- Create one to transfer to Safety (urgent) for weapon disclosure.
+
+- Steps for the transfer:
+
+- Let the Host know that the Safety team will follow-up regarding their weapon report.
+
+- Apply macro:
+
+
+
+=====
+
+
+For appeals cases, choose the contact reason Your account and reviews > Login, verification, and security > Appealing an account suspension or removal
+Only Specialists who are trained to work appeals cases for weapon(s) reported should use this workflow
+
+If you receive an appeal that comes from SOS, handle the case as workflow states below.
+
+
+
+=====
+
+
+Use this workflow when a case involves a Firearms, Non-Lethal Self-Defense Devices, and Dangerous Objects at a listing, to determine where and how the weapon was Secured and who the weapon was Secured and belongs to (as it could belong to another guest in the listing). Additionally, the consequences for violating these rules.
+
+
+
+=====
+
+
+
+Reasons to transfer:
+
+- This contact reason is handled by Internal only
+
+For Premium Support cases:
+
+- Set group: SAFETY_TIER2
+
+- Do not close the case as duplicate
+
+
+
+=====
+
+
+
+- Open the Transfer tool
+
+- Apply macro:
+
+- Update the contact reason
+
+- Add a relevant reservation code
+
+- Set group: Safety Tier1
+
+- Add notes and complete the transfer flow
+
+
+
+=====
+
+>Suggestions will show after typing in the search input. Use the up and down arrows to review. Use enter to select. If the selection is a phrase, that phrase will be submitted to search. If the suggestion is a link, the browser will navigate to that page.
+
+
+
+=====
+
+
+
+Mis-transferred cases will be returned to the transferring specialist to work and resolve.
+
+If unsure whether this case qualifies for this Contact reason, consult the Safety Expert.
+
+
+
+=====
+
+>
+
+- Select another team should handle it
+
+- Set group: Premium Support
+
+- Add notes and complete the transfer flow
+
+
+
+=====
+
+
+
+Reasons to transfer:
+
+- Escalate to Resolutions 2 if a user reports that they found a secured weapon in the listing.
+
+
+
+=====
+
+>
+
+For Premium Support cases:
+
+- Set group: SAFETY_TIER2
+
+- Do not close the case as duplicate
+
+
+
+=====
+
+
+
+If the user meets the criteria to qualify for an appeal, the appeal will always be assessed to the most up to date policy version (which may have changed since the user was removed)
+
+
+
+=====
+
+
+Information has surfaced that changes the enforcement outcome under the Policy (i.e., had this information been provided during the original investigation, the outcome would have been different).
+
+
+=====
+
+
+During calls, transfer via Warm Transfer, if possible. As needed, refer to the Inbound and outbound calls (Nova Case) workflow > Transfer call tab
+
+
+=====
+
+
+
+- Apply macro:
+
+- Set group: Resolution 2
+
+- Add notes and complete the transfer flow
+
+
+
+=====
+
+
+
+If the user provided any sensitive personally identifiable information in the documentation provided for their appeal, Deleting tickets or cases.
+
+
+
+=====
+
+
+
+Once you have made your final decision, select Reject or Redact under the Restrictions tab on the case.
+

@@ -1,0 +1,5163 @@
+
+People and roles
+
+|
+Term
+|
+Definition
+
+| Pro Host |
+Host meeting any of the criteria below:
+
+- Has ≥ 6 active listings
+
+- Listing is connected through property-management software (API)
+
+- Listing is a traditional hospitality listing (ex: hotel, nature lodge, etc.)
+
+- Exception: The listing is a Bed and Breakfast (BnB) and host has only one active listing
+
+- Listing is managed by an Airbnb Host Management Company (HMC) partner
+
+- User’s email domain is associated with a known HMC (ex: @bookmewell.tech, @weguest.com, @hostmaker.com, @voyajoy.com, @hosttonight.com)
+
+- Visit the List of HMCs (Host Management Companies) for full details
+
+If a host manages one Pro Host listing by any criteria above, all their listings are considered Pro Host listings.
+
+| WhiteGlove user |
+Users whose Nova profiles are flagged as WhiteGlove are considered influential and their presence and success on Airbnb is critical for PR and/or business operations.
+
+There are 2 types of WhiteGlove flags:
+
+- WhiteGlove - Journalist: Any member of the media. This includes newspaper, magazine, television, radio, and bloggers
+
+- WhiteGlove - Noteworthy: Any influential person who is not a journalist. This includes (and is not limited to) celebrities, athletes, Social Media influencers, users with a strong Twitter presence, or guests with consistent high-dollar reservations (over $400/night)
+
+Reservation status (time-based)
+
+|
+Term
+|
+Definition
+
+| Active reservation |
+A reservation is considered active starting from 00:00 (local listing time) on the day before check-in through 23:59 (local listing time) on the day after checkout.
+
+If a reservation is cancelled after check-in, treat it as active through 23:59 on the day after the cancellation date (local listing time).
+
+| Inactive reservation | Safety issues reported outside the reservation window that still require follow-up support and/or policy enforcement to prevent future incidents.
+
+Listing description
+
+|
+Term
+|
+Definition
+
+| Listing |
+Room or property listed on Airbnb and shared areas which are part of the property and can be accessed during a reservation, including:
+
+- Private areas designated for guests
+
+- Shared areas (when listing is a shared or private room)
+
+- Accessible outdoor areas which are part of a host's property (ex: garden, courtyard, and Inherent Hazards)
+
+This policy also covers any common areas outside of the host’s direct control but reasonably accessed by guests during a stay (ex: common car parks, hallways, staircases in building blocks).
+
+- If guests do not need to use the area to reach the listing (ex: 1 of 2 building stairwells to the listing has a hazard) the hazard must be disclosed. When properly disclosed, it should not count against the host.
+
+- If guests must use the area to reach the listing, the hazard must be addressed.
+
+Hazard descriptions
+
+For more details and examples of the hazard types, review the hazard comparison guide.
+
+|
+Term
+|
+Definition
+
+| Break-in |
+Purposeful unauthorized entry or attempted unauthorized entry from outside into the listing by someone not associated with the reservation or listing.
+
+Even if nothing is taken, attempted or actual unauthorized entry is a Break-in.
+
+Host collusion in a reported Break-in results in account removal.
+
+Exclusions:
+
+- Entry or attempted entry by someone with authorized means and relationship to the host, guest, or property owner (ex: cleaner, property manager, prior guest with keys/codes/key cards), including accidental intrusion, is generally not a Break-in and should map to Physical privacy intrusions.
+
+- Neighbor entries are generally handled under Physical privacy intrusions unless there is a theft or attempted theft.
+
+- Break-ins facilitated by guest negligence (ex: leaving a door unlocked) do not count as violations against a host or listing under this policy.
+
+| Inherent Hazard |
+A feature that is inherent to the property and, even when correctly maintained, poses a risk of Severe Injury.
+
+- High fall hazards: Risks of falls from heights of more than 30 inches (76.2 centimeters), (ex: unfenced cliff, balcony without railing, stairs without banisters)
+
+- Drowning hazards: Bodies of water accessible to guests during a reservation (ex: fence or unfenced pool, pond, river, lake adjacent to the listing)
+
+Features inherent to the property, such as high fall or drowning hazards, and are not correctly maintained, should be treated as Severe Hazards and addressed by the host.
+
+- Pool: A listing with a pool that lacks drain covers should be suspended until covers are installed and the pool is disclosed (if not already disclosed).
+
+- Balcony without railing: A listing with a balcony without railings that has a crumbling floor should be fixed so the floor is stable, and the balcony without railings should be disclosed (if not already disclosed).
+
+- Balcony with broken railing: A listing with a balcony that has wobbly, deteriorating railings should be fixed. Once fixed, the balcony does not need to be disclosed because, with functional railings, it does not represent an Inherent Hazard.
+
+- Stairs without banisters: Stairs without banisters that have broken steps should be fixed so that the steps are stable, and the staircase without a banister should be disclosed as an Inherent Hazard (if not already disclosed).
+
+- Stairs with broken banisters: Stairs with wobbly, deteriorating banisters should be fixed, and once fixed, the stairs do not need to be disclosed because, with functioning banisters, it does not represent an Inherent Hazard.
+
+- Large hole in the wall: A large hole in a second-floor wall that creates a high fall risk must be fixed. Once fixed, no disclosure is needed because there is no longer an Inherent Hazard.
+
+| Moderate Hazard |
+A safety hazard that, if not mitigated, is likely to result in at worst Moderate Injury. Moderate Hazards include but not limited to:
+
+- Trip or slip hazards creating risk of falls from less than 30” (ex: uneven pavement)
+
+- Faulty objects or furniture (ex: pans with loose handles creating a burn risk)
+
+- Hazards creating risk of non-severe intoxication including, but not limited to, exposure to undisclosed and unsecured toxic substances that are likely to expose users to Moderate Injuries (ex: clear soap/detergent in an easily accessible, unlabeled water bottle)
+
+- Non-severe contamination risks, including but not limited to, exposure to pathogens that could result in mild disease (ex: rash from a hot tub)
+
+| Severe Hazard |
+A safety hazard that, if not mitigated, is likely to result in Severe Injury or death. Severe Hazards include, but are not limited to:
+
+Structural/crushing
+
+-
+Cracked load-bearing walls or ceilings
+
+-
+Peeling/chipped paint and hairline cracks are generally not Severe Hazards without evidence of structural issues
+
+-
+Falling ceilings
+
+-
+Unstable buildings, roofs, windows, or other structures that risk collapse
+
+-
+Unstable or unsecured heavy objects (ex: teetering bookshelf)
+
+Fire/electrical
+
+-
+Blocked escape routes or insufficient means of egress
+
+-
+Overcrowding/unreasonable occupancy creating a fire hazard
+
+-
+Stored combustible materials near ignition sources
+
+-
+Faulty or incorrectly maintained safety equipment (smoke/carbon monoxide alarms, fire extinguisher)
+
+-
+Missing safety equipment (smoke/carbon monoxide alarms, fire extinguisher) that was listed or promised by the host
+
+-
+Improper installation or poor maintenance of electrical systems that risk fire/electrocution
+
+-
+Examples: Exposed wiring, water leaking into electrics, electrical shock
+
+-
+Extension cords used as permanent wiring
+
+Toxic/drug
+
+-
+Gas leaks, smell of gas, or faulty gas appliances (unless guest-caused or disproven)
+
+-
+Toxic building materials or unsafe chemical storage (including unsecured toxic products)
+
+-
+Loose pills/drugs/pesticide residue left accessible
+
+Contamination/utility
+
+-
+Contaminated water in a region where it is not common (ex: sewage backflow into water systems, legionella in hot tubs)
+
+-
+Severe mold that poses a severe health risk and requires professional removal
+
+-
+Mold described as “black mold,” linked to user illness, or widespread
+
+-
+Mold is handled by Resolutions per On Trip Support when none of the above factors are present
+
+-
+Unsafe gas, water, heating, or ventilation features (ex: blocked chimney, improper venting)
+
+Examples of severe mold:
+
+Incorrectly maintained Inherent Hazards
+
+-
+Inherent hazards that are incorrectly maintained could cause Severe Injury or death (ex: missing drain covers in a pool creating an entrapment risk; large hole in second floor)
+
+Examples of non-violations
+
+-
+Report of a gas leak turned out to be guest negligence or professional documentation confirms there was not a gas leak.
+
+-
+Adequately disclosed and correctly maintained Inherent Hazard leads to a Severe Injury or death (ex: drowning at a disclosed pool without evidence of a pool malfunction; fall from a disclosed balcony without evidence of structural problems.
+
+Injury types
+
+|
+Term
+|
+Definition
+
+| Moderate Injury |
+Injury generally requiring treatment not involving an overnight hospital stay.
+
+Examples:
+
+-
+Cuts or scrapes not rising to the level of a “deep open wound”
+
+-
+Small burns (first/second degree)
+
+-
+Sprains
+
+-
+Bruises
+
+-
+Dislocated shoulder
+
+-
+Simple fractures such as finger/toe fractures not requiring surgery
+
+-
+Concussions not requiring overnight hospitalization
+
+-
+Injuries not rising to the level of a Severe Injury
+
+| Severe Injury |
+Injury generally requiring an overnight hospital stay.
+
+Examples:
+
+-
+Deep open wounds
+
+-
+Dismemberment
+
+-
+Crushing
+
+-
+Multiple bone fractures
+
+-
+Fractured spine, hip, or pelvis
+
+-
+Open/compound fractures or fractures requiring surgery
+
+-
+Suffocation/poisoning resulting in loss of consciousness
+
+-
+Brain bleeding/hemorrhaging
+
+-
+Severe burns (third/fourth degree)
+
+Behavior concepts
+
+|
+Term
+|
+Definition
+
+| Egregious Disregard for Safety |
+Conscious disregard of known risks, extreme lack of maintenance, and/or conscious decisions that increase safety risk.
+
+Examples:
+
+-
+Reviews mention a safety risk but host does not mitigate it
+
+-
+Credible media reports show a history of unsafe accommodations (ex: blocked fire exits).
+
+| Pattern of Negligence |
+A pattern of safety hazards across a host’s listings that suggests increased host-level risk and may warrant host-level investigation. Notify CPP of these cases.
+
+Examples:
+
+-
+Core host: 3 or more Moderate Hazards across their listings within 12 months
+
+-
+Pro Host: 6 or more Moderate Hazards across their listings within 12 months
+
+Specialists can use discretion in notifying CPP of host accounts that do not meet the criteria above (ex: there’s a pattern over a longer period).
+
+| Reasonable Explanation |
+Demonstrates either:
+
+-
+The host took actions to maintain a safe listing but a hazard arose due to circumstances outside their control and they did not know about it before the report; or
+
+-
+A significant amount of time has passed between the hazard reports (ex: more than 2 years).
+
+Note: Lack of regular maintenance is not a Reasonable Explanation.
+
+
+
+=====
+
+
+
+|
+Hazard type
+|
+Sub-category
+|
+Severe Hazard example
+|
+Moderate Hazard example
+|
+Non-violating
+
+| Structural hazards | Roof, support beams, or ceiling |
+Roof rafters or support beams that are visibly cracked, broken, or rotting
+
+A roof with severe structural sagging and water damage
+
+A ceiling with large cracks and falling plaster.
+|   |
+Peeling paint
+
+Small, superficial cracks on the ceiling
+
+Visible water stains on a ceiling without evidence of an active leak.
+
+| Flooring defects |
+Large hole in the floor on the second floor
+
+Deteriorated deck with rotting floorboards
+| Uneven pavement that could cause risk of slipping | Slightly uneven flooring or minor floor squeaks.
+
+| Damaged surfaces |   | Countertop or tiles with chipped sharp edges creating a scrape or cut hazard | Small chips or cracks in tiles or countertops
+
+| Fire and electrical hazards | Combustibles and flammable materials |
+Boxes of paper, cardboard, or fabrics are stacked directly against a space heater or radiator
+
+Cleaning solvents or aerosol sprays are stored inside a cabinet directly above a gas stove
+|   |
+Properly stored firewood.
+
+Cleaning supplies stored away from heat.
+
+| Fire safety equipment failure | An out of date, unplugged, or otherwise faulty fire alarm or extinguisher |   | A smoke detector with a low battery warning but still functional.
+
+| Electrical wiring violations | Extension cords used as permanent wiring in permanent structures |   |
+Extension cords plugged in and in use for regular purposes
+
+A power strip being used for normal electronics (ex: laptop, TV, lamp) without overloading
+
+| Electrical infrastructure failure | Electrical fence broken causing electrocution |   | Non-functioning electric fence
+
+| Toxic poisoning hazards | Pesticide exposure |
+Heavy indoor pesticide spraying without proper ventilation
+
+Pesticide powder applied along floors or counters
+|   | Evidence of professional pest control with proper ventilation and cleanup
+
+| Chemical storage | Unlabeled pesticide containers left behind by a host or exterminator |   | Standard household cleaners stored under a sink in sealed containers
+
+| Fumes | Inability to ventilate an area with pervasive paint or chemical fumes | Short exposure to paint or bleach fumes | Smell of paint or cleaning supplies with ability to ventilate the area by opening windows
+
+| Severe contamination hazards | Water supply contamination |
+Bacterial Contamination: Well water has been confirmed to be contaminated with E. coli or other fecal bacteria
+
+Floodwater contamination enters a home's water system
+|   |
+Tap water with slight cloudiness but not confirmed contamination.
+
+Discolored or unusual odor in tap water but no confirmed contamination
+
+| Sewage system failure |
+Sewage backing up into sinks, showers, or bathtubs due to plumbing failure or septic overflow
+
+Methane gas backing up through drain pipes causing sewage smell
+|   |
+Toilet that occasionally runs or needs double flushing
+
+Slow draining with occasional gurgling sounds indicating a partial blockage
+
+| Recreational water sanitation hazard | Hot tubs or spas with poor sanitation, filtration, or maintained at unsafe temperatures |   | Pool or hot tub with slightly cloudy water with proper chemical balance and recent maintenance records available
+
+| Mold contamination | Large areas of black mold covering walls, ceilings, or HVAC systems (outside of commonly seen areas like bathrooms) |   |
+Mildew or mold in a bathroom shower that can be cleaned with household products
+
+A musty smell in a basement due to humidity without significant mold growth
+
+| Crushing hazards | Unsecured furniture or fixture |
+Teetering or visibly leaning bookshelf or wardrobe not attached to the wall.
+
+Overhead shelving that is improperly attached or secured.
+|   |
+Sturdy, four-legged furniture that is not secured to a wall.
+
+A small decorative shelf that is slightly loose on the wall.
+
+Loose cabinet doors or minor fixture instability where there is no reasonable risk of the fixture falling on someone.
+
+Tall bookshelves attached to walls that wobble slightly.
+
+Wall-mounted TV that is slightly loose.
+
+| Utility and appliance hazards | Maintenance failure | A service sticker attached to a gas boiler highlights it has not been serviced in years / is out of date for inspection or replacement. |   |
+Appliances with up-to-date service records and minor cosmetic wear.
+
+Water heater approaching but not past its recommended replacement date.
+
+| Utility and appliance hazards | Kitchen appliance issues | A gas stove or oven is leaking gas |   |
+A dishwasher that does not drain properly.
+
+A refrigerator that runs loudly but works normally.
+
+An electric stove that is poorly functioning or needs repair.
+
+Stove that does not ignite properly but no evidence of a gas leak.
+
+| Utility and appliance hazards | Ventilation obstruction - fireplace/stove | A fireplace or wood stove has a blocked chimney, causing smoke or other fumes to build up indoors |   | Fireplace with minor soot buildup but clear airflow.
+
+| Utility and appliance hazards | Ventilation failure - gas appliance | A gas water heater installed without proper ventilation (ex: exhaust) |   |
+
+| Utility and appliance hazards | Electrical shock - plumbing fixtures |
+Electrocution from shower head
+
+Damaged outlet in a bathroom near water sources
+|   | Properly functioning outlets in a bathroom near water sources.
+
+| Fall, trip, and slip hazards | Outdoor walking surface | Wobbly or deteriorating railing on outdoor staircase. | Uneven pavement, cracked walkways, or lifted paving stones in the driveway or path to the entrance. |
+Well-maintained walkways with minor cosmetic cracks.
+
+Weather conditions causing a slip hazard outside the property but with all requirements necessary to prevent a fall.
+
+| Fall, trip, and slip hazards | Bathroom slip hazards |   | A slippery bathroom floor or shower/bathtub due to lack of a bath mat or anti-slip surface. | Slip and fall in the bathroom, no evidence of faulty objects.
+
+| Fall, trip, and slip hazards | Staircase hazards | Staircase with missing or broken steps above 30” from the floor |   |
+A guest slips down the stairs but there is an appropriate handrail and no faults with the stairs that would increase risk of a fall.
+
+A carpeted staircase reported as a slipping hazard.
+
+| Fall, trip, and slip hazards | Floor covering issues | Unsecured rug on slippery hardwood floors at top of the stairs | Unsecured rug on slippery hardwood floors in a high-traffic area. | A rug that is slightly wrinkled but secured and unlikely to cause a fall.
+
+| Faulty furniture or objects | Cookware defects | Pressure cooker with faulty seal creating an explosion risk. | Cookware with loose handles creating a burn risk. | Pots or pans with minor scratches.
+
+| Faulty furniture or objects | Collapsible furniture failure | Folding or murphy bed with a broken locking mechanism | A folding table with a faulty locking mechanism. | Folding chair that locks securely.
+
+| Faulty furniture or objects | Sharp edge exposure |   | A piece of furniture or wall with exposed or protruding sharp, jagged edges creating a cut risk. | Furniture with non-jagged or rounded corners or properly covered edges.
+
+| Faulty furniture or objects | Glass fixture failure |   |
+A shower or bathtub door (glass) shattered.
+
+Large glass door or window with visible cracks that could shatter.
+
+Broken glass on a surface (i.e. floor or countertop).
+| Glass fixtures with minor scratches but structurally intact.
+
+| Faulty furniture or objects | Normal furniture wear |   |   | Furniture with normal wear but functioning properly.
+
+
+
+=====
+
+
+
+Severe Injury or death on inactive or completed reservations
+
+Reason to transfer
+
+-
+Severe Injury or death of a user, co-traveler, or third party in an inactive or completed reservation
+
+How to transfer
+
+-
+Check if a Host liability insurance (HLI) or Experiences & Services liability insurance (ELI) claim exists for the reservation
+
+-
+If no HLI or ELI claim exists:
+
+-
+Provide the Insurance intake form and ask the user to complete it
+
+-
+After the form is completed, Claims will contact the user directly
+
+-
+The Safety Specialist may then close the Safety case
+
+-
+Refer to the Transfers to Claims workflow (Safety tab) for more details
+
+Moderate Injuries and medical reimbursements
+
+Reasons to transfer
+
+-
+Moderate Injuries
+
+-
+Medical reimbursement requests
+
+-
+Community Crisis Management (CCM) requests to handle the injury and property reimbursement simultaneously
+
+How to transfer
+
+-
+Check if a Host liability insurance (HLI) or Experiences & Services liability insurance (ELI) claim exists for the reservation
+
+-
+If no HLI or ELI claim exists:
+
+-
+Provide the Insurance intake form and ask the user to complete it
+
+-
+After the form is completed, Claims will contact the user directly
+
+-
+Refer to the Transfers to Claims workflow (Safety tab) for more details
+
+-
+Safety will continue with case actions and final enforcement
+
+Host property damage and cleaning reimbursements
+
+Reasons to transfer
+
+-
+Host property damage
+
+-
+Cleaning costs reimbursement requests
+
+How to transfer
+
+-
+Continue the Safety case actions and complete final enforcement
+
+-
+If needed, return to Initial violation assessment and temporary actions to start your investigation
+
+-
+Create a new case and apply the Problems with guests > Reporting an injury or property damage > Host damage protection requests for homes contact reason
+
+-
+Refer to the Transfers to Claims workflow (Safety tab) and apply the correct transfer macro
+
+Guest stolen or damaged property
+
+Reason to transfer
+
+-
+Guest stolen or damaged property
+
+How to transfer
+
+-
+Continue the Safety case actions and complete final enforcement
+
+-
+If needed, return to Initial violation assessment and temporary actions to start your investigation
+
+-
+Create a new case
+
+-
+Select the appropriate contact reason
+
+-
+Apply macro:
+
+-
+Set group: Claims
+
+-
+Who: Host or Guest
+
+-
+Reservation code: Add a relevant reservation code
+
+- The transfer will be blocked if a reservation code is not added.
+
+-
+Add notes and complete the transfer
+
+
+
+=====
+
+
+
+Introduce yourself and ask if the user is comfortable with having the call recorded
+
+-
+Make a call and briefly introduce yourself
+
+-
+Your name
+
+-
+Your department
+
+-
+Ask if the user is comfortable with having the call recorded for quality and training purposes and notify them that we will use the information they share to investigate their report
+
+-
+If they do not consent, stop recording and continue with call
+
+-
+Refer to the Account authentication workflow for more guidance on authentication
+
+-
+Example script:
+
+-
+"Hi, my name is _specialist_. I am calling from Airbnb. Am I speaking with _user_?"
+
+-
+“We received your report about a _insert_listing_safety_concern_ at a recent reservation and we’re calling to gain a better understanding and provide support. Before we begin, I want to let you know that this call is being recorded for training and quality purposes. Are you comfortable with this?”
+
+-
+If they do not consent: Stop recording and continue the call
+
+Confirm immediate safety
+
+-
+Ask whether the reporter is safe:
+
+-
+Example script:“Are you in a safe place, or do you need help relocating to a safe place?”
+
+-
+If needed:
+
+-
+Help with finding a safe place or support rebooking
+
+-
+Refer to the Reservation rebooking for homes workflow
+
+-
+Suggest contacting law enforcement or emergency services for immediate support
+
+Set expectations
+
+Let the reporter know:
+
+-
+You may ask questions to understand the situation so appropriate action can be taken
+
+-
+They can pause or stop the conversation at any time
+
+-
+Messaging or email are also available if preferred
+
+Gather information
+
+-
+Ask questions to clarify the situation and gather evidence
+
+-
+Avoid asking the reporter to repeat details already shared
+
+-
+General question examples:
+
+-
+If you’re comfortable, could you share more about what happened?
+
+-
+When did this occur?
+
+-
+Do you require any immediate assistance from us?
+
+-
+Case specific question examples (only if relevant to the investigation):
+
+-
+What was the nature of the hazard and what was its impact?
+
+-
+Where is the hazard located?
+
+-
+Who was affected by the hazard?
+
+-
+Were any children involved?
+
+-
+Did anyone experience an injury?
+
+-
+If yes:
+
+-
+What type of injury occurred?
+
+-
+Was medical assistance required?
+
+-
+Are there any photos, videos, or documents that could help us understand the hazard?
+
+-
+When requesting documents, ask the user to remove personally identifiable information, such as:
+
+-
+Phone numbers
+
+-
+Email addresses
+
+-
+Home addresses
+
+-
+Personal identification numbers
+
+-
+License or plate numbers
+
+-
+Health details, including medical records
+
+-
+Refer to the  article for more information
+
+-
+Do not ask about police involvement unless the reporter mentions it
+
+-
+If police involvement is mentioned:
+
+-
+Ask for a copy of the police report with personal data removed:
+
+-
+Refer to the  article for more information
+
+-
+If law enforcement wants to contact Airbnb:
+
+-
+Share the LERT Portal link
+
+Explain next steps and close the call
+
+Before ending the call:
+
+-
+Confirm the reporter’s preferred communication channel and email address for follow-up
+
+-
+Explain that you will review the case and take the appropriate action
+
+-
+Example script: “We’ll review the information you’ve shared along with any evidence and determine the appropriate next steps.”
+
+- If the reporter asks that the accused not be contacted:
+
+- Explain that we notify the accused as part of our investigation
+
+-
+If appropriate, reassure the reporter that you or a trusted team member will continue to assist them as needed
+
+-
+Express thanks for their report and helping keep the community safe
+
+
+
+=====
+
+
+
+|
+If the report is
+|
+Use this workflow?
+|
+Use instead
+
+|
+A potential listing safety hazard connected to the listing or areas guests can reasonably access during a reservation (ex: stairwells in a multi-unit building). This includes:
+
+-
+Fire/electrical
+
+-
+Structural
+
+-
+Toxic/poisoning (including gas leaks)
+
+-
+Contamination (ex: unsafe water/sewage)
+
+-
+Unsafe appliances/utilities/amenities
+
+-
+Trip/fall hazards
+
+| Yes | —
+
+| A Break-in (purposeful unauthorized entry/attempted entry from outside into the listing) | Yes | —
+
+| A person confined or trapped (ex: broken lock holding someone in a room; blocked escape route / insufficient means of egress) | Yes | —
+
+| A host wants to cancel a reservation because of an unauthorized occupant (ex: a squatter) or break-in that occurred when there was no active Airbnb reservation | No | Handled by Resolutions per Cancellations by host for homes
+
+| Accessible drugs/pills/pesticide residue found at the listing | Yes (check next column for additional actions) | Drugs (secondary)
+
+|
+Severe mold that could reasonably pose a severe health risk to guests and requires professional removal.
+
+Includes:
+
+-
+Mold is linked to illness, described as black mold, or widespread
+
+| Yes | —
+
+|
+Mold when none of the above factors are present and the report only mention mold
+
+or
+
+Mold is in high-moisture areas like a kitchen or bathroom and can be wiped away
+| No | Handled by Resolutions per On trip support
+
+| Theft or guest property damage (and not a Break-in/not a privacy intrusion) | No |
+Damaged or stolen guest property
+
+| Theft by someone with means of access and a relationship to the host, guest, or property (ex: cleaner, property manager, prior guest with keys/codes/keycards), including accidental intrusion | No | Physical privacy intrusions
+
+| Hosting quality standards (cleanliness, amenities, vermin, misclassified listings, check-in issues, other quality concerns) | No | Ground rules for homes hosts - overview and appeals
+
+| Serious contagious diseases/communicable disease concerns | No | Health and safety requirements
+
+| Removing or revising listings that are prohibited or restricted from Airbnb | No | Restricted & prohibited listings
+
+|
+Malfunctioning/defective amenities (ex: door locks, TV, washer and dryer)
+
+Note: Faulty or incorrectly maintained safety equipment (ex: smoke/carbon monoxide alarms) is a listing safety issue. Review the Severe Hazard definition for more information.
+| No | On Trip Support
+
+| Someone with means of access and a relationship to the host, guest, or property intruding into a non-shared space within a listing | No | Physical privacy intrusions
+
+| A safety incident during a host-run service or experience outside of the homes listing | No | Hosting Safety for services and experiences
+
+| Safety risks unique to individual circumstances (ex: allergies, fear of heights) | No | — (not subject to listing safety enforcement)
+
+| Solely accidental incidents or guest misuse/reckless behavior not resulting from an unsafe feature (ex: guest burns hand while handling a pot of boiling water) | No | — (not subject to listing safety enforcement)
+
+| Risks caused by unforeseeable, uncontrollable events (“Acts of God”) without injury | Maybe | — (not subject to listing safety enforcement, but listings may need to be deactivated until the host fixes any resulting safety hazards. Don’t count any such suspensions as strikes against the host)
+
+
+
+=====
+
+
+
+Cure and confirm requirements met
+
+If the user accepts and completes the required steps:
+
+-
+Apply the Strike flag with note: “[Cure and Confirm] User has been educated on our Listing Safety Policy [Add short description of the hazard and if it’s first/second/third or more occurrences]. Ref case#: INSERT_CASE_NUMBER__, Listing ID: LISTING_ ID, Listing Address: LISTING_ADDRESS, Hazard Reported: SEVERE_MODERATE_INHERENT_BREAKIN, Violation Type: [violation type]”
+
+-
+Remove the CBA flag from the listing and duplicates
+
+-
+Confirm the host did not try to bypass the CBA restriction
+
+-
+Refer to the Connected Accounts with Circumvention risk workflow
+
+-
+Inform the user of case conclusion and warn and resolve:
+
+-
+Apply macro:
+
+-
+If a reporter or homes host requests reimbursement:
+
+-
+Refer to the Claims transfer section
+
+-
+Proceed to Close with the reporter
+
+Cure and confirm requirements not met
+
+If the accused does not reply or complete the steps within 24 hours:
+
+-
+Re-apply the relevant cure and confirm macro:
+
+-
+Listing suspension until risk addressed:
+
+-
+For Break-ins:
+
+-
+For other hazards:
+
+-
+Listing suspension until disclosure:
+
+-
+
+-
+Listing suspension until disclosure and risk addressed:
+
+-
+
+-
+Warn and require policy commitment:
+
+-
+
+-
+Set the case to pending as per the Safety case handling guidelines article > Safety Partner tab >  Pend guidelines section
+
+If the accused does not respond after an additional 24 hours:
+
+-
+Update the CBA flag with note: "[Cure and Confirm] User has failed to C&C on our Listing Safety Policy. [Add Hazard Reported]. Ref case#: [case number]. Listing ID: [listing id], Listing Address: [listing address], Violation Type: [violation type]”
+
+-
+Cancel any remaining reservations
+
+-
+
+-
+Apply macro:
+
+-
+Proceed to Close with the reporter
+
+Respond to pushback on cure and confirm requirement
+
+-
+If the accused pushes back on the cure and confirm request, refer to the Safety case handling guidelines article > Resolution section
+
+-
+Offer technician visit coverage up to $150 USD if no gas leak was confirmed
+
+-
+Request documentation from the host showing a technician has confirmed there is no gas leak
+
+
+
+=====
+
+
+
+|
+Cure and confirm enforcement
+|
+Requirements to cure
+|
+Actions
+
+| Listing suspension until risk addressed |
+Summary
+
+Keep the listing suspended until the host provides documentation showing the safety risk has been properly addressed.
+
+Requirements
+
+-
+Acceptable documentation:
+
+-
+Must be date- or time-stamped after hazard discovery
+
+-
+If professional expertise is needed (electrical, gas, structural): documentation from a professional with expertise specific to the risk reported
+
+-
+If not needed: Clear photo or video showing the hazard is addressed (e.g, an unstable bookshelf is now secured to the wall)
+
+-
+For repeat Break-ins: Professional documentation or photo/video proof that shows enhanced security features, which must clearly address the vulnerabilities related to the Break-ins
+
+Verification of resolution
+
+Prioritize guest safety. Do not lift the suspension until documentation confirms one of the following:
+
+-
+The hazard has been removed
+
+-
+Example: An invoice from a gas fitter confirming a defective gas cooker has been removed and replaced by a functioning one
+
+-
+Appropriate measures have been taken to mitigate the risk
+
+-
+Example: An electrician’s invoice confirming an exposed wire has been covered, or a security technician’s report confirming the installation of increased lighting around entry points
+
+-
+The reported hazard did not present a risk in the first place
+
+-
+Example: A detailed report from local authorities confirming that a listing reported for fire hazard complies with local fire safety regulations
+
+Discretion
+
+If the host provides documentation that does not meet the precise requirements above, but either has a Reasonable Explanation or has otherwise shown that the risk has been addressed, you can approve the Cure and confirm after consulting with a team lead.
+|
+For Break-ins, apply macro:
+
+For other hazards, apply macro:
+
+| Listing suspension until disclosure |
+Summary
+
+Keep the listing suspended until the host adequately discloses the safety hazard.
+
+Requirement
+
+Disclosure must be in the listing description or in-product disclosures.
+
+-
+Disclosure example: “There is an unfenced pool in the yard. Young children should always be supervised when in the pool area.”
+
+| Apply macro:
+
+| Listing suspension until disclosure and risk addressed |
+Summary
+
+Keep the listing suspended until the host adequately discloses the Inherent Hazard and confirms the fixable safety hazard has been addressed.
+
+Requirements
+
+-
+Disclosure must be in the listing description or in-product disclosures
+
+-
+Acceptable documentation must be provided:
+
+-
+Should be date- or time-stamped after hazard discovery
+
+-
+Clear photo or video showing the hazard is addressed (e.g, added drain covers in a pool)
+
+Verification of resolution
+
+Prioritize guest safety. Do not lift the suspension until documentation confirms one of the following:
+
+-
+The hazard has been removed
+
+-
+Appropriate measures have been taken to mitigate the risk
+
+-
+Example: Contractor invoice for installed pool drain covers
+
+-
+The reported hazard did not present a risk in the first place
+
+-
+Example: Inspection report shows that the listing and reported hazard is compliant with local safety codes
+
+| Apply macro:
+
+| Warn and require policy commitment |
+Summary
+
+Keep the listing suspended until the host commits in writing to abide by the What’s expected of hosts policy.
+
+Requirement
+
+The host must provide written confirmation of commitment.
+| Apply macro:
+
+
+
+=====
+
+
+
+- Check if there are any other cases open related to this case:
+
+- Refer to the Nova Case handbook > Case Handling tab > Case ownership and duplicate cases section
+
+- If an appeal has already been submitted and the user was unsuccessful in their appeal, the appeal case will have the Final Decision banner beside the case status.
+
+- If information provided qualifies for an appeal, proceed as per normal appeals flow process
+
+- If the final decision to remain unchanged:
+
+- Document appeals mapping and information reviewed within the notes
+
+- Apply macro:
+
+- Solve the case
+
+- Review user’s repeat appeal for a possible new information and/or change in circumstances
+
+- If the user's account was suspended because they failed to complete the Final warning or Cure and Confirm steps required to reactivate their account
+
+- Move to the Safety tab and follow steps in Final actions - Final warning.
+
+- Check if there is a suspended under investigation flag on the account:
+
+- If there is both a primary suspension and a suspended under investigation for the same incident, redact the suspended under investigation and continue reviewing the appeal of primary removal.
+
+- If there is a tier 4 suspension under investigation which refers to a different incident than the primary flag, proceed to the multiple tier 4 suspension process under the Investigate section.
+
+- If there is only a suspended under investigation flag, treat it as a primary removal and proceed with the appeals flow.
+
+- Evaluate the account to see if it is eligible for Appeal under this workflow:
+
+- Sexual misconduct (sexual assault)
+
+- Security cameras and recording devices
+
+- Violent threats
+
+- Physical assault
+
+- Intimate Partner Violence (Domestic violence)
+
+- Bullying and harassment
+
+- Physical Privacy Intrusions (Privacy violations)
+
+- Sex work
+
+- Trafficking or exploitation (Human trafficking or Child exploitation)
+
+- Vulnerable Populations
+
+- Experience unsafe hosting
+
+- Listing safety (Unsafe Listings)
+
+- Resource Abuse
+
+- Drug policy
+
+- Weapon(s) reported
+
+- Dangerous Animals
+
+- Community Disturbance (Parties and Events)
+
+- If the user is appealing for a listing removal, proceed to the Appeal process section
+
+- Check flags on the listing to find which policy/workflow was violated
+
+- If the user is appealing any primary or secondary combination of the above suspension reasons and do not have any other Tier 4 removals or other Tiers of suspensions:
+
+- Proceed to the Order of operations table for order of reviewing primary and secondary suspensions
+
+- If the user is appealing a primary unsafe listing suspension and they have any other ineligible primary tier 4 suspension on their account:
+
+- Appeal criteria is not met and appeal is denied
+
+- Proceed to the Appeals criteria not met section and follow the steps
+
+- If the user is appealing a primary unsafe listings ghosting and they have a secondary ineligible ghosting Tier 4 on their account
+
+- Review the secondary ghosting under the  article
+
+- Proceed to the Appeals criteria not met section and follow the steps
+
+- If this secondary ghosting was incorrectly applied, remove secondary ghosting and continue to investigate the eligible Tier 4 ghosting.
+
+- If this secondary ghosting was correctly applied, the entire appeal is denied, proceed to the Appeals criteria not met section and follow the steps.
+
+- If the user is appealing a primary unsafe listings ghosting and an ineligible Tier 4 ghosting, the entire appeal is denied:
+
+- Proceed to the Appeals criteria not met section and follow the steps.
+
+- If the user is appealing a unsafe listings suspension (primary or secondary) and they have any other primary suspension (Tier 1, 2 , 3 or X) on their account:
+
+- Appeal criteria is not met and appeal is denied.
+
+- Proceed to the Appeals criteria not met section and follow the steps.
+
+- If the Appeal form submitted is blank, apply macro:
+
+- If the user doesn't respond after 72 hours, apply macro:
+
+- If the user doesn't respond after 24 hours, apply macro:
+
+- Document initial appeals mapping within the notes
+
+- Solve the case
+
+- If the user is unsure what deactivation means or unaware that they have been deactivated:
+
+- For secondary ghosting, apply macro:
+
+- If the user responds confused or frustrated about the decision to remove them from the platform, then the appeal process can begin.
+
+- If the user does not respond within 72 hours
+
+- Document initial appeals mapping within the notes
+
+- Solve the case
+
+- For primary or combination of primary and secondary ghosting:
+
+- Apply macro:
+
+- If the user responds confused or frustrated about the decision to remove them from the platform, then the appeal process can begin.
+
+- If the user does not respond within 72 hours
+
+- Document initial appeals mapping within the notes
+
+- Solve the case
+
+
+
+=====
+
+
+
+| Change log | Published date
+
+| KM-46633: Added "confinement / entrapment - blocked escape routes or insufficient means of egress" > Boundaries section | Srishti | Dec 7, 2026
+
+| KM-45937: Gen info tab > Trust > Except gas leak should be transferred to Safety | Dec 3, 2026
+
+| Asana: Inbox Deprecation project- Macro deprecated: Escalations:: Trust escalation:: Listing safety | Nov 25, 2026
+
+| PN-4177: Removed China-only handling restriction > Safety tab| Srishti | Nov 18, 2026
+
+| TU-19226: Tune up: Set default Translation/Publishing values | Srishti | Oct 30, 2026
+
+| Updated Trust macro in All Teams tab | Quilla | Sep 11, 2026
+
+| PN: 3827: Long-term reservation Phase-2 > Initial violation assessment section> Determine if a reservation should be canceled> Safety tab| Srishti | Sep 2, 2026
+
+| TU-16929: Updated transfer headings to align with style guide> All teams tab | Srishti  | Aug 18, 2026
+
+| KM-46059: Hyperlinked the "No violation found" in Gas leak section > Category definitions and examples > Safety tab | Srishti | Jul 23, 2026
+
+| PN-3129: Pushback changes | Srishti | Jul 10, 2026
+
+| PN-3129: Updated Case handling pend guidelines| Srishti  | Jul 1, 2026
+
+| KM-46003: Removed the line "CN DATA REGULATED user flag or their preferred language is Chinese" > Internal Tier 2 Safety > Safety tab | Srishti | Jun 16, 2026
+
+| KM-45770: During the call> Updated the sentence to "Hi, my name is _agent_. I am calling from Airbnb. Am I speaking with _user_?" > General info tab |Srishti  | Jun 4, 2026
+
+| KM-45648 | Updated Trust case handling in Transfers > Trust section + header revisions | Quilla | Jun 2, 2026
+
+| Updated hazard comparison table in general information tab | Quilla | May 26, 2026
+
+| PN-3103 Listing Safety Optimization > Revamped Safety and General Information tabs | Quilla | Apr 29, 2026
+
+| Safetyhub deprecation| Archived Urgent tab| Janki | Apr 16, 2026
+
+| KM-44681: Communications tab > Accused call guide > Updated point no. 8 > Safety tab | Srishti  | Mar 12, 2026
+
+| Unresponsive usersTTR reduction: Safety tab |Janki | Feb 25, 2026
+
+| OCM-8492: Post launch feedback of pend guidelines > Safety tab| Srishti | Feb 11, 2026
+
+| KM-44188| Urgent tab> How it works—receiving inbound calls and messages> Updated 2nd callout point no 2 and deleted the 2nd point from the workflow section| Srishti | Jan 26, 2026
+
+| KM-43397 | All teams tab > When to transfer to Generali | Corrected wording | Prakriti Pokhrel | Jan 15, 2026
+
+| OCM-7042: Implementation of revised Connected Accounts and Circumvention policy| Srishti | Dec 19, 2025
+
+| OCM-8492 | Safety tab > Pend guidelines updated | Snedden Buthello | Dec 18, 2025
+
+| KM-36843: Added a “Note” Under Safety tab > Final actions section > Note: If the user continues to pushback and you need to apply a final decision | Joyson | Dec 3, 2025
+
+| OCM-7042: Implementation of revised Connected Accounts and Circumvention policy|Janki | Nov 19, 2025
+
+| KM-43765| Made changes to align the workflow as per the KM feedback under enforcement action table and Note accused and reporter section | Snedden Buthello | Nov 18, 2025
+
+| TS consults safety revamp: Removal of TS approval for tailored pushback macro|Janki | Nov 11, 2025
+
+| KM-38680| safety Tab > Note accused and reporter > 2nd point added along with a new macro | Snedden Buthello | Nov 11, 2025
+
+| OCM-6601 | Urgent tab > Receiving an urgent call: Greet and state your role section | Updated references to Transfers (General) since it was archived | Sarah Miller | Nov 3, 2025
+
+| KM-43054: Removed the Transfer steps for Premium Support to specialty team section from All teams tab | Arpit | Oct 7, 2025
+
+| KM-42792:| Safety Tab> Additional support if the reporter is a guest and already left the listing, Additional support if the reporter is a Host, Account removal for Host, Permanent listing removal Changed instructions related to reservation rebooking for internal and partners under| Snedden Buthello | Sep 30, 2025
+
+| OCM-8332 | Safety tab > General case management guidelines | Updated directions for canceled/deactivated/suspended accounts | Prateek Goyal | Sep 26, 2025
+
+| OCM-6601 | Appeals tab | Revised the "When to Transfer to Payment Compliance" section to reference the "Crystal Cleared: Transfers to Payments Compliance" article, following the merger of the Compliance Referral Form wf into that page | Sarah Miller | Sep 25, 2025
+
+| KM-42766 | Safety tab > Initial actions section | Added note for Connected accounts | Prateek Goyal | Sep 23, 2025
+
+| OCM-8340 | Safety tab > Replaced instances of CBA with Cancel as TSP | Prateek Goyal | Sep 17, 2025
+
+| KM-40445: General Information > Updated Boundaries of this workflow and Definitions > Break-in | Aug 6, 2025
+
+| KM-41207: Safety tab > updated When to transfer to Trust section | Aug 4, 2025
+
+| KM-41790 > Safety tab > Assess factors and determine outcome section table > Standard of proof (SOP) Not met >  Examples on standard of proof "Not met" | Jul 14, 2025
+
+
+
+=====
+
+
+
+- For multiple suspensions, there is a limit of three primary suspensions, if a user has four suspensions or more, their appeal criteria is not met and appeal is automatically denied
+
+- Proceed to the Appeals criteria not met section and follow the steps
+
+- Safety contact reasons which can currently be appealed are:
+
+- Sexual misconduct (sexual assault)
+
+- Security cameras and recording devices
+
+- Violent threats
+
+- Physical assault
+
+- Intimate Partner Violence (Domestic violence)
+
+- Bullying and harassment
+
+- Physical Privacy Violence (Privacy violations)
+
+- Sex work
+
+- Trafficking or exploitation (Human trafficking or Child exploitation)
+
+- Vulnerable Populations
+
+- Experience unsafe hosting
+
+- Listing safety (Unsafe Listings)
+
+- Resource Abuse
+
+- Drug policy
+
+- Weapon(s) reported
+
+- Dangerous Animals
+
+- Community Disturbance (Parties and Events)
+
+- If there are multiple tier 4 primary suspensions which can be appealed and TBD:
+
+- Review all the suspensions simultaneously for Inaccurate policy enforcement first
+
+- Determine if all the suspensions should be reversed after this review
+
+- Apply macro:
+
+- If any of the suspensions remain after that review, refer to each of the violations within the one macro
+
+- Apply macro:
+
+- If the user doesn't respond after 72 hours:
+
+- Apply macro:
+
+- If the user doesn't respond after 24 hours:
+
+- Apply macro:
+
+- Document initial appeals mapping in the case notes
+
+- Solve the case
+
+- After completing a review of the Appeals Criteria under Corrected information and Qualifying circumstances, if any of the suspensions remain, communicate the decision to the user
+
+- Apply macro:
+
+- If all suspensions are redacted per Appeals Criteria, communicate reinstatement to the user
+
+- Go to the Final determination section, and apply one of the removal reversed macros under one of the categories which the appeal was successful
+
+- For the other suspension appeals where the appeal(s) were successful too, document the appeal criteria which was met in the case notes
+
+- If each removal was investigated by a Safety Specialist AND each decision to remove was communicated to the user:
+
+- Review all the suspensions simultaneously for Inaccurate policy enforcement first
+
+- If the communicated removal still stands after the Inaccurate policy enforcement review, only request information from the user for the suspension of which they are aware. Do
+
+- Apply macro:
+
+- If the user doesn't respond after 72 hours:
+
+- Apply macro:
+
+- If the user doesn't respond after 24 hours:
+
+- Apply macro:
+
+- Document initial appeals mapping in the case notes
+
+- Solve the case
+
+- If the communicated removal does not qualify for appeal after all reviews, communicate appeal criteria is not met:
+
+- Apply macro:
+
+- If only one of the removals was investigated by a Safety Specialist and therefore only one removal notice was communicated to the user:
+
+- If the communicated removal does qualify for appeal after a complete review, but the second/third suspensions which were not initially investigated require a full investigation, transfer the case to Safety
+
+- Apply macro:
+
+- Change contact reason to the suspension reason for the issue that was not initially fully investigated by a Safety Specialist
+
+- Set group: Safety Tier1
+
+- Add notes and complete the transfer flow
+
+- If the user does qualify to be removed per the  article, proceed to the Appeals criteria not met section and follow the steps
+
+- If a user is appealing a primary suspension due to connections with the actual user who was suspended due to weapon(s) reported, review connections to primary suspended user using the  article
+
+
+
+=====
+
+
+
+Wait until the reporter has checked out before completing the account removal steps below.
+
+-
+Check for reservations as host and guest
+
+-
+Address connected accounts as needed
+
+-
+Refer to the Connected Accounts with Circumvention risk article
+
+-
+Wait until the reporter has checked out, then suspend the account:
+
+-
+Remove any restrictions that were applied during the investigation
+
+-
+Apply a Tier 4: Unsafe Listings suspension
+
+-
+Reactive/proactive: Reactive
+
+-
+Case/queued review (QR): Case
+
+-
+ID for case/queued review (WR): Insert case number
+
+-
+Is this for a reservation, listing or related user?: Homes reservation code
+
+-
+Reservation code, listing, or user: Fill in the reservation code
+
+- Add note: "Listing Safety issue: [Add short description of the hazard and if it’s first/second/third or more occurrences]. Ref case#: [case number]. Listing ID: [listing id], Listing Address: [listing address], Hazard Reported: [SEVERE_MODERATE_INHERENT_BREAKIN], Violation Type: [violation type]"
+
+- Select Add decision to complete the suspension
+
+-
+
+- Inform the accused of account removal
+
+- After active and upcoming reservations have ended or been canceled, and extractions have been successful:
+
+-
+Send the removal macro via email:
+
+-
+Use the same macro for EEA, UK Business, Pro Host, managed account, or professional user flag and country of residence is in the EEA or UK
+
+-
+Send follow up message if your previously communicated in messages:
+
+- Apply macro:
+
+-
+Close the message thread
+
+- Update consulted stakeholders (ex: WhiteGlove, Legal, Comms, Experiences)
+
+-
+If a reporter or homes host requests reimbursement:
+
+- Refer to the Claims transfer section
+
+- Proceed to Close with the reporter
+
+Respond to account removal pushback
+
+- Refer to the Safety case handling guidelines article > Resolution section
+
+
+
+=====
+
+
+
+|
+Appeals categorization
+|
+
+Evidence level
+
+|  |
+Appeals criteria met
+|
+Appeals criteria not met
+
+|
+Inaccurate policy enforcement
+
+|
+For edge case scenario or gray areas, consult with the Community and Commercial Policy team
+
+|
+If appeals criteria is met:
+
+- Apply macro:
+
+- Add note on user profile: User appealed Listing Safety - decision reversed due to inaccurate policy enforcement
+
+- Redact the suspension from the account and/or remove the suspension flag from the listing
+
+- Solve the case
+
+If appeals criteria is met but with a less severe violation:
+
+- Apply macro: and go to the Appeals criteria met - Less severe violation section below for further instructions on amending the macro
+
+|
+If appeals criteria not met:
+
+- Apply macro:
+
+- Add notes with reason
+
+- If user pushes back to removal upheld macro:
+
+- Apply macro:
+
+- If the user pushes back for the second time:
+
+- Apply macro:
+
+- The final decision macro includes a banner beside the case status, indicating that this is the final decision and the decision cannot be reversed at this time.
+
+|
+Corrected information
+
+|
+For edge case scenario or gray areas, consult with the Community and Commercial Policy team
+
+|
+If appeals criteria is met:
+
+- Apply macro:
+
+- Add note on user profile: User appealed Listing Safety - decision reversed due to corrected information
+
+- Redact the suspension from the account and/or remove the suspension flag from the listing
+
+- Solve the case
+
+If appeals criteria is met but with a less severe violation:
+
+- Apply macro: and go to the Appeals criteria met - Less severe violation section below for further instructions on amending the macro
+
+|
+If appeals criteria not met:
+
+- Apply macro:
+
+- Add notes with reason
+
+- If user pushes back to removal upheld macro:
+
+- Apply macro:
+
+- If the user pushes back for the second time:
+
+- Apply macro:
+
+- The final decision macro includes a banner beside the case status, indicating that this is the final decision and the decision cannot be reversed at this time.
+
+|
+Qualifying circumstances
+
+|
+For edge case scenario or gray areas, consult with the Community and Commercial Policy team
+
+|
+If after policy review, appeals criteria is met:
+
+- Apply macro:
+
+- Add note: User appealed Listing Safety - decision reversed
+
+- Redact the suspension and Blocked from making reservations from the user's profile
+
+- Solve the case
+
+If appeals criteria is met but with a less severe violation:
+
+- Apply macro: and go to the Appeals criteria met - Less severe violation section below for further instructions on amending the macro
+
+|
+If appeals criteria not met:
+
+- Apply macro:
+
+- Add notes with reason
+
+- If user pushes back to removal upheld macro:
+
+- Apply macro:
+
+- If the user pushes back for the second time:
+
+- Apply macro:
+
+- The final decision macro includes a banner beside the case status, indicating that this is the final decision and the decision cannot be reversed at this time.
+
+
+
+=====
+
+
+
+|
+Reservation status or request
+|
+Case condition
+|
+Action
+
+|
+
+- Reservation is in progress or starts within 24 hours, and
+
+|
+
+- Initial mapping leads to account removal
+
+|
+
+- Follow the Airbnb-Initiated Cancellations article for listing safety cases
+
+|
+
+- Reservation starts between 24 and 72 hours, and
+
+|
+
+- Listing was temporarily restricted
+
+|
+
+- Cancel the reservation(s) as Trust and Safety with rebooking
+
+- Use the Nova cancellation reasons article to select the correct reason code
+
+- Confirm the rebooking coupon was created:
+
+- Reservations within 72 hours get a rebooking email directing them to rebook
+
+- If the coupon was not created and should have been:
+
+- Create a new coupon for the required amount
+
+- Refer to the article Expense approvals guidelines
+
+- Support the guest with rebooking according to the Reservation rebooking for homes article
+
+|
+
+- Non-violating guest wants to cancel an in-progress reservation
+
+|
+
+- Airbnb-initiated cancellation criteria is not met
+
+|
+
+- Cancel the reservation per the Airbnb-Initiated Cancellations article
+
+- Follow the Reservation rebooking for homes workflow
+
+-
+If the guest requests a refund:
+
+- Let the guest know that a refund decision will depend on the investigation outcome
+
+|
+
+-
+Non-violating guest wants to continue reservation where a hazard has been identified
+
+|
+
+- Airbnb-initiated cancellation criteria is met
+
+| Follow the Airbnb-Initiated Cancellations
+
+
+
+=====
+
+
+
+|
+If the case involves
+|
+Enforcement action
+|
+Notes/qualifiers
+
+| Egregious Disregard for Safety with respect to a Severe Hazard | Account removal | —
+
+| 3 Severe Hazards across host’s listings (over any period of time), unless a Reasonable Explanation applies | Account removal | —
+
+| Safety hazard that is not an Inherent Hazard that results in Severe Injury or death | Listing removal | —
+
+| 2+ Severe Hazards at the same listing, unless a Reasonable Explanation applies | Listing removal | —
+
+| Host added a required safety disclosure after a complaint, then removed it without a Reasonable Explanation | Listing removal | Applies to Inherent or Severe Hazards outside the listing but likely to be accessed by guests
+
+| Severe Hazard (not a correctly maintained Inherent Hazard) that does not result in Severe Injury or death | Cure and confirm: Listing suspension until risk addressed | —
+
+| Severe Hazard outside the listing that guests could access through reasonable use of the listing (ex: common areas outside of the direct control of the host) that can be avoided with disclosure | Cure and confirm: Listing suspension until disclosure |
+These types of hazards should not be considered as part of the host’s total Severe Hazards when deciding enforcement actions
+
+Examples:
+
+-
+Common car parks
+
+-
+Hallways
+
+-
+Staircases in building blocks
+
+| Severe Hazard outside the listing that guests must use to access the listing | Cure and confirm: Listing suspension until risk addressed |
+Example:
+
+An unsafe stairway in a multi-unit building that is the only way to reach the listing
+
+
+
+=====
+
+
+
+|
+Report includes
+|
+Action
+
+|
+Severe Injury or death of a user, co-traveler, minor, or third-party on an active reservation
+| Tier 1 and 2: Transfer to Internal Tier 3 Safety as urgent
+
+| Gas leak | Tier 1: Transfer to Internal Tier 2 Safety as urgent
+
+| Minor involved in the incident (i.e. someone under the age of 18 is injured in a listing safety incident) |
+Tier 1: Transfer as to Internal Tier 2 Safety
+
+If active, transfer as urgent
+
+| Safety issue during a service or experience |
+Tier 1: Transfer to Internal Tier 2 Safety
+
+If active, transfer as urgent
+
+| Legitimate legal or media risk due to the incident |
+Tier 1: Transfer to Internal Tier 2 Safety
+
+If active, transfer as urge
+
+| Premium Support cases | Tier 1: Transfer to Internal Tier 2 Safety
+
+| WhiteGlove users | Tier 1: Transfer as to Internal Tier 2 Safety
+
+
+
+=====
+
+
+
+|
+Enforcement
+|
+Definition
+|
+Action
+
+|
+Cure and Confirm:
+
+Listing suspension until safety risk addressed
+|
+If we suspend a listing until the Host addresses a safety risk, we will lift the suspension only after the Host has provided acceptable documentation showing they have addressed the risk.
+
+- The form of acceptable documentation will vary based on the nature of the safety risk:
+
+- The documentation should be date- or time-stamped to indicate it was made after the hazard was discovered.
+
+- Where professional expertise is required to address the hazard (e.g., electrical, gas, or structural hazards), documentation must be from a professional with expertise specific to the risk reported.
+
+- Where professional expertise is not required to address the hazard, documentation can be a photograph or video that sufficiently shows the hazard has been addressed (ex: an unstable bookshelf has been secured to the wall).
+
+- Where a Host enhances listing security measures in response to repeat break-ins, documentation can be from a professional or a photograph or video that shows the enhanced security features, which should be responsive to the vulnerabilities related to the break-ins.
+
+- When determining whether a Severe Hazard has been adequately addressed, you must prioritize guest safety. This means do not redact the listing suspension until the documentation received shows the hazard has been addressed.
+
+- Acceptable documentation must confirm that one of the following is true:
+
+- Ex: An invoice from a gas fitter confirming that a defective gas cooker has been removed and replaced by a functioning one
+
+- Ex: An electrician’s invoice confirming an exposed wire has been covered, a security technician report confirming the installation of increased lighting around entry points
+
+- Ex: A detailed report from the local authorities confirms that a listing reported for risk of fire hazard complies with local fire safety regulations
+
+- The hazard has been removed
+
+- Appropriate measures have been taken to mitigate the risk
+
+- The reported hazard did not present a risk in the first place
+
+|
+If related to a break-in, apply macro:
+
+For all other hazards, apply macro:
+
+|
+Cure and Confirm:
+
+Listing suspension until disclosure
+|
+If we suspend a listing until the Host discloses a safety hazard, we will lift the suspension after:
+
+The Host has adequately disclosed the safety hazard to guests through the listing description or other in-product disclosures.
+|
+Apply macro:
+
+|
+Cure and Confirm:
+
+Warn the Host of the reported hazard and require commitment to the Policy
+|
+If we suspend a listing until the Host commits to the Listing Safety policy, we will lift the suspension after:
+
+The Host has confirmed that they will abide by the policy.
+|
+Apply macro:
+
+
+
+=====
+
+
+
+|
+Report includes
+|
+Action
+
+| Severe injury or death of a user, co-traveler, minor, or third-party on an inactive or completed reservation
+| Proceed to the Claims transfer section
+
+|
+A listing safety risk with no harm reported, regardless of reservation status
+
+Example: User reports rat poison left on a table after the stay ended, and they are safe
+| Proceed to Trust transfer section
+
+|
+A listing safety risk with no harm reported, regardless of reservation status, and
+
+Other potential violations were reported
+|
+Create a new case and transfer the listing safety risk to Trust
+
+Handle other violations using the relevant workflows
+
+| Account or listing suspension appeal, including when cure and confirm steps were not completed | Proceed to Appeal account suspension article (When to transfer to Safety Appeals section)
+
+
+
+=====
+
+
+
+|
+Evidence
+|
+Standard of proof is met
+|
+Standard of proof is not met
+
+| Clear documentation |
+Photos, videos, or documents showing a hazard.
+
+Examples:
+
+- Photo showing large cracks in a load-bearing wall
+
+- Photo of exposed wiring
+
+- Video showing a teetering bookcase
+
+- Video showing blocked chimney
+
+- Photo showing unsecured pesticides under the kitchen sink
+
+- Photo shows a balcony is 30 or more inches above ground without a railing
+
+- Video shows a pan with a loose handle
+
+|
+Documentation that shows the hazard does not exist.
+
+Example:
+
+- Date- or time-stamped photos or videos taken after the issue was reported, showing there is no hazard
+
+Note:
+
+- For electrical, gas, or structural hazards, documentation should generally come from a qualified professional
+
+- For gas leak reports, proof that the listing is fully electric is sufficient
+
+- Examples:
+
+- Documentation from the local gas company confirming the gas service is terminated (meter removed and the line capped)
+
+- An inspection report
+
+- A final utility bill showing zero usage
+
+| Admissions or statements |
+The host acknowledges the issue in writing, video, or audio—directly or indirectly
+
+Example:
+
+-
+Mention of a faulty smoke alarm in a message thread
+
+|
+The reporter admits in writing, video, or audio that the reported hazard did not occur.
+
+Example:
+
+-
+Guest reports a gas leak but later admits they left the stove on
+
+| Credibility signals |
+Evidence weighs in favor of a violation.
+
+Examples:
+
+-
+The reporter does not have previous false reports, there is no signs of a motivated claim, and the reporter provides a specific and detailed description of the hazard
+
+-
+Third-party testimony supports the reporter’s account
+
+-
+The host has a history of listing safety or quality issues
+
+-
+The host does not provide evidence or testimony to the contrary
+
+|
+Evidence weighs in favor of no violation.
+
+Examples:
+
+-
+The reporter has a track record of false reports and is unable to provide documented evidence of a violation
+
+-
+The report is vague and the reporter is not available for follow-up
+
+
+
+=====
+
+
+
+|
+Hazard type
+|
+Examples
+
+(meant to guide decisions and are not limited to these exact situations)
+
+| Structural |
+
+- Severely cracked load-bearing walls or ceilings
+
+- Unstable buildings, roofs, windows, or other structures that risk collapse
+
+Not a violation without evidence of structural issues:
+
+- Peeling/chipped paint
+
+- Hairline cracks
+
+| Fire and electrical |
+
+-
+Blocked escape routes or insufficient means of egress
+
+-
+Overcrowding or creating a fire hazard
+
+-
+Combustible materials (ex: wood, cloth, kerosene) stored near ignition sources
+
+-
+Faulty or incorrectly maintained smoke/carbon monoxide alarms or fire extinguishers
+
+-
+Missing smoke/carbon monoxide alarms or fire extinguishers that were listed or promised by the host
+
+-
+Improper electrical installation or poor maintenance creating fire or electrocution risk
+
+-
+Extension cords used as permanent wiring
+
+| Toxic poisoning |
+
+-
+Gas leaks or suspected gas leaks
+
+-
+Faulty gas appliances
+
+-
+Unsafe chemical storage or toxic building materials
+
+-
+Unsecured drugs (loose pills) or pesticide residue left accessible to guests
+
+| Contamination |
+
+-
+Contaminated water in a geographic region where it is not common (ex: sewage backflow into water systems, legionella in hot tubs)
+
+-
+Example: Unsafe water in a pool or tub with credible documentation that it's likely to cause Severe Injury or death
+
+-
+Severe mold that poses a significant health risk and requires professional removal
+
+| Crushing |
+
+- Unstable or unsecured heavy objects (ex: teetering bookshelf)
+
+| Utility and appliance |
+
+- Unsafe gas, heating, or ventilation features (ex: blocked chimney, improper venting)
+
+
+
+=====
+
+
+
+Resolve refunds, payouts, and reimbursements
+
+-
+Process applicable refunds or payouts:
+
+-
+Refer to the Safety refund and payout guidelines for reservations article
+
+-
+If the reporter is a host requesting reimbursement for property damage, loss, or additional cleaning:
+
+-
+Refer to the Claims transfer section
+
+-
+For a lock change reimbursement (not related to damage):
+
+-
+Refer to the Safety/Claims - Reimbursements for hosts article
+
+Follow up with the reporter
+
+-
+Apply the correct macro to notify the reporter of the outcome:
+
+-
+If no violation was found:
+
+-
+Apply Note flag with the note: "[Note] Reviewed per the Listing Safety Policy, no enforcement actions taken. Ref case#: [case number]. Listing ID: [listing id], Listing Address: [listing address]”
+
+-
+If a violation was found:
+
+-
+Solve the case
+
+Respond to reporter pushback
+
+- If the reporter pushes back on the outcome, refer to the Safety case handling guidelines article > Resolution section
+
+
+
+=====
+
+
+
+|
+Reservation status or request
+|
+Action
+
+|
+
+- Reservation is in progress or starts within 24 hours, and
+
+- Initial mapping leads to account removal
+
+| Follow the Airbnb-Initiated Cancellations article for listing safety cases
+
+|
+
+- Reservation starts between 24 and 72 hours, and
+
+- Listing was temporarily restricted
+
+|
+
+- Cancel the reservation(s) as Trust and Safety with rebooking
+
+- Use the Nova cancellation reasons article to select the correct reason code
+
+- Confirm the rebooking coupon was created:
+
+- Reservations within 72 hours get a rebooking email directing them to rebook
+
+- If the coupon was not created and should have been:
+
+- Create a new coupon for the required amount
+
+- Refer to the article Expense approvals guidelines
+
+- Support the guest with rebooking according to the Reservation rebooking for homes article
+
+|
+
+- Non-violating guest wants to cancel an in-progress reservation, and
+
+- Airbnb-initiated cancellation criteria is not met
+
+|
+
+- Cancel the reservation per the Airbnb-Initiated Cancellations article
+
+- Follow the Reservation rebooking for homesworkflow
+
+- If the guest requests a refund:
+
+- Let the guest know that a refund decision will depend on the investigation outcome
+
+|
+
+- Reservation is a Monthly stay (28+ nights) OR does not meet Safety Cancellation criteria
+
+|
+
+- If the guest is uncomfortable notifying the host OR wants to leave:
+
+- Support the guest with rebooking using the Reservation rebooking for homesarticle
+
+- Proceed to the Contact the accused section after check-out is confirmed
+
+- If the guest refuses rebooking and wants to stay:
+
+- For severe hazard or investigation mapping to Account Removal: follow the Airbnb-Initiated Cancellations article
+
+- For all other hazard violations: inform the guest we will be investigating due to the severity of the reported hazard, which includes contacting the host:
+
+- Place an outbound call to clearly discuss options
+
+- Apply Macro:
+
+- Proceed to the Contact the accused section
+
+- Once the investigation is complete, do not wait until the guest checkout to solve the case.
+
+
+
+=====
+
+
+
+-
+Apply the correct macro to notify the accused about the incident and provide education:
+
+-
+For Break-ins:
+
+-
+For other safety hazards:
+
+-
+Apply the Strike flag with note: “[Educate] User has been educated on our Listing Safety Policy. [Add short description of the hazard and if it’s first/second/third or more occurrences]. Ref case#: [case number]. Listing ID: [listing id], Listing Address: [listing address], Hazard Reported: [SEVERE_MODERATE_INHERENT_BREAKIN], Violation Type: [violation type]”
+
+-
+Remove the CBA flag from the listing and any duplicates
+
+-
+Confirm the host did not try to bypass the CBA restriction
+
+-
+Refer to the Connected Accounts with Circumvention risk workflow
+
+-
+If a reporter or homes host requests reimbursement:
+
+-
+Refer to the Claims transfer section
+
+- Proceed to Close with the reporter
+
+
+
+=====
+
+
+
+|
+If
+|
+Then
+
+| The accused answers |
+
+-
+After the call, send a recap:
+
+-
+Apply macro:
+
+-
+Cancel reservations based on when the issue is expected to be addressed:
+
+- If the accused provided a timeline within 72 hours, cancel reservations starting before that time
+
+- If no timeline was provided or it exceeds 72 hours, cancel reservations starting within the next 72 hours
+
+-
+Review any evidence shared by the accused
+
+- Proceed to Final violation assessment
+
+| The accused does not answer |
+
+-
+Apply macro:
+
+-
+Set the case to pending as per the Safety case handling guidelines article > Safety Partner tab >  Pend guidelines section
+
+-
+Cancel reservations starting within the next 72 hours
+
+- If it’s a Severe Hazard (ex: gas leak) and the initial mapping leads to Cure and Confirm, proceed to the Cure and Confirm section and send the relevant macro
+
+
+
+=====
+
+
+
+|
+If
+|
+Then
+
+| The reporter answers |
+
+- After the call, complete all immediate support actions
+
+- Refer to the Reservation rebooking for homes article
+
+- Send a follow up message:
+
+- Apply macro:
+
+- Proceed to Contact the accused
+
+| The reporter does not answer |
+
+- Send a follow up message:
+
+- Apply macro:
+
+- Set the case to pending as per the Safety case handling guidelines article > Safety Partner tab >  Pend guidelines section
+
+- Wait 24 hours before calling again
+
+
+
+=====
+
+
+
+|
+If
+|
+Then
+
+| The accused answers |
+
+-
+After the call, send a recap:
+
+-
+Apply macro:
+
+-
+Cancel reservations based on when the issue is expected to be addressed:
+
+- If the accused provided a timeline within 72 hours, cancel reservations starting before that time
+
+- If no timeline was provided or it exceeds 72 hours, cancel reservations starting within the next 72 hours
+
+-
+Review any evidence shared by the accused
+
+- Proceed to Final violation assessment
+
+| The accused does not answer |
+
+-
+Apply macro:
+
+- Cancel reservations starting within the next 72 hours
+
+-
+Set the case to pending as per the Safety case handling guidelines article > Safety Partner tab >  Pend guidelines section
+
+- If it’s a Severe Hazard (ex: gas leak) and the initial mapping leads to Cure and Confirm, proceed to the Cure and Confirm section and send the relevant macro
+
+
+
+=====
+
+
+
+If you determine that restrictions apply, complete the steps below.
+
+-
+Determine the impact:
+
+-
+Multi-unit buildings: Deactivate all listings affected by the hazard (ex: a gas leak in the building would require deactivating all listings in the building)
+
+- All other cases: Deactivate only the reported listing
+
+-
+Deactivate the listing:
+
+- Access the listing page
+
+- Choose Edit status
+
+- Choose Deactivate listing
+
+- Confirm Yes, deactivate it now
+
+- Find Quality > Admin Flags
+
+- Add CBA flag with note: "Safety ongoing investigation. Listing involved in report deactivated. Ref case#: __INSERT_CASE_NUMBER__. Listing ID: [Listing ID]."
+
+- Address duplicate accounts:
+
+- Refer to the Connected Accounts with Circumvention risk article to take action as needed
+
+- Check if any reservations should be canceled:
+
+- Proceed to Cancel active and upcoming reservations
+
+
+
+=====
+
+
+
+|
+Situation
+|
+Action
+
+| If the issue is an emergency in progress |
+
+- Refer to the Emergency in progress article
+
+-
+Submit the EIP & Life Safety Notification Form within 60 minutes of case assignment
+
+-
+Follow the guidance below based on your role:
+
+-
+Partner Tier 1 Safety: Proceed to Internal Tier 2 Safety and complete the transfer steps
+
+- Internal Tier 2 and 3 Safety: Refer to the Stakeholder notification workflow for next steps on life safety assessment
+
+| If the issue is not an emergency in progress | Proceed to Transfers.
+
+
+
+=====
+
+
+
+Report details
+
+-
+Check who reported the issue (ex: guest, host, Pro Host, co-traveler, neighbor, third party)
+
+-
+If law enforcement reported the issue, refer to the Law Enforcement contact article
+
+-
+Identify the accused user
+
+-
+Identify the reported issue (ex: hazard type, location, time, current status)
+
+-
+Check any evidence (ex: photos, videos, documents, police report references)
+
+-
+Use Google search and EXIF data to confirm any photos, videos, or scanned documents are real and not taken from the internet
+
+-
+Confirm if the timestamp matches the report details
+
+Account and case history
+
+-
+Review the call and case notes
+
+-
+Read messages between the parties
+
+-
+Review the Resolution Center case details
+
+-
+Check for prior admin flags or strikes
+
+Review reservation and listing context
+
+-
+Review the listing description, photos, and house rules for disclosed hazards
+
+-
+Use Snapshot to check how the listing appeared when booked
+
+-
+Refer to the Nova reservations user guide for Snapshot information
+
+-
+Check the listing reviews to confirm if the issue was mentioned before
+
+
+
+=====
+
+
+
+|
+If
+|
+Then
+
+| A reservation is in-progress or begins within 24 hours | Follow the Airbnb-Initiated Cancellations article
+
+| Upcoming reservation(s) after 24 hours and up to 7 days |
+
+-
+Cancel the reservation(s) as Trust and Safety with rebooking
+
+-
+Refer to the Nova cancellation reasons article for cancellation reasons
+
+-
+Validate if the rebooking coupon was created
+
+-
+Reservations within 72 hours get a rebooking email directing them to rebook
+
+-
+If the rebooking coupon was not created and it should have been created:
+
+-
+Create a new coupon for the required amount
+
+-
+Refer to the article Expense approvals guidelines
+
+- Support the guest with rebooking according to the Reservation rebooking for homes article
+
+| Upcoming reservation(s) after 7 days | Cancel the reservation(s) as Trust and Safety without rebooking
+
+
+
+=====
+
+
+
+-
+Determine the impact:
+
+-
+Multi-unit buildings: Deactivate all listings affected by the hazard (ex: a gas leak in the building would require deactivating all listings in the building)
+
+- All other cases: Deactivate only the reported listing
+
+-
+Deactivate the listing:
+
+- Access the listing page
+
+- Choose Edit status
+
+- Choose Deactivate listing
+
+- Confirm Yes, deactivate it now
+
+- Find Quality > Admin Flags
+
+- Add CBA flag with note: "Safety ongoing investigation. Listing involved in report deactivated. Ref case#: __INSERT_CASE_NUMBER__. Listing ID: [Listing ID]."
+
+- Address duplicate accounts:
+
+- Refer to the Connected Accounts with Circumvention risk article to take action as needed
+
+-
+
+
+
+=====
+
+
+
+|
+If
+|
+Then
+
+| Enough information is available to map to a violation |
+
+-
+Apply macro:
+
+-
+Proceed to Contact the accused
+
+| Not enough information is available to map to a violation |
+
+- Apply macro:
+
+- Remove the restrictions from accused’s listing
+
+- Solve the case
+
+| Reporter wants to drop the case |
+
+-
+Send a follow up message:
+
+-
+Apply macro:
+
+-
+Continue investigating using the available information
+
+-
+Do not contact the reporter again
+
+-
+Delay contacting the accused until after the guest checks out unless a Severe Hazard was reported
+
+
+
+=====
+
+
+
+Reasons to transfer:
+
+- If there is a pushback from the user about their data rights
+
+- If the request is related to taxes
+
+- If the appealing user's violation no longer qualifies for removal under the removal reason, but does require review by another team (ex: user was ghosted for sex work, but after reviewing the appeal, the incident falls under Non-discrimination policy needing Regulatory Response review): after completing your appeal review, tell the user that we need to review with another team.
+
+Transfer steps:
+
+- If there is pushback from the user about their data rights:
+
+- Apply contact reason:
+
+- For issues related to accessing, porting, or modifying personal data, select Accessing or downloading your personal data
+
+- For issue related to deleting personal data or a user’s account, select Deleting your personal data from Airbnb
+
+- For data privacy violations, select Reporting a data privacy violation
+
+- Apply macro:
+
+- Set group: Rr General Tier1
+
+- When prompted by the transfer guide, select the region in which the user is located (as per the country of residence listed in their Airbnb profile)
+
+- The guide will recommend the correct Rr Data group based on your selection
+
+- If the request is related to taxes:
+
+- Apply contact reason: Collecting local taxes
+
+- Apply macro:
+
+- Set group: Rr General Tier1
+
+- If the appealing user's violation no longer qualifies for removal under the removal reason but requires review by another team (ex: user was ghosted for sex work, but after reviewing the appeal, the incident falls under Non-discrimination policy needing Regulatory Response review): after completing your appeal review, tell the user that we need to review with another team.
+
+- Apply contact reason: Reporting discrimination
+
+- Apply macro:
+
+- Set group: Rr General Tier1
+
+- Add notes and complete the transfer flow
+
+
+
+=====
+
+
+
+|
+If
+|
+Then
+
+| The reporter answers |
+
+-
+After the call, complete all immediate support actions
+
+-
+Refer to the Reservation rebooking for homes article
+
+-
+Send a follow up message:
+
+-
+Apply macro:
+
+- Proceed to Contact the accused
+
+| The reporter does not answer |
+
+-
+Send a follow up message:
+
+- Apply macro:
+
+- Cancel reservations starting within the next 72 hours
+
+-
+Set the case to pending as per the Safety case handling guidelinesarticle > Safety Partner tab >  Pend guidelines section
+
+-
+Wait 24 hours for a response
+
+
+
+=====
+
+
+
+Note: Only provide calls when a final decision determines to reactivate suspended listing or bring the user back to the platform. Calls are not an option during the appeal investigation phase.
+
+- If the user specifically requests a call
+
+- Only provide calls when a final decision determines to bring the user back to the platform. Calls are not an option during the appeal investigation phase.
+
+- Apply macro:
+
+- Make an outbound call only when the final decision has been given via email, not during the appeals process.
+
+- Only make an outbound call to them if the user is allowed back onto the platform—view the Call guide section for assistance.
+
+- If you require further information to complete your investigation after completing the review for Inaccurate policy enforcement
+
+- Apply macro:
+
+- If the user doesn't respond after 72 hours:
+
+- Apply macro:
+
+- If the user doesn't respond after 24 hours:
+
+- Apply macro:
+
+- Document initial appeals mapping within the notes
+
+- Solve the case
+
+- Once the additional information is received from the user to complete the appeals process, the SLA for a final decision is 72 hours.
+
+- Apply macro:
+
+- If you know the SLA of 72 hours will not be / has not been met:
+
+- Decide how much extra time the assessment will take.
+
+- Let the user know that there is an updated timeline.
+
+- Apply macro:
+
+- If the user requests a status update and you require more time to come to a final decision
+
+- Apply macro:
+
+
+
+=====
+
+
+The standard of proof (SOP) is met when it is more likely than not, based on all available evidence, that the violation happened.
+
+-
+Review the available evidence, including:
+
+-
+Statements from the reporter, accused, and witnesses
+
+-
+Supporting documentation
+
+-
+Assess credibility using the information gathered:
+
+-
+Evaluate the consistency and plausibility of statements
+
+-
+Consider each user’s behavior history
+
+-
+Refer to the table below for examples
+
+-
+If you suspect a user submitted a materially and intentionally false report or evidence to manipulate a policy or decision for their benefit:
+
+-
+Refer to the Resource Abuse workflow
+
+-
+Determine whether the standard of proof is met:
+
+-
+Yes: Proceed to Choose final action
+
+-
+No: Proceed to No violation found
+
+- If it is equally likely a Severe Hazard did or did not occur:
+
+- Prioritize guest safety
+
+- Require the host to show that the hazard has been addressed or does not exist
+
+
+
+=====
+
+
+
+Wait until the reporter has checked out before completing the listing removal steps below.
+
+-
+Check for reservations as a host and guest
+
+-
+Address connected accounts as needed
+
+-
+Refer to Connected Accounts with Circumvention risk
+
+-
+Deactivate the listing and duplicates:
+
+-
+Go to Overview in the listing page
+
+-
+Select Edit > Deactivate listing > Yes > Deactivate now
+
+-
+Go to Flag > Admin Flags
+
+-
+Add the CBA flag with note: “Listing Removal due to Listing Safety issue(s). Ref case#: [case number]. Listing ID: [Listing ID]”
+
+-
+Cancel the remaining reservations
+
+-
+
+- Inform the accused of listing removal
+
+- Apply the Strike flag with note: “[Listing Removal] for Listing Safety issue. [Add short description of the hazard and if it’s first/second/third or more occurrences]. Ref case#: [case number], Listing ID: [listing id], Listing Address: [listing address], Hazard Reported: [SEVERE_MODERATE_INHERENT_BREAKIN]”
+
+- Apply macro  to notify the accused
+
+- If a reporter or homes host requests reimbursement:
+
+- Refer to the Claims transfer section
+
+- Proceed to Close with the reporter
+
+Respond to listing removal pushback
+
+-
+Refer to the Safety case handling guidelines article > Resolution section
+
+
+
+=====
+
+
+
+Note: Safety will keep the case and continue investigating unless there is a Severe Injury due to the accident.
+
+- If the reporter is requesting reimbursement for medical services, given the sensitivity of this information, Claims may complete proactive first notice of loss (FNOL)
+
+- Select Contact reason: Problems with guests > Reporting an injury or property damage > Host liability insurance claims for homes
+
+- If there is any property damage or bodily injury from the accident, Safety will provide immediate support actions and then hands the case off to Claims
+
+- For damage only, select contact reason: Problems with guests > Reporting an injury or property damage > Host damage protection requests for homes
+
+- Hotel accommodations booked through Airbnb Travel, LLC are not eligible for reimbursement under the Host damage protection and should not be transferred to Claims. The reservation page will have this banner across them:
+
+- For injury only, select Contact reason: Problems with guests > Reporting an injury or property damage > Host liability insurance claims for homes
+
+- If Host is requesting reimbursement for additional cleaning costs after the reservation has already ended and no other safety issues are reported
+
+- Select contact reason: Problems with guests > Reporting an injury or property damage > Host damage protection requests for homes
+
+- If a case involves property damage or bodily injury in Japan:
+
+- Refer to the Transfers to Claims to determine if the case qualifies for transfer
+
+- Select the Contact reason: Problems with guests > Reporting an injury or property damage > Japan Host Insurance claims
+
+
+
+=====
+
+
+When to contact the accused
+
+Severe Hazards:
+
+- Contact the accused immediately after you attempt to contact the reporter.
+
+Other hazards or violations:
+
+-
+Active cases: Wait until the reporter has checked out and says they are safe.
+
+-
+Inactive or unresponsive cases: Wait until after the reservation end date.
+
+Privacy boundaries
+
+Share only the information needed to describe the reported concern, such as:
+
+-
+Listing name
+
+-
+Reservation associated with the report
+
+-
+The location and description of the reported hazard
+
+Do not share:
+
+-
+The reporter’s name or contact information
+
+-
+The reporter’s identifying details beyond the reservation associated with the report
+
+-
+The reporter’s testimony beyond what is necessary to describe the allegation
+
+- If asked for additional information:
+
+- Explain that you cannot provide more information than has already been shared
+
+- Do not say that this is due to our Privacy Policy
+
+
+
+=====
+
+
+
+|
+Scenario
+|
+Evidence
+|
+Policy treatment
+
+| Forced entry, unclear who did it | Evidence provided of broken lock or the report is otherwise credible | Break-in SOP met
+
+| Unknown person tries to enter through a window at night but failed | No evidence but report is credible based on the reporter’s history | Break-in SOP met
+
+| Unknown person stole something from the guest’s room, but there is no sign of forced entry | Police report supports the story | Break-in SOP met
+
+| Unknown person stole something from the guest’s room, but there is no sign of forced entry | No evidence to support report | Break-in SOP not met
+
+|
+Suspected access due to staff error (ex: cleaner left window open) and someone entered and stole something from their room
+| No evidence to support report | Break-in SOP not met
+
+| Host entered and stole something | — | Map to Physical privacy intrusions
+
+| Cleaner or staff entered and stole something | — | Map to Physical privacy intrusions
+
+
+
+=====
+
+
+
+Use this section to inform the accused that no violation was found.
+
+-
+Notify the accused of the case conclusion:
+
+-
+Apply macro:
+
+-
+Apply the Note flag with note: "[Note] Reviewed per the Listing Safety Policy, no enforcement actions taken. Ref case#: [case number]. Listing ID: [listing id], Listing Address: [listing address]”
+
+-
+Remove the CBA flag from the listing and any duplicates
+
+-
+Confirm the host did not try to bypass the CBA restriction
+
+-
+Refer to the Connected Accounts with Circumvention risk workflow
+
+- Proceed to Close with the reporter
+
+
+
+=====
+
+
+Features inherent to the property, such as high fall or drowning hazards, that are not correctly maintained, should be treated as Severe Hazards and addressed by the host.
+
+Condition
+
+-
+Pool that lacks drain covers
+
+-
+Balcony without railings that has a crumbling floor
+
+-
+Balcony with wobbly or deteriorating railings
+
+-
+Once fixed, disclosure is not needed because a balcony with functional railings is not an Inherent Hazard
+
+-
+Stairs without banisters that have broken steps
+
+-
+Stairs with wobbly or deteriorating banisters
+
+-
+Once fixed, disclosure is not needed because stairs with functional banisters do not represent an Inherent Hazard
+
+-
+Large hole in the second floor wall
+
+-
+Once fixed, disclosure is not needed because there is no longer an Inherent Hazard
+
+If an Inherent Hazard contributes to a Severe Injury or death, and there is a question as to whether it represents a Severe Hazard due to incorrect maintenance (ex: someone falls down stairs with reported wobbly banisters or other potential safety hazards and suffers a Severe Injury), proceed to Consult or notify Community Product Policy (CPP).
+
+
+=====
+
+
+
+Reasons to notify
+
+-
+There are repeated Moderate Hazards across a host’s listings that show a Pattern of Negligence.
+
+-
+Examples:
+
+-
+Core host: 3 or more Moderate Hazards across their listings within 12 months
+
+-
+Pro Host: 6 or more Moderate Hazards across their listings within 12 months
+
+-
+If uncertain or there’s a pattern over a longer period of time, use your discretion in notifying CPP of host accounts that do not meet the criteria above (ex: there’s a pattern over a longer period)
+
+How to notify
+
+-
+Partners: Ask a lead to notify the CPP team via email alias community.policy@airbnb.com
+
+-
+Internal: Notify the CPP team via email alias community.policy@airbnb.com
+
+-
+Include the following information in the email:
+
+-
+The reason for notifying CPP team
+
+-
+A summary of the case, including why it may reflect a Pattern of Negligence
+
+-
+Relevant user history and links
+
+-
+Your preliminary recommendation for CPP’s review
+
+
+
+=====
+
+
+
+Reason to transfer:
+
+-
+If a user files a proactive report of a listing safety risk with no harm reported, transfer the case using the steps below
+
+-
+If other violations were also reported, create a separate case for the proactive report, transfer it to Trust, and continue your Safety investigation.
+
+Do no transfer when:
+
+-
+The report involves a Break-in or other physical security concern
+
+How to transfer:
+
+- Complete any immediate support actions such as rebooking
+
+- Refer to the Reservation rebooking for homes article
+
+-
+Apply macro:
+
+-
+Apply contact reason: Safety, discrimination, and violations reports > Report a personal safety or privacy issue > Other listing safety concern
+
+-
+Add notes:
+
+-
+Reservation Link:
+
+-
+Summary (3 sentences or less):
+
+-
+Any related links:
+
+-
+Complete the transfer
+
+
+
+=====
+
+
+
+- Send the cure and confirm via email
+
+- Inform the user of the cure and confirm steps (per the Cure and Confirm Requirements mentioned in the table below) to be taken by them in order to reactivate their account:
+
+- Apply macro based on the table below
+
+- If the cure and confirm notification is sent via email:
+
+- Inform the user via messaging (if any communication happened over messaging) to refer to the email sent for further actions
+
+- Apply macro:
+
+- Set the case to pending for 48 hours
+
+- If the user replies with an acceptance statement and has completed the cure and confirm steps:
+
+- Apply flag: Strike with note detailing the type of hazard reported: "[Cure and Confirm] User has been educated on our Listing Safety policy. [Add Hazard Reported]. Ref case#: INSERT_CASE_NUMBER__, Listing ID: LISTING_ ID, Hazard Reported: SEVERE_MODERATE_INHERENT_BREAKIN
+
+- Redact flag from the listing as applicable: Blocked from making reservation or CBA flag
+
+- Inform the user of case conclusion and warn and resolve:
+
+- Apply macro:
+
+- Solve the case
+
+- If the user pushes back to cure and confirm, apply macro:
+
+- If the user does not reply or does not complete cure and confirm steps within 48 hours, resend the cure and confirm email:
+
+- Apply macro:
+
+- Set the case to pending for 24 hours
+
+- If the accused has not responded within 24 hours after the second cure and confirm email
+
+- Leave the CBA flag on the listing
+
+- Add note on the account
+
+- Close the case
+
+- If the accused successfully completes the cure and confirm in the future, their listing may be reactivated
+
+
+
+=====
+
+
+
+Reasons to consult
+
+-
+The enforcement decision maps to account removal, and the accused is a Pro Host.
+
+-
+An Inherent Hazard contributes to a Severe Injury or death, and there is a question as to whether it represents a Severe Hazard due to improper maintenance (ex: someone falls down stairs with reported wobbly banisters or other potential safety hazards and suffers a Severe Injury).
+
+Before consulting
+
+-
+Consult with a team lead or team specialist
+
+-
+Confirm restrictions are in place on the accused’s account, such as:
+
+-
+CBA flag
+
+-
+Tier 4: Under Investigation
+
+-
+Blocked from making reservations (BFMR)
+
+-
+Complete contact attempts to the reporter and the accused
+
+How to consult
+
+-
+Follow the Consulting the Community and Product Policy team workflow
+
+-
+Paste the consultation results and recommendation into case notes
+
+-
+Include a screenshot of your consultation or question
+
+-
+Resolve the case based on CPP’s recommendation
+
+
+
+=====
+
+
+
+|
+If the case involves
+|
+Enforcement action
+|
+Notes
+
+| 1st |
+Inform and educate host
+| —
+
+|
+2nd
+| Cure and confirm: Listing suspension until risk addressed |
+Investigate for potential host collusion as well
+
+| 3rd | Listing removal | Investigate for potential host collusion as well
+
+| Host collusion | Account removal | —
+
+
+
+=====
+
+
+
+- Use the information gathered so far to:
+
+- Identify what violation category has been reported
+
+-
+
+- Assess any evidence provided in the initial report
+
+-
+
+- Determine whether the reported issue would violate policy:
+
+- If the reported issue would not violate policy, even if true:
+
+- Discontinue the investigation
+
+- Determine that no violation occurred
+
+- Proceed to No violation found
+
+- If the reported issue may violate policy:
+
+- Tier 1 and 2: Proceed to Apply temporary restrictions
+
+- Tier 3: Proceed to Severe injury or death on active reservations
+
+
+
+=====
+
+
+
+Reasons to transfer
+
+-
+Gas leak
+
+-
+Emergency in progress (EIP)
+
+-
+Minor involved
+
+-
+Includes if a person under the age of 18 was injured or involved in the incident (not just present) or if the reporter expressed concern about the safety of a person under the age of 18 present at the listing
+
+-
+Safety incident during a service or experience
+
+-
+Legitimate legal or media risk due to a reported incident
+
+-
+Refer to the Legal or media threat or contact workflow
+
+How to transfer
+
+
+
+=====
+
+
+A listing safety issue is a potential hazard or unsafe feature at a homes listing. This includes potential hazards involving amenities and common spaces that could reasonably be accessed by guests during a reservation.
+
+Purpose
+
+Use this workflow to:
+
+-
+Review reported listing safety issues
+
+- Take the right enforcement action
+
+When to use
+
+Use this workflow when you receive reports about:
+
+-
+Listing features or amenities that could endanger safety
+
+-
+Structural, fire, electrical, gas, or contamination hazards
+
+-
+Break-ins or unauthorized entries that meet the Break-in definition
+
+-
+Any other listing feature that could cause injury
+
+Refer to the General information tab for the Boundaries of this workflow and Definitions.
+
+
+=====
+
+
+The community member provides compelling new information that suggests specific circumstances which lowers our concern for risk in that specific instance or review of the case against upcoming policy updates or launch lowers our concern for risk. To be eligible for appeal in this category, one of the following must be true:
+
+- Resource abuse: Since the initial report, the Original Reporter has received Listing suspension, an account Strike or has been permanently removed for Resource Abuse, per the Resource Abuse Policy and all of the following are true:
+
+- The original report did not include Documented Proof of Violation
+
+- The appealing user has no previous reports of Safety-related policy violations noted on their account (unless the accused satisfies appeals criteria for those reports)
+
+- The accused submits valid documentation confirming that they have corrected the issue and they have not received any new listing safety violation reports. Acceptable valid documentation includes:
+
+- An official report from local authorities (law enforcement, fire department, safety inspector, etc.) confirming that the listing is safe, refer to the Cure & Confirm table in the Safety Tab
+
+- If the listing was removed because a safety hazard, which resulted in severe injury or death only:
+
+- The listing may be reactivated at Airbnb’s discretion only where:
+
+- The host provides credible third-party professional documentation confirming that there are no safety hazards at the listing; and
+
+- The listing has been reviewed and approved by the Community and Commercial Policy, Legal, Public Policy, and Comms teams
+
+
+
+=====
+
+
+
+|
+Category
+|
+What it means
+|
+Examples
+
+| Severe Hazard | A hazard likely to result in Severe Injury or death if not addressed |
+
+- Gas leak
+
+- Blocked fire exits
+
+- Hazards inherent to a property that are not correctly maintained and risk Severe Injury
+
+| Moderate Hazard | A hazard likely to result in Moderate Injury at worst if not addressed but not a Severe Injury or death |
+
+- Trip hazards
+
+- Faulty furniture
+
+| Inherent Hazard | A feature inherent to the property that carries risk of Severe Injury even when correctly maintained |
+
+-
+Pools
+
+-
+Bodies of water
+
+-
+Cliffs
+
+| Break-in | Purposeful unauthorized entry or attempted entry by someone not associated with the reservation or property—even if nothing is stolen |
+
+- Unknown person tries to enter the listing and there is no evidence they have authorized access
+
+
+
+=====
+
+
+
+Reason to transfer
+
+-
+Severe Injury or death of a user, co-traveler, or third party in an active reservation
+
+How to transfer
+
+-
+Refer to the Stakeholder notification criteria within the Stakeholder notification workflow
+
+-
+Apply macro:
+
+-
+Set group: SAFETY_TIER3_ESC
+
+-
+Add notes and complete the transfer
+
+
+
+=====
+
+
+Accused account canceled or deactivated
+
+Do not contact or engage with the accused account if any of the following apply:
+
+-
+Canceled
+
+-
+Deactivated
+
+-
+Contact information shows deleted
+
+-
+There is a SENSITIVE - DO NOT CONTACT flag in the Nova profile
+
+-
+The account is removed with a primary or secondary suspension for any violation tier and has no active or upcoming reservations
+
+-
+Exception: If the suspension is Tier 4 ("under investigation"), this guidance does not apply
+
+If the account is reactivated or a suspension is lifted during the investigation:
+
+- Resume communication and continue the workflow
+
+- Apply final actions (ex: Ghosting suspension, Strike, or Note flag) and document your investigation as usual
+
+
+
+=====
+
+
+
+- If the user is only secondary suspended, review connections to primary suspended user with the  article
+
+- If the appealing user does not qualify to be removed per the  article , the secondary suspension should be removed. Go to the Final determination section and follow the instructions under Removal reversed - Qualifying circumstances.
+
+- If the appealing user does qualify to be removed per the  article, proceed to the Appeals criteria not met section and follow the steps. (Do not send the Account removal macro in the Connected accounts workflow as well)
+
+- If multiple secondary suspensions exist, review each one of them to determine if they should be upheld. If any of them should be upheld, appeal criteria is not met and appeal is denied. Proceed to the Appeals criteria not met section and follow the steps.
+
+- If the secondary suspension is a duplicate account, treat the case as you would treat a primary suspension appeal, proceed with the appeals flow.
+
+
+
+=====
+
+
+Information has surfaced that changes the enforcement outcome under the Policy (i.e., had this information been provided during the original investigation, the outcome would have been different).
+
+- Additional documentation is provided that falls into the proof that violation did not occur per the Standard of Proof section of the workflow where any of the following are true:
+
+- Ex: The Host is appealing account-level removal and provides documentation confirming that they list and manage the space on behalf of the homeowner, who is responsible for maintaining the physical space. The Accused must not have a pattern of other listing safety issues.
+
+- Ex: The Accused provides link to the Reporter’s Twitter account where they admit to fabricating the report
+
+- Ex: The Accused provides photo documentation confirming that their unfenced balcony is only at a moderate height; 4 ft from the ground
+
+- Ex: The Accused provides documentation from their landlord confirming that they do not have direct control over the common area where the injury occurred and they certify that the condition has been cured by the party with control or that guests will no longer have access to the area
+
+- It releases the Accused from responsibility
+
+- It confirms the absence of a violation
+
+- It confirms a less severe violation categorisation
+
+- It confirms a mitigating or business-specific contextual factors are present
+
+
+
+=====
+
+
+
+|
+Situation
+|
+Guidance
+
+| Initial outreach | Contact the user according to the SLAs defined in Triaging urgent escalations.
+
+| Language barrier |
+Use the Language interpreter service article.
+
+- Let the interpreter know the call may be sensitive in nature and request careful, empathetic translation.
+
+| Case transfer | Refer to the Safety transfers: Hand off and case watch article if a case requires immediate attention at the end of your shift or meets transfer criteria during communication.
+
+| Call procedures | Follow the Inbound and outbound calls (Nova Case)Inbound and outbound calls (Nova Case) article for call authentication and communication best practices.
+
+
+
+=====
+
+
+Safety
+
+Primary owner of this workflow. Handles listing safety hazard reports and takes action to reduce risk (ex: request remediation, restrict listing, document outcome), and routes to the right team when needed.
+
+Claims
+
+Handles cases involving Severe Injury, hospitalization, or death with medical expenses, after immediate safety steps are addressed.
+
+For property damage and Moderate Injuries with medical expenses, Claims handles the reimbursement while Safety continues to manage the case.
+
+Trust
+
+Handles listing safety concerns where no harm has occurred (except gas leak which should be transferred to Safety), when routed per workflow.
+
+Resolutions
+
+Handles complaints about cleanliness and missing/low/non-functioning amenities per On Trip Support.
+
+
+=====
+
+
+Mold
+
+|
+If
+|
+Treat as
+
+| Mold is linked to illness, described as black mold, or widespread  | Severe Hazard
+
+|
+None of the above factors are present and the report only mentions mold, or
+
+Mold is in high-moisture areas like a kitchen or bathroom and can be wiped away
+| This falls outside of listing safety and is handled by the Resolutions team per the On Trip Support workflow
+
+
+
+=====
+
+
+Treat the issue as an emergency in progress if either condition below applies:
+
+-
+Imminent threat
+
+-
+An immediate or imminent threat that could result in death or serious physical harm within the next several hours.
+
+-
+This usually requires urgent action by emergency services, such as medical, fire, or law enforcement.
+
+-
+Examples:
+
+-
+Gas leak
+
+-
+Active fire
+
+-
+Ongoing safety risk
+
+-
+A person presents an ongoing risk to someone’s physical safety in connection with using the Airbnb platform, where Airbnb can influence the outcome.
+
+
+
+=====
+
+
+
+| If standard of proof indicates |
+Enforcement action
+
+| Undisclosed and correctly maintained Inherent Hazard  | Cure and confirm: Listing suspension until disclosure
+
+| Undisclosed and incorrectly maintained Inherent Hazard  | Cure and confirm: Listing suspension until disclosure and risk addressed
+
+| Disclosed but incorrectly maintained Inherent Hazard | Cure and confirm: Listing suspension until risk addressed
+
+
+
+=====
+
+
+The original enforcement outcome is incorrect, either because the policy was applied incorrectly, the evidence was not properly evaluated, or because of a policy update.
+
+To be eligible for appeal in this category, one of the following must be true in an assessment of the case as originally handled:
+
+- The issue type and applicable policy were incorrectly identified and the policy in totality was applied in error (ex: actioning case as a Security cameras and recording devices violation instead of Physical Privacy Intrusion violation issue)
+
+- The violation categorization was incorrectly applied resulting in an enforcement action more aggressive than for accurate category
+
+- The standard of proof was incorrectly applied resulting in a more aggressive enforcement action
+
+- The investigation outcome to an enforcement action was incorrectly mapped resulting in a more aggressive enforcement action
+
+If you determine the user has met the appeals criteria, go to Final determination to take action on their account.
+
+If you determine the appeals criteria is not met for Inaccurate policy enforcement, and you require further information to complete your investigation move to the next section - Investigate and communicate.
+
+
+=====
+
+
+This section contains steps for the following enforcement actions:
+
+-
+Account removal
+
+-
+Listing removal
+
+-
+Cure and confirm
+
+-
+Inform and educate host
+
+-
+No violation found
+
+
+
+=====
+
+
+
+-
+Deactivate the listing, if not already done
+
+-
+
+-
+Send the correct macro from the Cure and confirm requirements table below
+
+-
+Use the user’s preferred communication channel (email or messaging)
+
+-
+Send follow up message if your previously communicated in messages:
+
+-
+Apply macro:
+
+-
+Set the case to pending as per the Safety case handling guidelines article > Safety Partner tab >  Pend guidelines section
+
+
+
+=====
+
+
+
+Apply contact reason: Your account and reviews > Account access and security > Appealing an account suspension or removal
+
+- If the user is: Suspended Tier X: Compliance
+
+- Update the notes with the reason for transfer
+
+- Set the group: Compliance
+
+- Removeall case tags related to any Tier other than Compliance. Ex: T2, T3, T4 tags, any tags referring to Safety, Regulatory Response, or any other area apart from Compliance. Remove any ‘zephyr’ tags or ‘mass action’ tags
+
+- Add case tags: tx_compliance_nr_ghost and tx_compliance
+
+- Complete the transfer flow
+
+- If during the review of the case, you identify any transactions processed by Airbnb which appear to be suspicious or where no legitimate booking reason exists:
+
+-
+Select the Financial Crimes option in the Compliance Referral Form
+
+- As needed, refer to the Transfers to Payments Compliance page
+
+
+
+=====
+
+
+
+|
+Hazard type
+|
+Examples
+
+(meant to guide decisions and are not limited to these exact situations)
+
+| Trip and fall |
+
+- Fall risks under 30 inches (76.2 centimeters)
+
+- Trip or slip hazards (ex: uneven pavement, unsecured rug on slippery hardwood floors in a high-traffic area)
+
+| Object and furniture |
+
+- Faulty furniture or objects (ex: loose pan handles causing a burn risk)
+
+| Chemical and biological |
+
+-
+Undisclosed, unsecured substances likely to cause Moderate Injury (ex: clear soap stored in accessible water bottle)
+
+-
+Pathogens that may result in mild illness (ex: rash from hot tub)
+
+
+
+=====
+
+
+Gas leak
+
+|
+If
+|
+Treat as
+
+| Gas leak is reported or suspected | Severe Hazard
+
+| The report is proven false or due to guest negligence (ex: guest left the stove on) | No violation
+
+| Professional documentation confirms there is no leak. | No violation
+
+
+
+=====
+
+
+
+|
+Order of operations
+
+| Eligible for appeal, secondary suspension only | Review account under the article
+
+| Multiple eligible for appeal, primary tier 4 suspensions | Review all removals under all three Appeal Criteria
+
+| Eligible for appeal primary tier 4 suspension only | Review removal under all three Appeal Criteria (Inaccurate policy enforcement, Corrected Information, Qualifying circumstances)
+
+| Eligible for appeal primary tier 4 suspension and secondary suspension | Review primary removal under all three Appeal Criteria and if any are successful, then review secondary suspension under the article
+
+
+
+=====
+
+
+
+|
+Occurrence of the same hazard at a listing
+|
+Enforcement action
+
+| 1st | Inform and educate host
+
+| 2nd | Cure and confirm: Warn the host of the reported hazard and require policy commitment
+
+| 3rd | Cure and confirm: Listing suspension until risk addressed
+
+
+
+=====
+
+
+Do not contact or engage the accused if any of the following apply to them:
+
+-
+Account is canceled or deactivated
+
+-
+Contact information is deleted
+
+-
+SENSITIVE - DO NOT CONTACT flag is present in the Nova profile
+
+-
+Account is removed with a primary or secondary suspension and has no active or upcoming reservations
+
+-
+Exception: If the suspension is Tier 4 ("under investigation"), the accused may be contacted.
+
+If the account is later reactivated or the suspension is lifted during the investigation, resume communication with the accused and continue the workflow steps as usual.
+
+
+=====
+
+
+
+- Provide immediate rebooking support
+
+- Refer to the Reservation rebooking for homes workflow
+
+- Create the stakeholder notification
+
+- Refer to the Stakeholder notification workflow
+
+- Add Claims to the stakeholder notification thread
+
+- Once Claims is engaged, they will manage the case
+
+
+
+=====
+
+
+
+|
+Contact reason
+|
+Select if
+
+|
+Gas leaks
+|
+A guest reports a gas smell or a gas leak at the listing
+
+|
+Other listing safety concern
+|
+A safety concern, risk, or incident is reportedly caused by unsafe features other than gas leaks
+
+
+
+=====
+
+
+Important:
+
+For appeals cases, choose the contact reason: Your account and reviews > Login, verification, and security > Appealing an account suspension or removal
+
+- Only Specialists who are trained to work appeals cases for Listing Safety should use this workflow
+
+- If you receive an appeal that comes from SOS, handle the case as workflow states below
+
+Note:
+
+- Check if the user has an EEA host tag on their account and mentions P2B or asking about their rights:
+
+- Apply macro:
+
+- Solve the case
+
+- If a user contacts CS to exercise any of the following rights:
+
+- Account or data deletion request
+
+- Data access request
+
+- Data portability request
+
+- Direct them to the Help Center article: How to exercise your data subject rights
+
+
+
+=====
+
+
+
+Reason to transfer:
+
+If there is a risk of serious safety incident scenarios and a related incident has occurred, Safety will investigate the listing safety concerns. This includes, but is not limited to:
+
+- A listing structure is unable to sustain its own weight and that of its occupants and and collapsed during the reservation
+
+- A listing fosters fire hazards and impeded the guest from escaping during a fire
+
+- Gas, electrical, and water appliances aren't safe and the guest was burned, electrocuted, poisoned during the reservation
+
+- A listing design and furnishing creates falls, slips, trips, or crushing hazards and a guest fell down the stairs, was crushed by a door
+
+- Dangerous substances aren't clearly labeled and securely stored and a guest's child ingested rat poison
+
+- Safety equipment doesn't function during a fire/incident, etc.
+
+
+
+=====
+
+
+
+- Use the language "we" rather than “I” during the call
+
+- Listen to the user however there is no need to substantiate or provide additional information
+
+- Don’t allow the call to continue longer than 10 minutes
+
+- "After a thorough review of your appeal and the information you provided, we’ve approved your request to rejoin the Airbnb community."
+
+- If the user is a Host: "Your listings on your account have been automatically reactivated."
+
+- If the user requests more information about the initial accusation: “We understand you are frustrated however we are unable to provide you with any more information."
+
+- If the user is unhappy with compensation given: "We are unable to offer any further reimbursement other than what was previously reimbursed to you. These bookings were canceled based on the information we had at the given time and were taken for the safety of our community."
+
+- Thank the user for speaking with you
+
+
+
+=====
+
+
+
+If the report involves a services reservation at a homes listing:
+
+- Contact the homes host before continuing the investigation
+
+- Apply macro:
+
+- Respond to requests for investigation details from the host
+
+- Apply macro:
+
+- Set the case to pending until the investigation is complete
+
+
+
+=====
+
+
+
+Reasons to transfer:
+
+- If there is an active reservation impacted by a listing safety situation and requires immediate support. Ex:
+
+- When escalating gas leak concerns, change the contact reason from Other listing safety concern to Gas leak
+
+- A gas leak is always urgent, regardless of the reservation status
+
+- The guest was severely injured by electric shock because of the outlet next to the sink
+
+- The guest ate rat poison
+
+- The guest reports that they think there is a gas leak in the listing
+
+- If there is a reactive report of an incident with no Severe Injuries or property damage
+
+-
+Report of a break-in at the listing
+
+- Refer to the definition of Break-in in the General Information tab of this article
+
+
+
+=====
+
+
+
+- For Pro hosts, refer to the Managed and software connected Pro Hosts with a Safety or a Claims case article
+
+- If there is any doubt on enforcement action, reach out your TC or Lead for further support
+
+- Apply flag to the account: Strike with note detailing the type of hazard reported: "[Listing Removal] User has been educated on our Listing Safety Policy [Add Hazard Reported]. Ref case#: INSERT_CASE_NUMBER__, Listing ID: LISTING_ ID, Hazard Reported: SEVERE_MODERATE_INHERENT_BREAKIN”
+
+- Inform accused of the listing removal, apply macro:
+
+- If the accused responds with pushback and/or questions:
+
+- Apply macro:
+
+- Solve the case
+
+
+
+=====
+
+
+
+Temporary safety restrictions may be applied during the investigation to reduce risk to community members.
+
+- Deactivate the affected listings
+
+- Check if active or upcoming reservations must be canceled and cancel as needed
+
+Apply restrictions for:
+
+- Severe Hazards
+
+- Other violations when credible evidence is provided, except in the scenarios below
+
+Do not apply restrictions for:
+
+- First Moderate Hazard
+
+- First Break-in
+
+- No violation found
+
+
+
+=====
+
+
+
+Reason to transfer:
+
+- Reported issue about a listing feature impacts guest's experience but not their safety
+
+- Ex:
+
+- Pieces of glass or loose nails are found on the sofa.
+
+- The wardrobe door is missing.
+
+- Part of the corridor is closed for repairs but the guest can still access the place to stay.
+
+For more information on issues that are handled by the Resolutions 2 team, proceed to the On Trip Support article > General Information tab
+
+
+
+=====
+
+
+
+- Inform the accused about the violation/incident and educate about our policy on listing safety
+
+- If the incident was related to a break-in, apply macro:
+
+- For all other safety hazards, apply macro:
+
+- Apply flag: Strike with note detailing the type of hazard reported: "[Educate] User has been educated on our Listing Safety Policy. [Add Hazard Reported]. Ref case#: INSERT_CASE_NUMBER__, Listing ID: LISTING_ ID, Hazard Reported: SEVERE_MODERATE_INHERENT_BREAKIN
+
+- Redact flag from the listing as applicable: Blocked from making reservation or CBA flag
+
+- Solve the case
+
+
+
+=====
+
+
+
+Reason to transfer:
+
+- If the user files a proactive report of future risks of incidents in a potentially listing safety and no incident is reported.
+
+- Ex: A reservation has been completed and the user is safe, but now they have contacted us saying that there is rat poison left on the table.
+
+- Do not transfer to Trust for reports of break-ins or other physical security concerns.
+
+- If the guest required any further assistance, refer to the Reservation rebooking for homes article
+
+- If the guest does not need any further assistance:
+
+- Thank them for reporting the incident and helping to keep the community safe
+
+- Solve the case
+
+
+
+=====
+
+
+Pro Host guidelines
+
+If a Pro Host’s policy violation results in account removal:
+
+- Consult or notify Community and Product Policy before taking action
+
+- If CPP confirms account removal, update the account manager and stakeholders before taking action
+
+- Refer to the Managed and software connected Pro Hosts with a Safety or a Claims case article
+
+
+
+=====
+
+
+
+- Account holder is a newsworthy figure:
+
+- For our purposes, all people who yield Google News search results are newsworthy figures
+
+- Threatened or known publication of negative information to media outlets or social media where the claimant represents a credible visibility risk. This includes but is not limited to:
+
+- Significant social media presence (i.e. 10k+ followers)
+
+- Regulatory complaint: Any contact made by a public authority or government agency (i.e. form submission, legal complaint, etc.)
+
+- Confirmed media or legal involvement (i.e. already published in the news or if we receive an attorney’s letter)
+
+- Threatened litigation: the claimant is represented by an attorney who indicates a formal complaint will be filed in relation to the case
+
+
+
+=====
+
+
+When requesting documents, ask the user to remove personally identifiable information, such as:
+
+-
+Phone numbers
+
+-
+Email addresses
+
+-
+Home addresses
+
+-
+Personal identification numbers
+
+-
+License or plate numbers
+
+-
+Health details, including medical records
+
+- Refer to the  article for more information.
+
+
+
+=====
+
+
+
+- Inform the user of the case conclusion and that no violation was found, apply macro:
+
+- Apply flag: Note with the note: "[Note] Reviewed per the Listing Safety Policy, no enforcement actions taken. Ref case#: INSERT_CASE_NUMBER__, Listing ID: LISTING_ID”
+
+- Redact flag from the listing as applicable: Blocked from making reservation or CBA flag
+
+- Solve case
+
+Note: If the first report of an unsafe feature mapped to No action, and a second report received was for a similar unsafe feature, this will confirm the first report and should be treated as a second report.
+
+
+
+=====
+
+
+
+- Review the investigation findings
+
+- Assess the final violation category
+
+- If unsure, go the General Information tab for:
+
+- A detailed hazard comparisons guide
+
+- Term definitions
+
+
+
+=====
+
+
+
+- Before taking action on a case, review the report details and relevant account and listing context
+
+-
+When complete or if you identify an emergency in progress or Life Safety incident at any point, proceed to Check for emergencies in progress and Life Safety
+
+
+
+=====
+
+
+
+- For inaccurate policy enforcement: If a reinstated user is a Host seeking compensation for the loss of booking income, a full payout can be given, beginning from the date of the first canceled booking until 14 days later.
+
+- Apply macro:
+
+- There is no compensation for either corrected information or qualifying circumstances.
+
+- Apply macro:
+
+- If the user is unhappy with the amount they were compensated or they were not compensated at all:
+
+- Apply macro:
+
+- Cease communication with users
+
+
+
+=====
+
+
+If a homes host was notified because the service reservation took place in their listing:
+
+-
+Apply macro:
+
+-
+If the homes host asks for investigation details:
+
+- Apply Macro:
+
+
+
+=====
+
+
+Regional requirements apply when canceling reservations
+
+-
+EU or UK (guest country of residence): Refer to the Guest travel insurance - EU/UK workflow.
+
+- Australia (guest country of residence): Refer to the Stay Protection in Australia workflow.
+
+
+
+=====
+
+
+
+- Make sure the contact reason matches the issue
+
+- If the contact reason is Gas leaks, transfer to Internal Tier 2 Safety as urgent
+
+
+
+=====
+
+
+
+Reason to transfer
+
+-
+Mold that does not meet the Severe Hazard criteria
+
+How to transfer
+
+-
+Apply macro:
+
+-
+Set group: Resolution 2
+
+-
+Complete the transfer
+
+
+
+=====
+
+
+Conscious disregard of known risks, extreme lack of maintenance, or conscious decisions that increase safety risks.
+
+Egregious Disregard for Safety may apply in addition to a Severe Hazard when the host knowingly ignores a safety risk.
+
+Examples:
+
+-
+Host ignores serious safety issues raised in reviews or messages
+
+-
+Credible media reports of recurring unsafe conditions (ex: blocked fire exits)
+
+
+
+=====
+
+
+
+Reasons to transfer:
+
+- The listing is in the State of Washington
+
+and
+
+- The Host is requesting reimbursement for:
+
+- Physical loss or damage to their property is caused by the responsible guest, their invitee, or their pet.
+
+- Additional or unexpected cleaning costs are incurred due to the responsible guest's reservation and are caused by the responsible guest, their invitee, or their pet.
+
+- Physical loss or damage to their motor vehicles, watercraft, fine art, or valuables is caused by the responsible guest or their invitee.
+
+
+
+=====
+
+
+If there are any secondary suspensions, review those before communicating the decision to the user. If any of the secondary suspensions remain, proceed to Appeals criteria not met section
+
+Follow the table below to make the final determination.
+
+Note:
+
+- Once you have made your final decision, select Reject or Redact under the Restrictions tab on the Nova Case
+
+- If the user provided any sensitive personally identifiable information in the documentation provided for their appeal, proceed to the Deleting tickets or cases article.
+
+
+
+=====
+
+
+
+- Review the actions taken by the original specialist, including accused and reporter cases.
+
+- Was documentation requested when it should have been?
+
+- Was the information and documentation provided correctly assessed against the standard of proof?
+
+- See the Safety tab for the standard of proof table
+
+- Was the correct enforcement policy applied?
+
+- See the Safety tab for the enforcement table
+
+- Was the violation category correctly identified?
+
+- Context assessment (aggravating/mitigating factors)
+
+- Does the appeal fall under the following criteria mentioned in below sections
+
+
+
+=====
+
+
+Purposeful unauthorized entry or attempted entry by someone not associated with the reservation or listing, and where there is no evidence it is someone with access to the listing.
+
+Not a Break-in
+
+- Entry or attempt by someone with means of access and a relationship to the host, guest, or property (ex: cleaner, property manager, prior guest with keys/codes/keycards), including accidental intrusion.
+
+- The scenario above maps to Physical privacy intrusions.
+
+- If an entry is due to guest negligence (ex: guest left door unlocked), do not count these as a host or listing violation.
+
+
+
+=====
+
+
+Water-related hazard classification
+
+|
+If
+|
+Treat as
+
+| Unsafe water is reported (ex: pool or hot tub water that could result in mild illness) | Moderate Hazard
+
+| Credible documentation shows risk of Severe Injury or death | Severe Hazard
+
+
+
+=====
+
+
+
+- The request is related to an outstanding payout, active listing, upcoming or ongoing reservations that were not initially canceled prior to suspension
+
+- The request is related to an ongoing investigation
+
+- Update the ongoing investigation case that'll remain open with any additional information from the appeals case, and solve the appeals case that's not needed
+
+- Appeals that require full listing safety investigation due to users being unresponsive to the original Specialist
+
+- A legitimate legal or media threat is made due to incident reports
+
+
+
+=====
+
+
+
+- Use the table below to decide when a case should be handled outside of Safety
+
+- Proceed to Initial violation assessment if none of these transfers apply
+
+
+
+=====
+
+
+
+Reporter
+
+-
+Identify missing details required for the investigation, evidence, information, or credibility gaps.
+
+-
+Check available rebooking options in case the reporter wants to leave the listing.
+
+Accused
+
+-
+Review the report and details gathered from the reporter.
+
+-
+Identify any details you need to confirm with the accused.
+
+
+
+=====
+
+
+
+- Safety risks unique to an individual (ex: allergies, fear of heights)
+
+-
+Risks caused by unforeseeable, uncontrollable events (“Acts of God”) without injury
+
+-
+Accidental incidents or guest misuse/reckless behavior not caused by an unsafe feature (ex: guest burns their hand while handling a pot of boiling water)
+
+-
+A guest reports a brick floor is rough and causes calluses when walking barefoot
+
+
+
+=====
+
+
+
+- "After reviewing all of the information provided, our appeals team has decided to uphold our original decision. This is for the safety of our community. We understand you are frustrated however we are unable to provide you with any more information"
+
+- Use the language "we" rather than "I" during the call
+
+- Listen to the user however there is no need to substantiate or provide additional information
+
+- After they have spoken, reiterate that this is the final decision and they are unable to submit another appeal
+
+- Thank the user for speaking with you
+
+
+
+=====
+
+
+Transfer flow
+
+- Transfer case
+
+- Apply macro:
+
+- Apply Contact reason: Safety, discrimination, and violations reports > Report a personal safety or privacy issue > Other listing safety concern
+
+- Add notes:
+
+- + Reservation Link:
+
+- + Summary (3 sentences or less):
+
+- + Any related links:
+
+- Complete the transfer flow
+
+
+
+=====
+
+
+
+-
+Use the table below to decide when to transfer a case to another Safety tier
+
+- Proceed to Transfers to other teams if none of these transfers apply
+
+
+
+=====
+
+
+
+- Contact reason: Problems with guests > Reporting an injury or property damage > Host damage protection requests for homes
+
+- Apply macro:
+
+- Add ticket information:
+
+- Set Group: Claims
+
+- Reservation code: Relevant reservation code
+
+- The escalation will be blocked if there is no reservation code added
+
+- Add notes and complete the transfer flow
+
+
+
+=====
+
+
+Upon review of the appeal, it is established that the violation committed by the appealing user should have warranted a less severe enforcement action.
+
+In the Final determination box use the appropriate macro related to the appeals category which the user is being reinstated under, amend these macros to include language from the macro related to the less severe enforcement action:
+
+
+=====
+
+>Cure and confirm: Listing suspension until disclosure |
+These types of hazards should not be considered as part of the host’s total Severe Hazards when deciding enforcement actions
+
+Examples:
+
+-
+Common car parks
+
+-
+Hallways
+
+-
+Staircases in building blocks
+
+| Severe Hazard outside the listing that guests must use to access the listing |
+
+=====
+
+
+
+- Use the table below to determine if a cancellation is needed
+
+- If none apply, proceed to Communication and information gathering
+
+
+
+=====
+
+
+
+- Use the table below to identify the category that best matches the reported issue
+
+- If needed, compare scenarios and confirm the correct classification below
+
+
+
+=====
+
+
+
+- Apply macro:
+
+-
+Set group: SAFETY_TIER2_ESC
+
+-
+Add notes and transfer the case
+
+
+
+=====
+
+
+
+- Use the table below to determine if a cancellation is needed
+
+- If none apply, proceed to Communication and information gathering
+
+
+
+=====
+
+
+
+- Update the notes with the reason for transfer
+
+- Apply macro: Safety:: Escalate to Internal
+
+- Change Contact reason: Safety, discrimination, and violations reports > Report a personal safety or privacy issue > Unsafe listing
+
+- Set group:
+
+- Safety Tier1 for other listing concerns
+
+- Safety Tier2 for gas leak
+
+- Complete the transfer flow
+
+
+
+=====
+
+
+
+- Apply macro:
+
+- Set group: SAFETY_TIER2
+
+- Add notes and transfer the case
+
+
+
+=====
+
+
+Find detailed hazard comparisons in the General Information tab.
+
+
+=====
+
+
+
+- The user is currently suspended and is making
+
+- Update the note with the reason for transfer
+
+- Apply macro: Safety:: Urgent escalation:: Urgent
+
+- Change Contact reason: Safety, discrimination, and violations reports > Report a personal safety or privacy issue > Violent threats
+
+- Set group: Safety Tier1
+
+- Complete the transfer flow
+
+
+
+=====
+
+
+
+- ID match* + account name match OR FMQ/Profile photo match OR 8 or more points on Fraud trace
+
+- Profile photo hash + account name match + any other virtual or presence signal(s)
+
+- Same first and last name + same DOB + any other virtual or presence signal(s)
+
+- Account name match + Sign-up and booking chronology + any strong virtual or presence signal(s)
+
+- Account holder self-identifies as duplicate (e.x. in communication with CS)
+
+
+
+=====
+
+), this guidance does not apply
+
+If the account is reactivated or a suspension is lifted during the investigation:
+
+- Resume communication and continue the workflow
+
+- Apply final actions (ex: Ghosting suspension, Strike, or Note flag) and document your investigation as usual
+
+
+
+=====
+
+
+
+- Make an outbound call to the accused to make them aware of the report and request any information needed to investigate the case
+
+- If a host asks you to speak with a co-host about the report:
+
+- Contact the co-host to gather details and complete required actions, using the same steps as contacting the accused
+
+
+
+=====
+
+
+Transfer flow
+
+- Apply macro:
+
+- Set group: Resolution 2
+
+- Add notes and complete the transfer flow
+
+Note: During calls, transfer via Warm Transfer, if possible. As needed, refer to the Inbound and outbound calls (Nova Case) workflow > Transfer call tab
+
+
+=====
+
+
+
+- Apply macro:
+
+- Apply relevant contact reason
+
+- Set group: Safety Tier1
+
+- Add notes:
+
+- + Reservation Link:
+
+- + Summary (3 sentences or less):
+
+- + Any related links:
+
+- Complete the transfer flow
+
+
+
+=====
+
+
+Transfers can be identified at different points in the investigation.
+
+-
+Some are clear based on the initial case details.
+
+-
+Others become clear as you gather more information.
+
+
+
+=====
+
+
+
+If the user specifically requests a call:
+
+- Introduce yourself (use your alias name) and state the following:
+
+- Your team
+
+- Calls will be recorded for quality and training purposes and confirm if they agree
+
+- State you are regarding the recent appeal which they submitted
+
+- The call shouldn’t take longer than 10 minutes
+
+
+
+=====
+
+>Claims transfer section
+
+|
+A listing safety risk with no harm reported, regardless of reservation status
+
+Example: User reports rat poison left on a table after the stay ended, and they are safe
+| Proceed to
+
+=====
+
+
+Note: If the user meets the criteria to qualify for an appeal, the appeal will always be assessed to the most up to date policy version (which may have changed since the user was removed)
+
+Anyone who reaches out should be afforded an opportunity to provide new information and have that information considered using most up to date policy and appeals criteria
+
+
+=====
+
+
+
+- Photos, videos, or documents
+
+- If you have photos, videos, or scanned documents:
+
+- Use Google search and EXIF data to confirm they are real and not taken from the internet
+
+- Confirm if the timestamp matches the report details
+
+- Messages between parties
+
+- Third-party testimony
+
+- Fraud trace results
+
+
+
+=====
+
+>Trust transfer section
+
+|
+A listing safety risk with no harm reported, regardless of reservation status, and
+
+Other potential violations were reported
+|
+Create a new case and
+
+=====
+
+>transfer the listing safety risk to Trust
+
+Handle other violations using the relevant workflows
+
+| Account or listing suspension appeal, including when cure and confirm steps were not completed | Proceed to
+
+=====
+
+>Action
+
+| Severe injury or death of a user, co-traveler, minor, or third-party on an inactive or completed reservation
+| Proceed to the
+
+=====
+
+[Note] Reviewed per the Listing Safety Policy, no enforcement actions taken. Ref case#: [case number]. Listing ID: [listing id], Listing Address: [listing address]”
+
+-
+If a violation was found:
+
+=====
+
+
+
+- Apply macro:
+
+- Set group: Safety Tier1
+
+- Add notes
+
+- + Reservation Link:
+
+- + Summary (3 sentences or less):
+
+- + Any related links:
+
+- Add notes and complete the transfer flow
+
+
+
+=====
+
+>Cure and confirm: Listing suspension until risk addressed | —
+
+| Severe Hazard outside the listing that guests could access through reasonable use of the listing (ex: common areas outside of the direct control of the host) that can be avoided with disclosure |
+
+=====
+
+
+Assess credibility by considering whether:
+
+- The reporter and accused statements are consistent
+
+- Either party has a history of false reports or complaints
+
+- The allegation appears retaliatory (ex: after a negative review or complaint)
+
+- Additional evidence supports or contradicts the report
+
+
+
+=====
+
+), the accused may be contacted.
+
+If the account is later reactivated or the suspension is lifted during the investigation, resume communication with the accused and continue the workflow steps as usual.
+
+
+
+=====
+
+>If it is equally likely a Severe Hazard did or did not occur:
+
+- Prioritize guest safety
+
+- Require the host to show that the hazard has been addressed or does not exist
+
+
+
+=====
+
+>Cure and confirm: Listing suspension until risk addressed |
+Example:
+
+An unsafe stairway in a multi-unit building that is the only way to reach the listing
+
+
+
+=====
+
+>Safety/Claims - Reimbursements for hosts article
+
+Follow up with the reporter
+
+-
+Apply the correct macro to notify the reporter of the outcome:
+
+-
+If no violation was found:
+
+=====
+
+
+Always treat as a Severe Hazard when the underlying risk could reasonably result in Severe Injury or death, even if the reported outcome is only a Moderate Injury.
+
+Example: Exposed wiring that results in a minor shock is still a Severe Hazard due to the risk of Severe Injury or death.
+
+
+=====
+
+>EIP & Life Safety Notification Form within 60 minutes of case assignment
+
+-
+Follow the guidance below based on your role:
+
+-
+Partner Tier 1 Safety: Proceed to
+
+=====
+
+>Internal Tier 2 Safety as urgent
+
+| Minor involved in the incident (i.e. someone under the age of 18 is injured in a listing safety incident) |
+Tier 1: Transfer as to
+
+=====
+
+>Action
+
+|
+Severe Injury or death of a user, co-traveler, minor, or third-party on an active reservation
+| Tier 1 and 2: Transfer to
+
+=====
+
+>Consult or notify Community and Product Policy before taking action
+
+- If CPP confirms account removal, update the account manager and stakeholders before taking action
+
+- Refer to the
+
+=====
+
+>Suggestions will show after typing in the search input. Use the up and down arrows to review. Use enter to select. If the selection is a phrase, that phrase will be submitted to search. If the suggestion is a link, the browser will navigate to that page.
+
+
+
+=====
+
+>
+
+- Determine whether the reported issue would violate policy:
+
+- If the reported issue would not violate policy, even if true:
+
+- Discontinue the investigation
+
+- Determine that no violation occurred
+
+- Proceed to
+
+=====
+
+>Internal Tier 2 Safety
+
+If active, transfer as urgent
+
+| Legitimate legal or media risk due to the incident |
+Tier 1: Transfer to
+
+=====
+
+>Stakeholder notification workflow for next steps on life safety assessment
+
+| If the issue is not an emergency in progress | Proceed to
+
+=====
+
+>Safety refund and payout guidelines for reservations article
+
+-
+If the reporter is a host requesting reimbursement for property damage, loss, or additional cleaning:
+
+-
+Refer to the
+
+=====
+
+>Listing removal | Applies to Inherent or Severe Hazards outside the listing but likely to be accessed by guests
+
+| Severe Hazard (not a correctly maintained Inherent Hazard) that does not result in Severe Injury or death |
+
+=====
+
+>Resource Abuse workflow
+
+-
+Determine whether the standard of proof is met:
+
+-
+Yes: Proceed to Choose final action
+
+-
+No: Proceed to
+
+=====
+
+>Internal Tier 2 Safety
+
+If active, transfer as urge
+
+| Premium Support cases | Tier 1: Transfer to
+
+=====
+
+>
+
+If active, transfer as urgent
+
+| Safety issue during a service or experience |
+Tier 1: Transfer to
+
+=====
+
+>A safety concern, risk, or incident is reportedly caused by unsafe features other than gas leaks
+
+
+
+=====
+
+>hazard comparisons in the General Information tab.
+
+
+
+=====
+
+>
+
+-
+Solve the case
+
+Respond to reporter pushback
+
+- If the reporter pushes back on the outcome, refer to the
+
+=====
+
+>review the report details and relevant account and listing context
+
+-
+When complete or if you identify an emergency in progress or Life Safety incident at any point, proceed to
+
+=====
+
+>Internal Tier 2 Safety and complete the transfer steps
+
+- Internal Tier 2 and 3 Safety: Refer to the
+
+=====
+
+
+
+- Admin flags or strikes for both parties
+
+- Prior cases involving the parties, including cases filed by either
+
+- Account age and past platform usage
+
+- Public and private review feedback
+
+
+
+=====
+
+
+Only evaluate cancellations if the accused has active or upcoming reservations within the next 72 hours to allow time to complete the investigation.
+
+
+=====
+
+>Claims transfer section
+
+-
+For a lock change reimbursement (not related to damage):
+
+-
+Refer to the
+
+=====
+
+>Cure and confirm: Listing suspension until risk addressed |
+Investigate for potential host collusion as well
+
+| 3rd |
+
+=====
+
+>Appeal account suspension article (When to transfer to Safety Appeals section)
+
+
+
+=====
+
+
+After the investigation, use this section to:
+
+- Identify the correct violation category
+
+- Check if standard of proof is met
+
+- Choose the right enforcement action
+
+
+
+=====
+
+
+Make an outbound call to the reporter to acknowledge the report and collect the information needed to investigate the case.
+
+
+=====
+
+
+Use this section when an investigation leads to account or listing removal and we need to cancel upcoming reservations.
+
+
+=====
+
+
+
+- Create a separate case and transfer it to the Claims team by following the instruction in Transfers to Claims
+

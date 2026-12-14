@@ -1,0 +1,4438 @@
+
+
+|
+Term
+|
+Definition
+|
+Non-exhaustive list of examples
+
+|
+Endangerment
+|
+An action by or involving a user that places a Vulnerable Individual or animal in a position where they are more likely than not to experience Severe Injury.
+|
+Endangerment may include:
+
+-
+Drunk driving with a Vulnerable Individual aboard
+
+-
+Kidnapping (unless the accused is not a Caregiver)
+
+-
+Exposing a Vulnerable Individual to dangerous illegal activity (e.g., arson, drug use in their presence)
+
+-
+Leaving hazardous substances, medications, firearms, or chemicals within a Child's reach
+
+-
+Pointing a firearm at a Vulnerable Individual "as a joke"
+
+-
+Unsecured power tools near a Child too young to understand they shouldn't touch or play with them
+
+-
+Child unsupervised near an unfenced or elevated drop
+
+-
+Animal fighting
+
+-
+Keeping a dog chained up outside in extreme weather
+
+Endangerment does not include these non-violating examples:
+
+-
+Smoking a cigarette near a Child
+
+-
+No bike helmet on a bike ride
+
+-
+Pool swimming with a lifeguard present
+
+-
+Contact sports without protective gear
+
+-
+Briefly stepping away in a safe, crowded venue
+
+-
+Climbing low playground equipment or trees
+
+-
+Dog left in a temperature-controlled vehicle during a short errand
+
+|
+Neglect
+|
+Failure by a Caregiver to provide necessary food, clothing, shelter, supervision, or medical care to a Vulnerable Individual or animal.
+
+Severity is split into Moderate and Severe below.
+|
+Neglect does not include:
+
+-
+Damaged clothing
+
+-
+Non-nutritious food
+
+-
+Independent activities appropriate to the Vulnerable Individual's maturity and physical condition (e.g., solo outdoor play, traveling short distances)
+
+-
+Sunburn from minimal supervision
+
+-
+Minor bruises or scrapes from unsupervised outdoor play
+
+-
+Leaving a pet with a capable host or neighbor
+
+-
+Withholding non-essential or luxury comforts (e.g. video games, toys or a party dress)
+
+-
+Briefly leaving a child with a consenting, capable adult
+
+-
+A Child skipping a meal by choice
+
+-
+Momentary distraction during safe independent play
+
+-
+Staying up past bedtime
+
+-
+Ill-fitting but weather-appropriate clothing
+
+Age and neglect determinations:
+
+No single factor, including age, should determine whether Neglect occurred. specialists should weigh:
+
+-
+If the Vulnerable Individual can help themselves or call for help if something goes wrong;
+
+-
+The length of the Caregiver’s absence and how physically close they are if the Vulnerable Individual needs them; and
+
+-
+The environment the Vulnerable Individual is left in.
+
+Ex: Caregiver crosses the street quickly to get a ball while his 1 and 2 year olds are in a gated area inside the listing
+
+- Investigation:  Momentary departure and low-risk environment.
+
+- Outcome: No Neglect
+
+Ex: Caregiver leaves a 10 year old alone overnight, but with a phone and list of emergency numbers.
+
+- Investigation: Lengthy absence and the Caregiver has left the property, such that they aren’t quickly accessible to the Child if needed. However, the Child is old enough to understand risks and call for help or help themself if needed.
+
+- Outcome: Moderate Neglect
+
+Ex: Caregiver leaves her 5 year old alone in the listing for two hours to run errands.
+
+- Investigation: This is a genuine absence from the listing, the 5 year old is too young to help themself should something happen, and the Caregiver is gone for a long time.
+
+- Outcome: Severe Neglect
+
+|
+Moderate Neglect
+
+|
+Neglect by a Caregiver that is not likely to result in Severe Injury.
+
+Note: If the SOP is met but the reported behavior does not clearly map to Severe Neglect, treat it as Moderate Neglect.
+
+Use Severe Neglect only for the especially serious cases along the lines described below.
+|
+Moderate Neglect may include:
+
+-
+Leaving a 10 year old at the Airbnb unsupervised overnight (7:00 PM-7:00 AM)
+
+-
+Note: Leaving a teen overnight would not be a violation
+
+-
+Booking a reservation with a Vulnerable Individual or animal without providing regular care
+
+- Leaving an animal unattended in a hot car (no medical assistance needed)
+
+-
+Leaving a dog alone for a day without water
+
+-
+Relying on the host for extended childcare without their consent, instead of arranging supervision
+
+-
+Unreasonably delaying replacement of broken glasses or hearing aid
+
+-
+Failing to administer non-emergency medication
+
+-
+Inadequate (but not dangerous) cold-weather clothing in cool weather
+
+|
+Severe Neglect
+|
+Neglect by a Caregiver that has resulted in, or is likely to result in, Severe Injury.
+
+Note: If the SOP is met but the reported behavior does not clearly map to Severe Neglect, treat it as Moderate Neglect.
+
+Use Severe Neglect only for the especially serious cases described here.
+|
+Severe Neglect may include:
+
+- Leaving an infant or toddler unattended in a hot car
+
+- Leaving an animal unattended in a hot car to the point where it needs medical assistance
+
+-
+A Caregiver leaves a Vulnerable Adult at an unfamiliar listing for the entire day, leading to them falling down an open staircase
+
+-
+Abandonment (left with no supervision and no clear plan to return )
+
+-
+Inadequate supervision in an Unsafe Environment
+
+-
+Withholding food or water when it is needed (e.g. signs of severe malnourishment) and accessible
+
+-
+Withholding urgent medical attention (e.g., epi-pen, insulin), resulting in severe injury
+
+-
+Hypothermia or heat stroke from exposure without adequate clothing, shade, or water
+
+-
+Failing to treat an obviously broken bone
+
+-
+Puppy mills (dogs used for breeding not receiving adequate nutrition or medical attention)
+
+-
+Animal hoarding (animals kept in overcrowded and unsanitary conditions)
+
+Severe Neglect does not include these non-violating examples:
+
+-
+Leaving a 6 year old inside watching TV for an hour while the Caregiver is outside by the pool
+
+-
+Leaving a 2 year old playing in a gated, child-proofed room for 20 minutes while the Caregiver plays with the dog outside
+
+-
+Leaving a 9 year old alone for 2 hours while they’re asleep at night
+
+
+
+=====
+
+
+
+Identify connected accounts
+
+-
+Check the accused’s account for Fraud Trace to identify and take action on connected accounts
+
+-
+If the accused is not an account holder, refer to the Connected Accounts with Circumvention risk workflow to determine whether to take action on the associated account holder’s account
+
+Cancel reservations
+
+-
+For homes, take action per the table below:
+
+-
+
+-
+For Services and Experiences:
+
+-
+Cancel the reservation(s) as TSP with a full refund
+
+-
+Apply cancellation reason: Trust and Safety without rebooking per the Nova cancellation reasons article
+
+-
+For account removals of Pro Hosts:
+
+-
+Consult Community and Product Policy (CPP)before taking action
+
+-
+If CPP confirms removal, notify the account manager and stakeholders first
+
+-
+Refer to Managed and software connected Pro Hosts with a Safety or a Claims case
+
+Suspend the account
+
+-
+Remove flag: CBA or BFMR flag as applicable
+
+-
+Apply the relevant suspension based on who experienced the reported Neglect or Endangerment:
+
+-
+Child: Tier 4: Vulnerable Population - Child abuse
+
+- Vulnerable Adult: Tier 4: Vulnerable Population - Adult abuse
+
+- Animal: Tier 4: Vulnerable Population - Animal abuse
+
+-
+Reactive/proactive: Reactive
+
+-
+Case/queued review (QR): Case
+
+-
+ID for case/queued review: Insert case number
+
+-
+Add note: “[Account Removal] Neglect and Endangerment policy violation. [Add short description of the incident and number of occurrences]. Ref case#: [Case_Number].”
+
+-
+Select Add decision to complete the suspension
+
+Notify the accused
+
+-
+Inform the accused of the account removal:
+
+-
+First by email:
+
+-
+Apply macro:
+
+-
+Then through messages:
+
+-
+Apply macro:
+
+-
+Close the message thread after notification
+
+-
+If the accused pushes back on the enforcement:
+
+-
+Refer to Safety case handling guidelines > Resolution
+
+-
+Proceed to Close with the reporter
+
+
+
+=====
+
+
+
+|
+Term
+|
+Definition
+|
+Examples
+
+|
+Accused
+|
+An individual named by a reporting party as the perpetrator of the alleged event
+|
+—
+
+|
+Caregiver
+|
+A family member, legal guardian, or individual formally or informally empowered by a family member, court, or other legal or administrative authority to look after a Vulnerable Individual or animal.
+|
+Caregivers may include:
+
+-
+Parent, legal guardian, or foster parent
+
+-
+Conservator or power-of-attorney holder
+
+-
+Licensed home health aide
+
+-
+Hired nanny, babysitter, or pet sitter
+
+-
+Co-traveler, friend, or adult sibling who agreed to supervise, even temporarily
+
+Caregivers do not include:
+
+-
+Anyone (host, co-traveler, neighbor, other guest, etc.) who has not agreed to any care responsibility
+
+|
+Child
+|
+An individual less than 18 years old.
+|
+—
+
+|
+European Economic Area Business Host
+|
+The Host has a Pro Host, EEA business Host, Key account, Managed Account (including Tier 1, Managed Tier 2, vacation rental), or other professional user flag
+
+and
+
+Their country of residence is:
+
+-
+Austria
+
+-
+Belgium
+
+-
+Bulgaria
+
+-
+Croatia
+
+-
+Republic of Cyprus
+
+-
+Czech Republic
+
+-
+Denmark
+
+-
+Estonia
+
+-
+Finland
+
+-
+France
+
+-
+Germany
+
+-
+Greece
+
+-
+Hungary
+
+-
+Iceland
+
+-
+Ireland
+
+-
+Italy
+
+-
+Latvia
+
+-
+Liechtenstein
+
+-
+Lithuania
+
+-
+Luxembourg
+
+-
+Malta
+
+-
+Netherlands
+
+-
+Norway
+
+-
+Poland
+
+-
+Portugal
+
+-
+Romania
+
+-
+Slovakia
+
+-
+Slovenia
+
+-
+Spain
+
+-
+Sweden
+
+-
+Switzerland
+
+-
+UK
+
+|
+—
+
+|
+Pro Host
+|
+A host meeting at least one of the following conditions:
+
+-
+One or more listings connected through property-management software (API)
+
+-
+One or more listings are traditional hospitality listings (ex: hotel, boutique hotel, nature lodge)
+
+-
+One or more listings are managed by an Airbnb Host Management Company partner
+
+-
+HMC email domain: the user's email domain is associated with a known HMC partner
+
+-
+For the full list of HCM email domains, visit the list of HMCs
+
+-
+Host has 6+ active listings on our platform
+
+|
+Pro Hosts may include:
+
+-
+Property managers
+
+-
+Hotel and serviced apartment operators
+
+-
+Innkeepers
+
+-
+Bed and breakfast owners
+
+-
+Realtors with rental properties on the site
+
+|
+Reporter
+| Any person who reports a violation or suspected violation.  |
+—
+
+|
+Vulnerable Adult
+|
+An individual 18 years or older with a functional, mental, or physical inability to care for themselves (e.g., due to old age, developmental disability, brain damage, or mental illness).
+|
+—
+
+
+
+=====
+
+
+Use the table below to identify the highest applicable violation and its enforcement action.
+
+Accidents versus Neglect or Endangerment
+
+Be careful to distinguish accidents from Neglect or Endangerment.
+
+- Accident: A Caregiver makes a brief, one-time mistake, and there is no pattern of unsafe behavior. This is not a violation of this policy.
+
+- Ex: A guest arrives with their dog at check-in, runs inside quickly to get the lockbox code and realizes they left the car window up. They go straight back for the dog.
+
+- Neglect or Endangerment: A Caregiver leaves a Vulnerable Individual or animal exposed to a clear danger without watching them or removing the danger.
+
+- Ex: A guest leaves their dog in a car on a hot day for an extended period of time while they go to the beach.
+
+When classifying Neglect violations
+
+-
+No single factor, including age, should determine whether neglect occurred. Specialists should weigh:
+
+-
+If the Vulnerable Individual can help themselves or call for help if something goes wrong;
+
+-
+The length of the Caregiver’s absence and how physically close they are if the Vulnerable Individual needs them; and
+
+-
+The environment the Vulnerable Individual is left in.
+
+-
+Ex: Caregiver crosses the street quickly to get a ball while his 1 and 2 year olds are in a gated area inside the listing
+
+-
+Investigation: Momentary departure and low-risk environment.
+
+-
+Outcome: No Neglect
+
+-
+If the SOP is met but the reported behavior does not clearly map to Severe Neglect, treat it as Moderate Neglect.
+
+-
+Use Severe Neglect only for the especially serious cases along the lines described in the General information tab > Violations.
+
+When determining the offense count
+
+- Only count Neglect and Endangerment policy violations that happened on or after 30 September 2026 when deciding how many offenses a user has.
+
+- Violations dated before this date do not add to the offense count.
+
+- However, violations dated before 30 September 2026 should still be considered as part of the user's overall history on the platform when determining whether the SOP has been met.
+
+- Ex: A host has one violation involving Moderate Neglect in 2024 (before policy launch) and one similar violation in 2026 (after launch).
+
+- Investigation: The 2024 violation predates the policy launch date, so it is excluded from the offense count, but it is still part of the host's platform history.
+
+- Outcome: The 2026 violation counts as the host's first offense, not their second. The 2024 violation still weighs in favor of the SOP being met.
+
+Required consultations and notifications
+
+-
+Consult Community and Product Policy (CPP) if:
+
+-
+The SOP is not met, but the case involves a Child or Vulnerable Adult.
+
+-
+The enforcement decision maps to the account removal of a Pro Host.
+
+-
+The report alleges that a Caregiver improperly used a Vulnerable Individual’s funds, property, or assets.
+
+-
+For a Severe and Moderate violations involving a Child:
+
+-
+Notify Law Enforcement Operations (LE Ops) by submitting the LERT Call Out Requests form.
+
+If the SOP is not met
+
+-
+After completing any required CPP consultation, proceed to No violation.
+
+
+
+=====
+
+
+
+|
+Term
+|
+Definition
+|
+Examples
+
+|
+Life Safety incident
+|
+Any situation where we have reason to believe that a human being presents an ongoing risk to the physical safety of another human being in connection with using the Airbnb platform.
+|
+—
+
+|
+Severe Injury
+|
+An injury that generally requires overnight hospitalization.
+
+Actions that cause Severe Injury may differ for a Child and Vulnerable Adult.
+|
+Severe Injuries may include:
+
+-
+Deep open wounds
+
+-
+Dismemberment
+
+-
+Crushing injuries
+
+-
+Multiple fractures
+
+-
+Suffocation or poisoning causing a loss of consciousness
+
+-
+Severe burns
+
+-
+Internal organ damage requiring surgery
+
+-
+Spinal cord injury
+
+-
+Head trauma requiring overnight monitoring
+
+-
+Anaphylaxis, heat stroke, or dehydration requiring hospitalization
+
+-
+Injuries consistent with shaken baby syndrome
+
+Severe Injuries do not include:
+
+-
+Fractures or sprains
+
+-
+Stitches with same-day release
+
+-
+Mild concussion without loss of consciousness
+
+-
+Minor burns or bruising
+
+-
+Black eye
+
+-
+Mild-to-moderate allergic reaction
+
+-
+Sunburn
+
+-
+Emotional distress alone
+
+-
+Children with minor cuts or scrapes, or a minor bloody nose
+
+|
+Unsafe Environment
+|
+A surrounding environment that lacks the adequate support to mitigate against the risk of Severe Injury to a Vulnerable Individual or animal.
+
+This is context-dependent. The same setting may be safe for one individual and unsafe for another based on maturity, mental condition, physical condition, and length of absence (or, for animals, the type of animal and the length of absence).
+|
+An Unsafe Environment may include:
+
+-
+Toddler unsupervised near water with no barriers
+
+-
+Vulnerable Adult with dementia alone near open staircases or unlocked exits
+
+-
+Animals in extreme heat or cold without water, shade, or shelter
+
+-
+A listing with exposed electrical or structural hazards accessible to a young Child
+
+An Unsafe Environment does not include:
+
+-
+Supervised child in a yard
+
+-
+Dog briefly alone with adequate food, water, and shelter
+
+-
+Vulnerable Adult alone briefly in a setting suited to their needs and level of functioning
+
+-
+Teenager alone in a well-maintained listing with a reachable Caregiver
+
+|
+Child Sexual Abuse Material (CSAM)
+| Any content that depicts sexually explicit activities involving a Child. |
+
+-
+Videos or images depicting a minor in sexual activities
+
+
+
+=====
+
+
+
+|
+Scenario
+|
+What you review and  next steps
+
+|
+User is re-appealing (same enforcement)
+|
+Check for:
+
+-
+New information
+
+-
+Change in circumstances
+
+-
+Recent policy revamp
+
+Always use the latest policy version for appeals.
+
+If none apply, go to the Case resolution section and follow the Appeals criteria not met steps.
+
+|
+Ineligible appeal
+|
+The suspension reason is not Safety Primary T4 or Non-discrimination.
+
+Route to the correct team.
+
+|
+Eligible for appeal – primary T4 only
+|
+Review the removal under all three appeal criteria.:
+
+-
+Inaccurate policy enforcement
+
+-
+Corrected information
+
+-
+Qualifying circumstances
+
+|
+Eligible for appeal – secondary suspension only
+|
+Review connections using the Connected Accounts with Circumvention risk workflow.
+
+|
+Multiple eligible primary T4 suspensions
+|
+Review all removals under all three appeal criteria.:
+
+-
+Inaccurate policy enforcement
+
+-
+Corrected information
+
+-
+Qualifying circumstances
+
+Approve the appeal only if all eligible suspensions are cleared; otherwise, deny.
+
+|
+Eligible for appeal – primary T4 and secondary suspension
+|
+Review primary removal under all three appeal criteria.
+
+If any criteria are met, review the secondary suspension via Connected Accounts with Circumvention risk workflow.
+
+|
+T4 suspension and Tier 1, 2, 3, or X
+|
+Investigate eligible T4 first.
+
+If reversed, escalate other tiers to the correct teams.
+
+Approve only if all suspensions are reversed; otherwise deny.
+
+
+
+=====
+
+
+
+|
+If the report is about
+|
+Use
+
+|
+Abuse toward a spouse or intimate partner, including when the accused is the Caregiver of the victim
+|
+Intimate partner violence
+
+|
+Physical contact, or attempted physical contact, against a person or animal, including when the accused is the Caregiver of the victim
+|
+Physical violence
+
+|
+Kidnapping of a Vulnerable Individual by someone other than their Caregiver
+
+or kidnapping of an adult that is not vulnerable
+|
+Physical violence
+
+|
+Unwanted sexual advances committed without express consent or through force, intimidation, manipulation, or coercion, including when the accused is a Caregiver
+|
+Sexual assault and misconduct
+
+|
+Signs that a Vulnerable Individual, is being forced to engage in labor or sexual acts against their will, even when the accused is a Caregiver
+|
+Trafficking or exploitation
+
+|
+Insults or demeaning language, including when directed at a Vulnerable Individual by their Caregiver
+
+Note: A Caregiver insulting or demeaning a Vulnerable Individual can signal other unsafe behavior. Check for any violation under Neglect or Endangerment before you enforce under Bullying or harassment.
+|
+Harassment and threats
+
+|
+Firearm or projectile pointed at a Vulnerable Individual, but never used, by someone other than their Caregiver
+|
+Harassment and threats
+
+|
+Undisclosed or unsecured firearm or projectile present around a Vulnerable Individual, but their Caregiver is not the accused
+|
+Weapons and Dangerous Objects
+
+|
+A Dangerous Animal that is not properly contained or disclosed, or an animal that attacked a person or another animal
+|
+Animals
+
+|
+Leaving drugs or highly hazardous chemicals (e.g., drain cleaner, pesticides) around a listing when a Vulnerable Individual is present, when the Caregiver is the accused
+| Listing safety and this workflow
+
+| Illegal drug possession, distribution, cultivation or production when a Vulnerable Individual is present, but their Caregiver is not the accused |
+Drugs
+
+|
+Use of hate speech, including slurs, against a Vulnerable Individual, but their Caregiver is not the accused
+|
+Handled by Resolutions via the Nondiscrimination policy violations
+
+Complete the Safety investigation first
+
+|
+Financial exploitation of a Vulnerable Individual by a Caregiver
+|
+Consult Community and Product Policy (CPP)
+
+
+
+=====
+
+
+
+|
+If
+|
+Accused guest
+|
+Accused host
+
+| Active or beginning within 24 hours |
+
+- Refer to Airbnb-Initiated Cancellations for Endangerment cases to determine if the reservation should be canceled
+
+|
+
+- If you determine the guest should receive a reservation refund that has not already been processed:
+
+- Process the refund after completing the Safety investigation per the Safety refund and payout guidelines for reservations workflow
+
+| Beginning between 24-72 hours |
+
+- Cancel all reservations as TSP with a full refund
+
+|
+
+-
+For reservations that begin within 7 days:
+
+-
+Cancel the reservation as TSP with a full refund
+
+-
+Apply cancellation reason: Trust and Safety with rebooking per the Nova cancellations reasons article
+
+-
+For reservations within 48 hours:
+
+-
+Confirm a rebooking coupon was created (the guest should receive a rebooking email)
+
+-
+If not:
+
+-
+Create a new coupon for the required amount
+
+-
+Refer to the Expense approvals guidelines article
+
+-
+Assist the guest with rebooking:
+
+-
+Refer to the Reservation rebooking for homes article
+
+-
+For reservations that begin after 7 days:
+
+-
+Cancel the reservation(s) as TSP with a full refund
+
+-
+Apply cancellation reason: Trust and Safety without rebooking per the Nova cancellations reasons article
+
+
+
+=====
+
+
+
+|
+If
+|
+Then
+
+|
+Reservation is inactive
+|
+
+-
+Go to Follow through on discussed support
+
+|
+Reservation is active, and the guest has already left listing
+|
+
+-
+If reporter is a guest, offer rebooking to another listing
+
+-
+Refer to the Reservation rebooking for homes workflow
+
+-
+Go to Follow through on discussed support
+
+|
+More than 48 hours remained until checkout when the Safety team received the case
+
+Note: If the checkout is close to the 48-hour mark, use the 48 hours or less steps in the row below when it best supports the reporter's safety
+|
+
+-
+Proceed based on the reported violation category:
+
+-
+If Endangerment
+
+-
+Refer to the Airbnb-Initiated Cancellations workflow
+
+-
+If any other violation:
+
+-
+Guest reporter: Offer Airbnb rebooking
+
+-
+Host reporter: Offer hotel rebooking up to 3 nights only if there is a physical safety risk
+
+-
+Go to More than 48 hours remain until checkout
+
+|
+48 hours or less remained until checkout when Safety received the case, or the guest has left the listing
+|
+
+-
+Proceed based on the reported violation category:
+
+-
+If Endangerment
+
+-
+Refer to the Airbnb-Initiated Cancellations workflow
+
+-
+If any other violation:
+
+-
+Guest reporter: Offer Airbnb rebooking
+
+-
+Host reporter: Offer hotel rebooking up to 3 nights only if there is a physical safety risk
+
+-
+Go to Follow through on discussed support
+
+
+
+=====
+
+
+
+|
+Appeals categorization
+|
+Appeals criteria met
+
+|
+Inaccurate policy enforcement
+|
+
+-
+Apply macro:
+
+-
+Add note: “User appealedneglect and endangerment removal – decision reversed – INSERT CASE NUMBER”
+
+-
+Redact the suspension and Blocked From Making Reservations (BFMR) from the user's profile
+
+If the appeals criteria are met, but a less severe violation is determined, proceed to the Appeals criteria met - less severe violation section.
+
+|
+Corrected information
+|
+
+-
+Apply macro:
+
+-
+Add note: “User appealedneglect and endangerment removal – decision reversed – INSERT CASE NUMBER”
+
+-
+Redact the suspension and Blocked From Making Reservations (BFMR) from the user's profile
+
+If the appeals criteria are met, but a less severe violation is determined, proceed to the Appeals criteria met - less severe violation section.
+
+|
+Qualifying circumstances
+|
+
+-
+Apply macro:
+
+-
+Add note: “User appealed neglect and endangermentremoval – decision reversed – INSERT CASE NUMBER”
+
+-
+Redact the suspension and Blocked From Making Reservations (BFMR) from the user's profile
+
+If the appeals criteria are met, but a less severe violation is determined, proceed to the Appeals criteria met - less severe violation section.
+
+
+
+=====
+
+
+
+| Change log | Published date
+
+| TU-19226: Tune up: Set default Translation/Publishing values | Srishti | Oct 30, 2026
+
+| Link fixes and minor content corrections | Quilla | Oct 23, 2026
+
+| Added additional details to "When determining the offense count" section and updated violation examples in the Safety and General information tabs | Quilla | Oct 12, 2026
+
+| PP-32937: Neglect and endangerment policy launch and workflow redesign | Quilla | Sep 30, 2026
+
+| KM-46174: Word update> Assess factors and determine outcome > Child abuse > Safety tab | Srishti | Sep 9, 2026
+
+| TU-16929: Updated transfer headings to align with style guide > Appeals tab > R1/R2 tab | Srishti | Aug 31, 2026
+
+| PN-3129: Pushback changes | Srishti | Jul 10, 2026
+
+| PN-3129: Updated admin note macros| Srishti | Jul 8, 2026
+
+| PN-3129: Updated Case handling pend guidelines| Srishti  | Jul 2, 2026
+
+| PN 3939: Updated the "Community and Commercial Policy" name to "Community and Product Policy"| Srishti | Jun 23, 2026
+
+| PP-32840 | Aligned workflow to new Physical violence policy launch 1. Removed physical abuse info from Safety, Resolutions, and Gen info tabs, 2. General info > Boundaries, 3. Appeals tab CR list | Quilla | Jun 10, 2026
+
+| PP-32840 | Reporter call guide > Speaking with reporter update | Quilla | Jun 10, 2026
+
+| PN-3352: Deprecated Post Survey section > Safety tab | Srishti | May 20, 2026
+
+| Safetyhub deprecation| Archived Urgent tab| Janki | Apr 16, 2026
+
+| PN-2993 | Related articles > Replaced Review removal article (archived) with How review removals work (new) | Tracey Q  | Mar 6, 2026
+
+| PN-2993| Safety Tab > Communication section > Updated review disputes link to new one | Tracey Q | Mar 5, 2026
+
+| Unresponsive usersTTR reduction: Safety tab |Janki | Feb 25, 2026
+
+| OCM-8492: Post launch feedback of pend guidelines > Safety tab| Srishti | Feb 11, 2026
+
+| KM-44188| Urgent tab> How it works—receiving inbound calls and messages> Updated 2nd callout point no 2 and deleted the 2nd point from the workflow section| Srishti | Jan 28, 2026
+
+| OCM-7042| Safety tab> Circumvention post launch updated | Srishti | Dec 23, 2025
+
+| OCM-8492 | Safety tab > Pend guidelines updated | Srishti | Dec 18, 2025
+
+| KM-36843: Added a “Note” Under Safety tab > Final actions section > Note: If the user continues to pushback and you need to apply a final decision | Joyson | Dec 4, 2025
+
+| OCM-7042: Implementation of revised Connected Accounts and Circumvention policy|Janki | Nov 19, 2025
+
+| KM-42908| Updated Adult abuse action matrix table section > Scenario category > replaced the first row content from Financial/ material exploitation to Physical abuse | Snedden Buthello | Nov 18, 2025
+
+| TS consults safety revamp: Removal of TS approval for tailored pushback macro|Janki | Nov 11, 2025
+
+| OCM-6601 | Urgent tab > Receiving an urgent call: Greet and state your role section | Updated references to Transfers (General) since it was archived | Sarah Miller | Nov 3, 2025
+
+| KM-43213: Removed safety SLA instructions while contacting the accused| Janki | Oct 9, 2025
+
+| OCM-8332 | Safety tab > Case management guidelines | Updated directions for canceled/deactivated/suspended accounts | Prateek Goyal | Sep 26, 2025
+
+| KM-42766 | Safety tab > Initial actions section | Added note for Connected accounts | Prateek Goyal | Sep 22, 2025
+
+| OCM-8340 | Safety tab > Replaced instances of CBA with Cancel as TSP | Prateek Goyal | Sep 17, 2025
+
+
+
+=====
+
+
+
+|
+Are there active or upcoming reservations within the next 72 hours?
+|
+Then
+
+|
+No
+|
+
+-
+Proceed to Communication and information gathering
+
+|
+Yes
+|
+
+-
+For an active reservation or one starting within 24 hours, refer to the Airbnb-Initiated Cancellations workflow if either applies:
+
+-
+A reported Endangerment violation
+
+-
+A non-violating individual wants to cancel and the case does not meet Airbnb-initiated cancellation criteria
+
+-
+For reservations starting within 24-72 hours on temporarily restricted guest accounts:
+
+-
+Cancel the reservation(s) as TSP with a full refund
+
+-
+Apply cancellation reason: Trust and Safety without rebooking per the Nova cancellation reasons workflow
+
+-
+For reservations starting within 24-72 hours on temporarily restricted host accounts:
+
+-
+Cancel their guest’s reservation(s) as TSP with a full refund
+
+-
+Apply cancellation reason: Trust and Safety with rebooking per the Nova cancellation reasons workflow
+
+-
+If the reservation starts within 48 hours:
+
+-
+Assist the impacted guest with rebooking:
+
+-
+Refer to the Reservation rebooking for homes article
+
+-
+Proceed to Communication and information gathering
+
+
+
+=====
+
+
+
+After completing enforcement, update the reporter on the outcome and resolve the case.
+
+-
+Resolve refunds, payouts, and reimbursements:
+
+-
+Process applicable refunds or payouts:
+
+-
+Refer to the Safety refund and payout guidelines for reservations article
+
+-
+If the reporter is a host and is requesting reimbursement for:
+
+-
+Property damage, loss, or additional cleaning:
+
+-
+Refer to the Transfers and consultations > Claims section
+
+-
+A lock change (not related to damage):
+
+-
+Refer to the Safety/Claims - Reimbursements for hosts article
+
+-
+Apply the correct macro to notify the reporter of the outcome:
+
+-
+If no violation was found:
+
+-
+Apply Note flag with the note: "[Note] User reported neglect or endangerment, but standard of proof not met. Ref case#: [case_number]. Listing ID: [Listing_ ID].”
+
+-
+If a violation was found:
+
+-
+If a user reopens the case to push back on the final decision:
+
+-
+Apply macro:
+
+-
+Refer to Safety case handling guidelines > Resolution if the user continues pushing back
+
+-
+Solve the case
+
+
+
+=====
+
+
+
+|
+Evidence
+|
+Non-exhaustive list of examples
+|
+Outcome notes
+
+|
+Disputed allegation alone
+|
+
+-
+The host claims their guest left his 3-year-old alone at a listing for several hours.
+
+-
+The guest denies this.
+
+-
+No other evidence provided and no relevant account history.
+
+|
+
+-
+There’s no reason to doubt either version of events, but since both versions cannot be true at the same time, the SOP is not met for both.
+
+|
+Disputed allegation and detailed report
+|
+
+-
+The host claims their guest left his 3-year-old alone at a listing for several hours. The host says that to keep the 3-year-old entertained he drew with him and let him play with some bubbles he had lying around.
+
+-
+The guest denies this.
+
+-
+No other evidence provided and no relevant account history.
+
+|
+
+-
+A detailed report can contribute to a determination of “SOP met”, but on its own the fact that the report is detailed isn’t sufficient for SOP Met when the accused denies it
+
+|
+Disputed allegation and unrelated prior offense or report
+|
+
+-
+The host claims their guest left his 3-year-old alone at a listing for several hours.
+
+-
+The guest denies this.
+
+-
+The guest has one prior violation for Community Disturbance.
+
+|
+
+-
+A prior violation for behavior that isn't similar to what this policy prohibits doesn’t make it more likely than not that the guest left his 3-year-old alone
+
+|
+Competing credible allegations for Moderate violations
+|
+
+-
+The host claims their guest left their dog without food for a full day, but returned before any serious injury occurred for the dog.
+
+-
+The guest says that the host didn’t make sure their child ate during the day, though admitted the child seemed healthy.
+
+-
+When asked, both deny the other’s report.
+
+-
+No other evidence provided and no reason to doubt either party’s credibility (ex: no prior related reports or violations or no indication of a motivated accusation).
+
+|
+
+-
+There’s insufficient evidence to support one claim over the other.
+
+
+
+=====
+
+
+
+|
+If
+|
+Then
+
+|
+The reported conduct may be a Severe or Moderate violation
+|
+
+-
+Go to Time remaining until checkout
+
+|
+The reported conduct does not violate this policy
+
+Ex:
+
+-
+A Caregiver smoking a cigarette near a Child
+
+-
+A Child biking without a helmet
+
+-
+A Child given large amounts of processed food or sweets
+
+|
+
+-
+Check General information tab > Boundaries for another applicable policy
+
+-
+If yes: Follow that workflow's steps
+
+-
+If no: Explain that we will be closing the case and proceed to No violation > If you did not attempt to contact the accused during your investigation
+
+|
+No other policy applies
+
+And the report alleges improper use of a Vulnerable Individual's funds, property, or assets
+|
+
+-
+Consult Community and Product Policy
+
+|
+No other policy applies
+
+And the reporter or non-violating individual wants to cancel
+|
+
+-
+Follow the Airbnb-Initiated Cancellations workflow
+
+|
+No other policy applies
+
+And the reporter or non-violating individual does not want to cancel
+|
+Apply macro:
+
+
+
+=====
+
+
+
+|
+Evidence
+|
+Non-exhaustive list of examples
+|
+Outcome notes
+
+|
+Allegation and accused unresponsive
+|
+
+-
+The host claims her guest left his 3-year-old alone at a listing for several hours.
+
+-
+The guest is unresponsive to multiple calls and messages.
+
+-
+No other evidence provided or relevant account history.
+
+|
+
+-
+No denial from guest and credible story from host
+
+|
+Disputed allegation and accused has prior reports or violations relating to neglect or endangerment
+|
+
+-
+The host claims her guest left his 3-year-old alone at a listing for several hours.
+
+-
+The guest denies this.
+
+-
+The guest has one prior violation for leaving a pet without food for a full day.
+
+-
+No other evidence provided or other relevant account history.
+
+|
+
+-
+A prior report of neglect similar to the host’s claim weighs heavily toward meeting the SOP
+
+|
+Competing credible allegations for Severe violations
+
+Note: When one account makes a credible allegation of a Severe violation and the other makes a credible allegation of a Moderate violation, evaluate the situation under this SOP scenario.
+|
+
+-
+The host claims her guest left his 3-year-old alone at a listing for several hours.
+
+-
+The guest claims the host pointed a loaded firearm at him and his 3-year-old as a “joke.”
+
+-
+When asked, both deny the other’s story.
+
+-
+The host has had 40 reservations without any neglect or endangerment-related incidents.
+
+-
+The guest has had 5 reservations without any neglect or endangerment-related incidents.
+
+-
+No other evidence is provided and there is no reason to doubt either party’s credibility.
+
+|
+
+-
+For Severe violations with competing allegations but no reason to doubt either user’s credibility, specialists should enforce based on which party has completed more reservations without incidents of neglect or endangerment.
+
+-
+In this example, since the host has the stronger track record without any neglect or endangerment, their denial is more credible. The guest account should be removed.
+
+
+
+=====
+
+
+
+If you contacted or attempted to contact the accused during your investigation
+
+-
+Notify the accused that the review is complete:
+
+-
+Apply macro:
+
+-
+Apply the Note flag — choose the version that matches the accused:
+
+-
+If the accused has an Airbnb account:
+
+-
+"[Note] Reviewed per the Neglect and Endangerment policy, no enforcement action taken. Ref case#: [case number]. Listing ID: [Listing_ID].”
+
+-
+If accused is a third-party or unknown user (add to both guest and host accounts):
+
+-
+"[Note] Person involved in Safety sensitive case: __INSERT_CASE_LINK__.”
+
+-
+Remove the BFMR or CBA flag after verifying the user did not try to circumvent the temporary restrictions
+
+-
+Refer to the Connected Accounts with Circumvention risk workflow
+
+-
+Proceed to Close with the reporter
+
+If you did not attempt to contact the accused during your investigation
+
+-
+Do not notify the accused
+
+-
+Apply the Note flag: "[Note] Reviewed per the Neglect and Endangerment policy, no violation found, accused not contacted as part of investigation. Ref case#: [case number]. Listing ID: [Listing_ID].”
+
+-
+Proceed to Close with the reporter
+
+
+
+=====
+
+
+
+|
+Violation category
+|
+Non-exhaustive list of examples
+|
+Enforcement if SOP met
+
+|
+Endangerment
+|
+Violating:
+
+-
+Drunk driving with a Vulnerable Individual aboard
+
+-
+Pointing a firearm at a Vulnerable Individual "as a joke"
+
+-
+Leaving hazardous substances, medications, firearms, or chemicals within a Child's reach
+
+-
+Animal fighting
+
+Non-violating:
+
+-
+Smoking a cigarette near a Child
+
+-
+Dog left briefly in a temperature-controlled vehicle during a short errand
+
+|
+Account removal
+
+|
+Severe Neglect
+|
+Violating:
+
+-
+Leaving an infant or toddler unattended in a hot car
+
+- Leaving an animal unattended in a hot car to the point where it needs medical assistance
+
+-
+Abandonment (left with no supervision and no clear plan to return )
+
+-
+Withholding urgent medical attention (e.g., epi-pen, insulin), resulting in Severe Injury
+
+-
+Hypothermia or heat stroke from exposure without adequate clothing, shade, or water
+
+-
+Failing to treat an obviously broken bone
+
+-
+Animal hoarding (animals kept in overcrowded and unsanitary conditions)
+
+Non-violating:
+
+-
+Leaving a 6 year old inside watching TV for an hour while the Caregiver is outside by the pool
+
+-
+Leaving a 9 year old alone for 2 hours while they're asleep at night
+
+|
+Account removal
+
+
+
+=====
+
+
+
+|
+If
+|
+Then
+
+|
+The reporter remains unresponsive or again provides no or incomplete information
+
+And there is enough information to map a violation
+|
+
+-
+Apply macro:
+
+-
+Continue investigating with the currently available information
+
+-
+Contact accused if not already done
+
+|
+The reporter remains unresponsive or again provides no or incomplete information
+
+And there is not enough information to map a violation
+|
+
+-
+Apply macro:
+
+-
+Remove the BFMR or CBA flag restrictions from the accused's account or listing
+
+-
+Do not contact accused if no initial contact was made;
+
+-
+If the accused can be identified:
+
+-
+Apply flag Note with note: ""Suspected accused for Neglect and Endangerment Policy. No outreach due to unresponsive reporter. Case #: [ID]."
+
+-
+On the reporter's account:
+
+-
+Apply flag Note with the note: "Unresponsive reporter - Neglect and Endangerment Policy. Case #: [ID]."
+
+-
+Solve the case
+
+
+
+=====
+
+
+
+-
+f the user is only secondary suspended:
+
+-
+Review connections to the primary suspended user using the Connected Accounts with Circumvention risk workflow
+
+-
+If the appealing user does not qualify for removal per the above workflow:
+
+-
+Remove the secondary suspension
+
+-
+Proceed to the The appeals process section and follow the Qualifying circumstances steps
+
+-
+If the appealing user does qualify for removal:
+
+-
+Proceed to the Case resolution section and follow the Appeals criteria not met steps
+
+-
+Do not send the account removal macro from the Connected Accounts workflow
+
+-
+For multiple secondary suspensions:
+
+-
+Review each one; if any should be upheld, the appeal criteria is not met, and you should deny the appeal
+
+-
+Proceed to the Case resolution section and follow the Appeals criteria not met steps
+
+-
+If the secondary suspension is a duplicate account:
+
+-
+Treat the case as a primary suspension appeal and continue the workflow
+
+-
+Follow the Connected Accounts with Circumvention risk if your mapping leads to a duplicate account
+
+
+
+=====
+
+
+
+When to transfer
+
+-
+There is a pushback from the user about their data rights
+
+-
+The request involves taxes
+
+-
+A legal or media threat is made due to incident reports.
+
+-
+Refer to the Legal or media threat or contact workflow
+
+How to transfer
+
+For pushback about their data rights:
+
+-
+Choose the correct contact reason:
+
+-
+Accessing or downloading your personal data for issues related to accessing, porting, or modifying personal data
+
+-
+Deleting your personal data from Airbnb for issues related to deleting personal data or a user’s account
+
+-
+Reporting a data privacy violation for data privacy violations
+
+-
+Apply macro:
+
+-
+Set group: Rr General Tier1
+
+-
+Use the transfer guide to select the user’s region (per the country of residence listed in their Airbnb profile)
+
+-
+The guide will suggest the correct Rr Data group based
+
+For tax-related requests:
+
+-
+Select contact reason: Collecting local taxes
+
+-
+Apply macro:
+
+-
+Set group: Rr General Tier1
+
+-
+Add notes and complete the transfer steps
+
+
+
+=====
+
+
+
+-
+Check if the suspension reason is safety-related and in scope:
+
+-
+Violations not covered by safety appeals should be routed to the correct team
+
+-
+Consult your supervisor on how to transfer a case if the information is not available in the applicable contact reason
+
+-
+Safety Primary Tier 4 suspension reasons eligible for appeals under this workflow:
+
+-
+Sexual misconduct
+
+-
+Security cameras and recording devices
+
+-
+Harassment and threats (Violent threats; Bullying and harassment)
+
+-
+Physical violence (Physical assault)
+
+-
+Intimate partner violence (Domestic violence)
+
+-
+Physical privacy intrusion (Privacy violations)
+
+-
+Sex work
+
+-
+Trafficking or exploitation (Human trafficking or Child exploitation)
+
+-
+Neglect and endangerment (Abuse of vulnerable populations)
+
+-
+Hosting safety for services and experiences
+
+-
+Listing safety (Unsafe listings)
+
+-
+Resource abuse
+
+-
+Drugs
+
+-
+Weapon and dangerous objects
+
+-
+Animals (Dangerous animals)
+
+-
+Community disturbance (Parties and events)
+
+-
+Tier X - Discrimination
+
+-
+If the suspension reason is on this list:
+
+-
+Proceed to The appeals process
+
+-
+If the suspension reason is not on this list:
+
+-
+The appeal is ineligible under this workflow
+
+-
+Proceed to the Ineligible appeals section
+
+
+
+=====
+
+
+
+|
+If
+|
+Then
+
+|
+The reporter answers after a missed follow-up attempt
+|
+
+-
+Follow the Reporter first contact logic
+
+|
+The reporter is responsive and more information is needed for the investigation
+|
+
+-
+Apply macro:
+
+-
+Include specific questions needed to map the report
+
+-
+Limit to no more than 5 questions to avoid overwhelming the reporter
+
+| No answer on the follow-up attempt |
+
+-
+Apply macro:
+
+-
+Include specific questions needed to map the report
+
+-
+Limit to no more than 5 questions to avoid overwhelming the reporter
+
+-
+For Severe violations with temporary restrictions on the accused’s account:
+
+-
+Cancel the accused's reservations starting within 72 hrs
+
+-
+Refer to Cancel active and upcoming reservations
+
+-
+If the investigation takes longer than 72 hrs, keep cancelling future reservations as needed
+
+-
+Go to Reporter final contact
+
+
+
+=====
+
+
+
+-
+If a non-violating individual wants to cancel:
+
+-
+Refer to the Airbnb-Initiated Cancellations workflow
+
+-
+If the reporter wants to drop the case or continue reservation:
+
+-
+Explain that we will need to contact the accused due to the nature of the report
+
+-
+Apply macro:
+
+-
+Pend the case per the Safety case handling guidelines article > Safety Internal tab > Pend guidelines section
+
+-
+If they still want to continue the reservation:
+
+-
+Go to Follow through on discussed support
+
+-
+If they do not want to continue the reservation:
+
+-
+Re-offer rebooking (Refer to the Reservation rebooking for homes workflow)
+
+-
+If they do not respond to the outreach:
+
+-
+Contact accused after the pend duration ends
+
+-
+Go to Follow through on discussed support
+
+
+
+=====
+
+
+
+When to transfer
+
+If any of the following are true:
+
+-
+Child Sexual Abuse Material (CSAM), which includes any content that depicts sexually explicit activities involving a Child
+
+-
+Kidnapping of a Child or Vulnerable Adult
+
+How to transfer
+
+CSAM
+
+CSAM-handling requirements
+
+-
+Do not share, do not ask for it, and do not delete it.
+
+-
+Never request (as evidence), share, or download a link, case, or content containing imagery qualifying (or that you suspect may qualify) as Child Sexual Abuse Material (CSAM), as it may be a criminal offense to do so
+
+-
+Disengage from any ongoing communications with the user who sent the Child Sexual Abuse Material (CSAM) (ex: end the call, do not send any follow-up via Message Thread or email)
+
+Transfer steps
+
+-
+Apply flag: BFMR on the account of the accused without communicating with the user
+
+-
+Notify your team lead (TL) that your case might involve CSAM
+
+-
+Apply macro:
+
+-
+Set group: SAFETY_TIER3_ESC
+
+-
+Add notes
+
+-
+Transfer as urgent
+
+Kidnapping
+
+-
+Apply macro:
+
+-
+Set group: SAFETY_TIER3_ESC
+
+-
+Add notes
+
+-
+Complete the transfer
+
+
+
+=====
+
+
+
+-
+If the appeal form is blank:
+
+-
+Apply macro:
+
+-
+If there is no reply:
+
+-
+After 72 hours:
+
+-
+Apply macro:
+
+-
+After 24 more hours (total ~96 hours):
+
+-
+Apply macro:
+
+-
+Document the initial appeals mapping in case notes
+
+-
+Solve the case
+
+-
+If the user is unsure what deactivation means or they are unaware they have been deactivated:
+
+-
+For secondary ghosting only:
+
+-
+Apply macro:
+
+-
+If the user responds confused or frustrated about being removed, the appeals process can begin
+
+-
+If no response within 72 hours:
+
+-
+Document initial appeals mapping in the notes
+
+-
+Solve the case
+
+-
+For primary ghosting (or primary and secondary ghosting):
+
+-
+Apply macro:
+
+-
+If the user responds confused or frustrated about the decision to remove them, the appeals process can begin
+
+-
+If no response within 72 hours:
+
+-
+Document initial appeals mapping in the notes
+
+-
+Solve the case
+
+
+
+=====
+
+
+
+When to transfer
+
+-
+The user has a note on the violation or clear instructions, such as:
+
+-
+Escalate the matter to UKO, or
+
+-
+Do not engage with the user. Escalate the matter to Trust
+
+-
+Appeals criteria is met and proactive signals were a part of the original removal
+
+-
+Example: [BFMR with a Trust related note, Red light review denied, background check or any other review denied on the Trust tab], User knowledge operations (UKO) must confirm this determination
+
+How to transfer
+
+-
+Transfer the appeal to UKO by creating a Jira case and note it is an appeal
+
+-
+UKO will review to for any signs the user is still engaging in the activities that led to the ban
+
+-
+UKO will update the case notes with a decision within 8 hours
+
+-
+Pend the case per the Nova Case handbook article > Set case to pending section while UKO reviews
+
+-
+Proceed to Final Determination and take the action based on the UKO investigation
+
+If the user meets the appeals criteria, the appeal is assessed under the most current policy, even if it changed after the user was removed.
+
+
+
+=====
+
+
+
+-
+Check for another open appeals case for the same user/enforcement
+
+-
+If a duplicate appeals case is open, follow: Nova Case handbook > Case Handling tab > Case ownership and duplicate cases
+
+-
+If a duplicate case is not open:
+
+-
+Continue to the next step
+
+-
+Check for a previous unsuccessful appeals case for the same enforcement
+
+-
+A prior appeal that reached a final decision is considered unsuccessful
+
+-
+If such a case exists:
+
+-
+Review the repeat appeal for:
+
+-
+New information
+
+-
+Change in circumstances
+
+-
+Recent Airbnb policy revamp
+
+-
+If the user meets criteria to qualify for an appeal, assess under the latest policy version
+
+-
+If the user does not meet the criteria to qualify for an appeal and the final decision remains unchanged:
+
+-
+Include the appeals mapping and information reviewed in the notes
+
+-
+Apply macro:
+
+-
+Solve the case
+
+-
+If no previous unsuccessful appeal exists:
+
+-
+Review the current appeal for:
+
+-
+Inaccurate policy enforcement
+
+-
+Corrected information
+
+-
+Qualifying circumstances
+
+
+
+=====
+
+
+
+|
+If
+|
+Then
+
+|
+The reporter answers
+|
+
+-
+Gather the report details
+
+-
+Identify any immediate support needs
+
+-
+Go to Does the reported conduct violate this policy?
+
+|
+The reporter does not answer or requests a callback
+|
+
+-
+Apply macro:
+
+-
+Pend case per the Safety case handling guidelines article > Pend guidelines section
+
+-
+Do not contact the accused yet
+
+-
+Go to Reporter follow-up contact once the pend period ends
+
+|
+The reporter responds specifying a preferred contact method
+|
+
+-
+Contact them via that method
+
+-
+Go to Does the reported conduct violate this policy?
+
+
+
+=====
+
+
+
+Use this when you’ve reviewed the original enforcement and appeal content and still need more detail before applying appeals criteria.
+
+-
+Apply macro:
+
+-
+If there is no reply:
+
+-
+After 72 hours:
+
+-
+Apply macro:
+
+-
+After 24 more hours:
+
+-
+Apply macro:
+
+-
+Document initial appeals mapping in the notes
+
+-
+Solve the case
+
+-
+Once additional information is received:
+
+-
+The SLA for a final decision is 72 hours from receipt
+
+-
+Apply macro:
+
+-
+If the 72-hour SLA will not be met:
+
+-
+Decide how much extra time is needed
+
+-
+Inform the user of the new timeline
+
+-
+Apply macro:
+
+-
+If the user asks for a status update and you still need more time:
+
+-
+Apply macro:
+
+
+
+=====
+
+
+
+The enforcement outcome is incorrect because the policy was applied incorrectly, the evidence was not properly evaluated, or the policy has changed.
+
+To be eligible under this category, at least one of the following must be true:
+
+-
+Additional information or documentation is provided that shows the original enforcement decision was incorrect
+
+-
+Example: New video evidence shows no Endangerment occurred, contradicting the original finding of an Endangerment violation
+
+-
+The issue type and applicable policy were incorrectly identified, and the policy was applied in error
+
+-
+Example: The case was handled as a neglect and endangerment violation, but the behavior was more closely aligned to aphysical violence violation
+
+-
+The violation categorization was incorrectly applied, resulting in an enforcement action more severe than for the accurate category
+
+-
+Example: The case was categorized as a Severe violation when it more accurately met the definition for a Moderate violation
+
+-
+The enforcement mapping was incorrect, resulting in a more severe enforcement than appropriate
+
+-
+Example: The violation was correctly identified, but mapped to account removal instead of a final warning per policy guidelines
+
+-
+The type of enforcement action for the same violation has changed due to a policy update, and is now mapped to a less severe action or no action
+
+-
+Example: The violation previously mapped to account removal, but now maps to a warning under updated policy guidance
+
+
+
+=====
+
+
+
+Since removal, new or corrected information has become available that would have changed the original outcome (i.e., if it had been available at the time, the decision would have been different).
+
+To be eligible under this category, at least one of the following must be true:
+
+-
+Additional documentation is provided that indicates the violation most likely did not occur (per the Final violation assessment section of the Safety tab), where:
+
+-
+It releases the accused from responsibility and/or confirms the absence of a violation
+
+-
+Example: A police report identifies a different individual as the accused
+
+-
+Example: The accused provides a link to the reporter’s social media where they admit to fabricating the report
+
+-
+It confirms a less severe violation or “no violation” categorization
+
+-
+Example: A video showing a Child biking without a helmet.
+
+-
+It confirms contextual factors that affect how the violation is evaluated or enforced
+
+-
+Example: Evidence confirms the incident occurred in a shared space listing where the host is co-located, which triggers a different enforcement pathway than a private listing
+
+-
+Example: Documentation confirms the accused was acting as a co-host, rather than the primary host, which affects how the violation is evaluated and enforced
+
+
+
+=====
+
+
+
+|
+Report includes
+|
+Action
+
+|
+Kidnapping a Child or Vulnerable Adult
+|
+Transfer to Internal Tier 3 Safety as urgent.
+
+|
+Child Sexual Abuse Material (CSAM)
+|
+Transfer to Internal Tier 3 Safety as urgent after carefully reviewing the CSAM-handling requirements.
+
+|
+Account suspension appeal (incl. incomplete cure/confirm steps)
+|
+Proceed to the Appeal account suspension workflow > When to transfer to Safety Appeals.
+
+
+
+=====
+
+
+
+|
+If
+|
+Then
+
+| The accused answers or responds to the follow-up attempt |
+
+-
+Apply macro:
+
+| The accused does not answer or respond to the follow-up attempt |
+
+-
+Apply macro:
+
+-
+Set the case to pending for 24 hours
+
+-
+For Severe violations with temporary restrictions on the accused’s account:
+
+-
+Cancel the accused's reservations starting within 72 hrs
+
+-
+Refer to the Reservation rebooking for homes article for rebooking and immediate support
+
+-
+If the investigation takes longer than 72 hrs, keep cancelling future reservations as needed
+
+- If the accused does not respond within 24 hours of the follow-up attempt
+
+- Continue to investigate the report with the available information
+
+
+
+=====
+
+
+Do not contact the accused if any of the following applies:
+
+-
+Account is canceled or deactivated
+
+-
+Contact information is deleted
+
+-
+SENSITIVE - DO NOT CONTACT flag is present in the Nova profile
+
+-
+Account is removed with a primary or secondary suspension and has no active or upcoming reservations
+
+-
+Exception: If the suspension is Tier 4 ("under investigation"), the accused may be contacted
+
+-
+Additional guidance: If during the investigation the account is reactivated or a suspension is lifted, resume communication and continue the workflow
+
+-
+Apply final actions (ex: Ghosting suspension, Strike, or Note flag) and document as usual
+
+If any of the conditions above apply, complete any required enforcement actions, including account removal, without notifying the accused.
+
+Privacy boundaries
+
+If the accused asks who reported them, confirm we don't share information about the reporting party.
+
+Do not share:
+
+-
+The reporter's name or contact info
+
+-
+Identifying details beyond the reservation code tied to the report
+
+-
+The reporter’s testimony beyond what's needed to describe the allegation
+
+
+
+=====
+
+
+
+|
+If
+|
+Then
+
+|
+
+-
+Immediate or imminent threat that could result in death or serious physical harm to a person within hours, or
+
+-
+Ongoing risk to a person’s physical safety in connection with using the Airbnb platform, where Airbnb can influence the outcome
+
+|
+
+-
+Refer to the Emergency in progress (EIP) article
+
+-
+Submit the EIP & Life Safety Notification Form within 60 minutes of case assignment
+
+-
+Once the reporter confirms they are safe, continue the Safety investigation
+
+|
+
+-
+Neither applies
+
+|
+
+-
+Proceed to Transfers and consultations
+
+
+
+=====
+
+
+
+When to consult
+
+If any of the following are true:
+
+-
+Reported violations that meet the standard of proof and mention a user’s personal characteristics such as race, nationality, or sexual orientation, without other indications of discrimination
+
+-
+Ex: “The guest arrived and she was this black woman with a couple of kids and they seemed really hungry and like they hadn’t bathed in awhile.”
+
+-
+Ex: “The host was a gay guy and his grandpa was living with him and the grandpa told me he hadn’t been given his medication in weeks.”
+
+-
+The standard of proof is not met but the case involves a Child or Vulnerable Adult
+
+-
+The enforcement decision maps to the account removal of a Pro Host
+
+-
+A Caregiver is accused of the improper use of a Vulnerable Individual’s funds, property, or assets
+
+How to consult
+
+-
+Consult a team lead or coordinator first
+
+-
+Follow the  article
+
+-
+Paste the consultation result and recommendation into the case notes
+
+-
+Include a screenshot of your consultation or question
+
+-
+Resolve the case per CPP's recommendation
+
+
+
+=====
+
+
+
+|
+Situation
+|
+Guidance
+
+|
+Initial outreach
+|
+Contact the user according to the SLAs defined in Safety case handling guidelines.
+
+|
+Authentication
+|
+Refer to the Account authentication article.
+
+|
+Language barrier
+|
+Use the Language interpreter service article.
+
+-
+Let the interpreter know the call may be sensitive in nature and request careful, empathetic translation.
+
+|
+Case transfer
+|
+Refer to the Safety transfers: Hand off and case watch article if a case requires immediate attention at the end of your shift or meets transfer criteria during communication.
+
+|
+Call procedures
+|
+Follow the Inbound and outbound calls (Nova Case) article for call authentication and communication best practices.
+
+
+
+=====
+
+
+
+|
+If
+|
+Then
+
+|
+The accused answers
+|
+
+-
+After the call, apply macro:
+
+-
+Proceed to Final violation assessment
+
+|
+The accused does not answer
+|
+
+-
+Apply macro:
+
+-
+For Severe violations with temporary restrictions on the accused’s account:
+
+-
+Cancel the accused's reservations starting within 72 hrs
+
+-
+Refer to the Reservation rebooking for homes article for rebooking and immediate support
+
+-
+If the investigation takes longer than 72 hrs, keep cancelling future reservations as needed
+
+- Proceed to Accused follow-up contact
+
+
+
+=====
+
+
+
+When to transfer
+
+-
+A user is Suspended Tier X: Compliance
+
+How to transfer
+
+-
+Update the notes with the reason for transfer
+
+-
+Set the group: Compliance
+
+-
+Remove non-compliance tags
+
+-
+Examples: T2, T3, T4, or any tags referring to Safety, Regulatory Response, or any other area apart from Compliance.
+
+-
+Remove any ‘zephyr’ tags or ‘mass action’ tags.
+
+-
+Add case tags: tx_compliance_nr_ghost and tx_compliance
+
+-
+Complete the transfer steps
+
+If you identify any Airbnb transactions that appear suspicious or lack a valid booking reason:
+
+-
+Select the Financial Crimes option in the Compliance Referral Form
+
+-
+Refer to the Transfers to Payments Compliance workflow as needed
+
+
+
+=====
+
+
+
+-
+Apply macro:
+
+-
+Apply flag: Strike with note: “[Final warning] Neglect and Endangerment policy violation.  [Insert violation category, evidence type, and number of occurrences]. Ref case#: [Case_number]. Listing ID: [Listing_ID].”
+
+-
+Remove the BFMR or CBA flag after verifying the user did not try to circumvent the temporary restrictions
+
+-
+Refer to the Connected Accounts with Circumvention risk workflow
+
+-
+Proceed to Close with the reporter
+
+
+
+=====
+
+
+The standard of proof (SOP) is met when we determine that, based upon all of the evidence, it is more likely than not that the violation occurred.
+
+To assess if the SOP is met or not:
+
+-
+Weigh the evidence collected during the investigation together, including the credibility of the:
+
+-
+Reporter
+
+-
+Accused
+
+-
+Witnesses
+
+-
+Supporting or conflicting evidence
+
+- Do not base the severity level on the report alone.
+
+Example:
+
+-
+A reporter alleges a Neglect & Endangerment policy violation that would map to a Severe violation, and
+
+-
+The totality of the evidence (i.e. when factoring in more context and evidence provided by the accused), supports that more likely than not, only a Moderate violation occurred, then
+
+-
+We would apply enforcement for a Moderate violation.
+
+
+
+=====
+
+
+
+-
+For inaccurate policy enforcement only:
+
+-
+If a reinstated user is a host seeking compensation for loss of booking income:
+
+-
+A full payout can be given from the date of the first canceled booking up to 14 days later
+
+-
+Apply macro:
+
+-
+Solve the case
+
+-
+There is no compensation for appeals granted under Corrected information or Qualifying circumstances:
+
+-
+Apply macro:  (for communication of result without compensation)
+
+-
+Solve the case
+
+-
+If the user is unhappy with the amount of compensation or with not being compensated:
+
+-
+Apply macro:
+
+-
+Solve the case
+
+-
+Cease further communication with the user about compensation
+
+
+
+=====
+
+
+
+The user shares compelling new information that lowers risk in this specific case and under future policy updates.
+
+To be eligible under this category, at least one of the following must be true:
+
+-
+Insufficient evidence and no pattern of safety violations:
+
+-
+The original report did not meet the standard of proof for a violation, and
+
+-
+The appealing user does not have multiple reports of safety-related violations on their account
+
+-
+Exception: Prior violations may be allowed if those reports also meet the appeals criteria
+
+-
+Resource abuse update:
+
+-
+Since the initial report, the original reporter has received a strike or been permanently removed for resource abuse, and all of the relevant conditions in the Resource Abuse workflow are met
+
+-
+Connected accounts:
+
+-
+The appealing user was removed due to connection to the accused (ex: spouse, roommate), and they now provide documentation confirming they have severed the relationship with the accused
+
+
+
+=====
+
+
+
+-
+If the appeals case includes sensitive personal information, delete the case per the Deleting tickets or cases article
+
+-
+Always use the latest policy
+
+-
+Appeals must be assessed against the most up-to-date version of the relevant policy
+
+-
+The current policy may be different from the one used at the time of removal
+
+-
+Review what the original Support Specialist did (accused and reporter cases):
+
+-
+Was documentation requested when it should have been?
+
+-
+Was the information and documentation correctly assessed against the Standard of Proof?
+
+-
+Was the correct enforcement policy applied?
+
+-
+Was the violation category correctly identified?
+
+-
+Were aggravating factors assessed appropriately?
+
+-
+Does the appeal fall under the following criteria mentioned in below sections:
+
+-
+Blank appeals form
+
+-
+Additional information needed
+
+
+
+=====
+
+
+
+|
+If
+|
+Then
+
+|
+Law enforcement is mentioned
+|
+Request a copy of the police report with personal data removed — refer to  for more information about personal data
+
+|
+Law enforcement wants to contact Airbnb
+|
+Share the Law Enforcement Portal link
+
+|
+The reporter wants to block another user
+|
+Refer to Reporting or blocking users
+
+|
+The reporter wants a review removed or blocked
+|
+Refer to Assessing a review removal request
+
+
+
+=====
+
+
+
+If there is a suspended under investigation flag:
+
+-
+If there is both a primary suspension and a suspended under investigation flag for the same incident:
+
+-
+Redact the suspended-under-investigation flag
+
+-
+Continue reviewing the primary removal appeal
+
+-
+If there is a Tier 4 suspended under investigation flag for a different incident:
+
+-
+Proceed to Multiple tier 4 suspensions
+
+-
+If there is only a suspended under investigation flag:
+
+-
+Treat it as a primary removal and proceed with the appeals flow
+
+
+
+=====
+
+
+
+When to transfer
+
+-
+An outstanding payout is unresolved
+
+-
+An ongoing investigation is unresolved
+
+-
+Update the ongoing investigation case with any additional info from the Appeals case, and solve the Appeals case
+
+-
+An appeal requires a full Safety investigation because the original investigation was not completed due to one or more users being unresponsive to the original Support Specialist
+
+-
+A threat of self-harm or violence is made
+
+-
+Prioritize addressing the immediate safety risk
+
+-
+For further guidance, refer to the Suicide and self-harm
+
+-
+The user is currently suspended and is making threats, refer to the Harassment and threats workflow.
+
+How to transfer
+
+Transfer using the Transfers to Safety article.
+
+
+
+=====
+
+
+Before the call, review all prior case notes and any cases linked to the current reservation to avoid asking the reporter to repeat information.
+
+Prepare your questions before the call based on your case, for example:
+
+-
+Are you safe right now?
+
+-
+Do you need immediate assistance (e.g., relocating)?
+
+-
+Would you prefer to communicate by message or email instead?
+
+-
+Can you tell me what happened—when, where, who was involved?
+
+-
+Do you have any relevant photos, videos, or documents to share?
+
+-
+For third-party reporter’s, try to obtain (if known):
+
+-
+Victim's name and age
+
+-
+Relationship to reporter or listing
+
+-
+Reservation code
+
+-
+Relationship between accused and victim
+
+-
+Address of incident
+
+
+
+=====
+
+
+
+If the appeals criteria is not met:
+
+-
+Apply macro:
+
+-
+Complete notes with the reason
+
+-
+Solve the case
+
+Handle pushback
+
+-
+If the user pushes back:
+
+-
+Apply macro:
+
+-
+Complete notes with the reason for the pushback
+
+-
+Solve the case
+
+-
+If the user pushes back a second time:
+
+-
+Apply macro:
+
+-
+The final decision macro includes a banner beside the case status, indicating the decision is final and cannot be reversed at this time
+
+-
+Solve the case as final decision
+
+
+
+=====
+
+
+
+|
+If
+|
+Then
+
+|
+The reported violation is a Moderate violation
+|
+
+-
+Don't restrict the account
+
+-
+Proceed to Communication and information gathering
+
+|
+The reported violation is a Severe violation
+|
+
+-
+Continue to Apply temporary restrictions
+
+
+
+=====
+
+
+
+|
+
+If
+
+|
+
+Action
+
+|
+
+The reporter is not in a safe place
+
+|
+
+Offer relocation support per the following workflows as needed:
+
+-
+
+Reservation rebooking for homes
+
+-
+
+Discretionary compensation for homes
+
+|
+
+The reporter confirms they are safe
+
+|
+
+Continue to the next step below
+
+
+
+=====
+
+
+
+If the account has several Tier 4 suspensions or both “suspended under investigation” and a primary suspension:
+
+-
+If both relate to the same event:
+
+-
+Redact the under investigation flag
+
+-
+Focus on the primary appeal
+
+-
+If they are for different events:
+
+-
+Review each suspension separately using the appeal criteria
+
+-
+If all eligible suspensions are cleared:
+
+-
+Approve the appeal
+
+-
+If any valid suspension remains:
+
+-
+Deny the appeal and close the case using macro:
+
+
+
+=====
+
+
+Regional requirements based on the guest’s country of residence apply when canceling reservations
+
+-
+EU or UK: Refer to the Guest travel insurance - EU/UK workflow
+
+-
+Australia: Refer to the Stay Protection in Australia workflow
+
+-
+USA: Refer to the Guest travel insurance - USA workflow
+
+-
+Canada: Refer to the Guest travel insurance - Canada workflow
+
+
+
+=====
+
+
+
+Action: Deactivate the listing
+
+-
+Go to Overview tab in the listing page
+
+-
+Choose Edit
+
+-
+Select Deactivate listing > Yes, deactivate it now
+
+-
+Go to Flags > Admin Flags
+
+-
+Add CBA flag with note: “Ongoing Safety investigation. Ref case#: __INSERT_CASE_NUMBER__”
+
+
+
+=====
+
+
+
+Only provide a call if the user requests one and the decision is to bring them back to the platform or the user requires a call because of their disability.
+
+-
+If the user requests a call:
+
+-
+Reply in the case using macro:
+
+-
+If the user requests a phone call due to their disability (ex: visually impaired):
+
+-
+Escalate the case to a supervisor for guidance
+
+-
+If the user mentions any disability:
+
+-
+Consult your supervisor before following the Phone support for accessibility requests article
+
+
+
+=====
+
+
+
+When to transfer
+
+-
+A user or third party reports a Neglect or Endangerment violation happened during a reservation.
+
+-
+Neglect and Endangerment violations include:
+
+-
+A Vulnerable Individual (Child, Vulnerable Adult) or animal was left without the appropriate care or supervision
+
+-
+A Vulnerable Individual or animal was exposed to dangerous or harmful situations
+
+-
+A Caregiver failed to provide for a Vulnerable Individual’s basic needs or life’s necessities
+
+How to transfer
+
+Refer to the Transfers to Safety workflow.
+
+
+
+=====
+
+
+
+-
+Complete any immediate support or rebooking actions discussed (Refer to the Reservation rebooking for homes workflow)
+
+-
+Apply the matching follow-up macro:
+
+-
+Guest reporter:
+
+-
+Host reporter:
+
+-
+Once reporter has left the listing:
+
+-
+Proceed to Contact the accused
+
+
+
+=====
+
+>Violations.
+
+When determining the offense count
+
+- Only count Neglect and Endangerment policy violations that happened on or after 30 September 2026 when deciding how many offenses a user has.
+
+- Violations dated before this date do not add to the offense count.
+
+- However, violations dated before 30 September 2026 should still be considered as part of the user's overall history on the platform when determining whether the SOP has been met.
+
+- Ex: A host has one violation involving Moderate Neglect in 2024 (before policy launch) and one similar violation in 2026 (after launch).
+
+- Investigation: The 2024 violation predates the policy launch date, so it is excluded from the offense count, but it is still part of the host's platform history.
+
+- Outcome: The 2026 violation counts as the host's first offense, not their second. The 2024 violation still weighs in favor of the SOP being met.
+
+Required consultations and notifications
+
+-
+Consult
+
+=====
+
+
+
+Action: Suspend the account
+
+-
+Check the reservation status:
+
+-
+If no active reservation:
+
+-
+Apply suspension: Tier 4: Under investigation
+
+-
+This allows you to communicate with the user via phone and email
+
+-
+If active reservation:
+
+-
+Apply Blocked from making reservations (BFMR) flag
+
+-
+This allows you to communicate with the user via messaging
+
+-
+Add note: "Ongoing Safety investigation. Ref: __INSERT_CASE_LINK__"
+
+
+
+=====
+
+
+
+Determine the next step based on how much time remains before checkout and whether the reporter wants to drop the case.
+
+Reporter wants to drop the case
+
+(applies to every scenario except More than 48 hours remain until checkout)
+
+- Apply macro:
+
+- Continue investigating
+
+- Delay contacting the accused until after checkout
+
+- Don't re-contact the reporter unless they request a follow up
+
+
+
+=====
+
+>Account removal
+
+|
+Severe Neglect
+|
+Violating:
+
+-
+Leaving an infant or toddler unattended in a hot car
+
+- Leaving an animal unattended in a hot car to the point where it needs medical assistance
+
+-
+Abandonment (left with no supervision and no clear plan to return )
+
+-
+Withholding urgent medical attention (e.g., epi-pen, insulin), resulting in Severe Injury
+
+-
+Hypothermia or heat stroke from exposure without adequate clothing, shade, or water
+
+-
+Failing to treat an obviously broken bone
+
+-
+Animal hoarding (animals kept in overcrowded and unsanitary conditions)
+
+Non-violating:
+
+-
+Leaving a 6 year old inside watching TV for an hour while the Caregiver is outside by the pool
+
+-
+Leaving a 9 year old alone for 2 hours while they're asleep at night
+
+|
+
+
+=====
+
+
+
+Use this section if both are true:
+
+-
+The report involves a services reservation at a homes listing, and
+
+-
+The accused is not the homes host
+
+-
+Contact the homes host before continuing the investigation:
+
+-
+Apply macro:
+
+-
+If the host asks for investigation details:
+
+-
+Apply macro:
+
+
+
+=====
+
+), the accused may be contacted
+
+-
+Additional guidance: If during the investigation the account is reactivated or a suspension is lifted, resume communication and continue the workflow
+
+-
+Apply final actions (ex: Ghosting suspension, Strike, or Note flag) and document as usual
+
+If any of the conditions above apply, complete any required enforcement actions, including account removal, without notifying the accused.
+
+Privacy boundaries
+
+If the accused asks who reported them, confirm we don't share information about the reporting party.
+
+Do not share:
+
+-
+The reporter's name or contact info
+
+-
+Identifying details beyond the reservation code tied to the report
+
+-
+The reporter’s testimony beyond what's needed to describe the allegation
+
+
+
+=====
+
+
+
+When to transfer
+
+If any of the following are true about the report:
+
+-
+A bodily injury not caused by a safety issue occurred at the listing during a home, service, or experience reservation
+
+-
+A third party's property was damaged or stolen during a stay
+
+-
+Property loss, damage, or additional cleaning fee requirement is reported by the host
+
+How to transfer
+
+-
+Refer to the Transfers to Claims workflow > Safety tab for the transfer contact reason and macro
+
+
+
+=====
+
+
+
+-
+If, upon review of the appeal, you determine that the violation did occur but should have warranted a less severe enforcement action:
+
+-
+Go to the Safety tab and follow the appropriate steps and macros for the less severe enforcement:
+
+-
+Warn and educate or Final warning
+
+-
+No violation (accused) or (reporter), as applicable
+
+- Solve the case
+
+
+
+=====
+
+
+
+-
+If the suspension reason is not on the Safety Primary Tier 4 list or Non-discrimination, the appeal is ineligible under this workflow
+
+-
+Route the case to the correct team for review and enforcement:
+
+-
+Example: User removed for overstaying guest:
+
+-
+Search Knowledge Center for the relevant violation
+
+-
+Transfer to the correct team using the proper contact reason and process
+
+-
+Some teams (ex: Trust) may not have Atrium access; transfer via Jira when needed
+
+-
+If escalation requires another form, follow that process
+
+-
+If unsure, ask your supervisor
+
+
+
+=====
+
+
+Use this article to:
+
+- Review reported neglect and endangerment violations
+
+- Determine whether a policy violation occurred
+
+- Apply the correct enforcement action
+
+Refer to the General information tab for the workflow boundaries and term definitions.
+
+
+=====
+
+
+
+If the account has both Tier 4 and Tier 1, 2, 3, or X suspensions:
+
+-
+Investigate the eligible Tier 4 suspension first
+
+-
+If the Tier 4 removal is upheld, deny the appeal
+
+-
+If the Tier 4 is reversed, escalate the remaining tiers to the appropriate team
+
+-
+Approve the appeal only if all suspension reasons are reversed
+
+-
+If any valid suspension that is covered by the Appeals team remains, deny the appeal and close with the standard macro
+
+-
+If a valid suspension is not covered by the Appeals team, route the case to the correct team for review and enforcement
+
+
+
+=====
+
+
+Non-account holder affiliated with the listing: Person present at listing or involved in operating, supporting, or providing services for a listing, who is not the account holder.
+
+-
+Includes, but is not limited to:
+
+-
+Assistants
+
+-
+Building managers
+
+-
+Staff or team members
+
+-
+Service providers
+
+-
+Anyone participating in or supporting a reservation
+
+-
+Person present at a listing who does not support the listing operation (ex: a roommate or resident)
+
+
+
+=====
+
+
+
+|
+If
+|
+Then
+
+|
+It’s a good time to talk
+|
+Inform them the call will be recorded: "This call will be recorded for training and quality purposes — are you comfortable with that?"
+
+|
+It’s not a good time to talk
+|
+Offer to reschedule or ask if a different communication method is preferred
+
+
+
+=====
+
+
+
+-
+If a safety case is open and the user is asking for investigation updates:
+
+-
+Add a note to the ongoing Safety case:“User asking for updates about an open case, [APPEALS CASE ID]. Additional details shared by the user on the appeals case: [summary].”
+
+-
+Attach any files or evidence from the appeals case to the Safety case
+
+-
+Close your appeals case as duplicate
+
+-
+If a safety case is open and the final decision is already made, or no safety case is open:
+
+-
+Continue reviewing the appeal per this workflow
+
+
+
+=====
+
+
+
+-
+Always make an outbound call to the reporter before scheduling a call, unless they have asked not to be called.
+
+-
+Refer to the Inbound and outbound calls (Nova Case) article as needed.
+
+-
+Refer to the Safety case handling guidelines workflow > Admin notes section to select the most relevant admin note macro.
+
+
+
+=====
+
+>Enforcement if SOP met
+
+|
+Moderate Neglect
+|
+Violating:
+
+-
+Leaving a 10 year old at the Airbnb unsupervised overnight (7:00 PM-7:00 AM)
+
+- Leaving an animal unattended in a hot car (no medical assistance needed)
+
+-
+Leaving a dog alone for a day without water
+
+-
+Failing to administer non-emergency medication for an extended period
+
+-
+Relying on the host for extended childcare without their consent, instead of arranging supervision
+
+Non-violating:
+
+-
+Leaving a teen unsupervised overnight (7:00 PM-7:00 AM)
+
+|
+
+
+=====
+
+
+
+|
+If
+|
+Then
+
+|
+Yes
+|
+Continue the call
+
+|
+No
+|
+Say: "I will pause the recording per your request" to disable the recording
+
+
+
+=====
+
+
+
+If a homes host was notified because the services reservation took place in their listing:
+
+-
+Apply macro:
+
+-
+If the homes host asks for investigation details:
+
+-
+Apply macro:
+
+
+
+=====
+
+
+
+-
+Use the table below to make the final determination
+
+-
+Once you have made your final decision, select Reject or Redact under the Restrictions tab on the case
+
+For edge case scenarios or gray areas for any categorization, consult with the Community and Product Policy team.
+
+
+
+=====
+
+
+
+-
+Use the information in the initial report to:
+
+-
+Identify the reported violation category and severity:
+
+-
+
+-
+Assess any evidence provided
+
+-
+Find the scenario that fits your case in the table below
+
+-
+Then proceed to the relevant linked section
+
+
+
+=====
+
+>Airbnb-Initiated Cancellations workflow if either applies:
+
+-
+A reported Endangerment violation
+
+-
+A non-violating individual wants to cancel and the case does not meet Airbnb-initiated cancellation criteria
+
+-
+For reservations starting within 24-72 hours on temporarily restricted guest accounts:
+
+-
+Cancel the reservation(s) as TSP with a full refund
+
+-
+Apply cancellation reason: Trust and Safety without rebooking per the
+
+=====
+
+
+
+|
+If
+|
+Then
+
+|
+Temporary restrictions were applied
+|
+Explain the restriction: "Your account access has been temporarily limited while we complete our review."
+
+
+
+=====
+
+
+
+- If the case qualifies for Claims per the Transfers to Claimsworkflow, create a separate case and then transfer.
+
+- Transfer to Claims only after the Safety investigation and actions are completed.
+
+- Never promise reimbursement. Tell the user a specialized team will review the request.
+
+
+
+=====
+
+
+
+-
+Only trained Support Specialists for neglect and endangerment appeals should use this workflow
+
+-
+For appeals cases, choose contact reason:
+
+-
+Your account and reviews > Login, verification, and security > Appealing an account suspension or removal
+
+-
+If an appeal comes from SOS, follow this workflow
+
+
+
+=====
+
+
+Before your first call: Review the Safety communication guidelines in the General Information tab.
+
+
+=====
+
+>Community and Product Policy (CPP) if:
+
+-
+The SOP is not met, but the case involves a Child or Vulnerable Adult.
+
+-
+The enforcement decision maps to the account removal of a Pro Host.
+
+-
+The report alleges that a Caregiver improperly used a Vulnerable Individual’s funds, property, or assets.
+
+-
+For a Severe and Moderate violations involving a Child:
+
+-
+Notify Law Enforcement Operations (LE Ops) by submitting the
+
+=====
+
+
+Prepare your questions before the call based on your case, for example:
+
+-
+"Can you walk me through what happened from your perspective?"
+
+-
+"What led up to the incident?"
+
+-
+"Do you have any relevant photos, videos, or documentation that may help clarify what happened?"
+
+-
+Would you prefer to communicate by message or email instead?
+
+
+
+=====
+
+
+Always assess appeals under all three criteria, whether the appeal is new or repeat.
+
+-
+Inaccurate policy enforcement
+
+-
+Corrected information
+
+-
+Qualifying circumstances
+
+You’re answering:
+
+“Does this appeal meet at least one valid basis to change the original enforcement?”
+
+
+=====
+
+
+
+- Review the report to determine whether the reported conduct may fall under the Neglect and Endangerment policy
+
+- Refer to the General information tab > Boundaries to check if the reported violation falls under another policy
+
+- If another workflow applies, proceed with the applicable workflow
+
+- If this workflow applies, continue this workflow
+
+
+
+=====
+
+
+If your case has an Emergency in progress (EIP) or requires Law Enforcement contact (LERT) help, please follow the relevant workflow.
+
+
+=====
+
+
+The tables below provide examples of cases where documentation is not available and it is unclear if the SOP is met.
+
+-
+The tables do not cover every possible combination of scenarios
+
+-
+Use the examples to help guide your decisions when coming across similar fact patterns
+
+
+
+=====
+
+>Nova cancellation reasons workflow
+
+-
+For reservations starting within 24-72 hours on temporarily restricted host accounts:
+
+-
+Cancel their guest’s reservation(s) as TSP with a full refund
+
+-
+Apply cancellation reason: Trust and Safety with rebooking per the
+
+=====
+
+
+Before taking action on a Pro Host, notify the account manager and stakeholders first.
+
+-
+Refer to the Managed and software connected Pro Hosts with a Safety or a Claims case article.
+
+
+
+=====
+
+
+Refer to the General information tab for definitions.
+
+
+=====
+
+>Then
+
+|
+
+-
+Immediate or imminent threat that could result in death or serious physical harm to a person within hours, or
+
+-
+Ongoing risk to a person’s physical safety in connection with using the Airbnb platform, where Airbnb can influence the outcome
+
+|
+
+-
+Refer to the
+
+=====
+
+
+At a minimum, a report under the Neglect and Endangerment Policy must be about some action a Caregiver has taken that impacted or could have impacted a Vulnerable Individual or animal.
+
+If the reported behavior could violate this policy and another policy, use each applicable workflow to map all violations.
+
+
+=====
+
+
+Refer to the Violations table > General information tab for more examples of violations.
+
+
+=====
+
+
+
+-
+Leaving hazardous substances, medications, firearms, or chemicals within a Child's reach
+
+-
+Animal fighting
+
+Non-violating:
+
+-
+Smoking a cigarette near a Child
+
+-
+Dog left briefly in a temperature-controlled vehicle during a short errand
+
+|
+
+
+=====
+
+
+If none apply, proceed to Initial violation assessment.
+
+
+=====
+
+
+Let the reporter know that:
+
+-
+You'll ask questions to understand what happened
+
+-
+They can pause/stop at any time
+
+-
+Messaging or email is available if preferred
+
+
+
+=====
+
+
+Example script: "Hi [user name], my name is [specialist] from Airbnb's Safety team. We received a report about [neglect/endangerment] behavior. We are calling to learn more about the situation. Please note that this call will be recorded for training, quality, and investigation purposes. Are you comfortable with this?"
+
+
+=====
+
+>EIP & Life Safety Notification Form within 60 minutes of case assignment
+
+-
+Once the reporter confirms they are safe, continue the Safety investigation
+
+|
+
+-
+Neither applies
+
+|
+
+-
+Proceed to
+
+=====
+
+>Transfer to Internal Tier 3 Safety as urgent after carefully reviewing the CSAM-handling requirements.
+
+|
+Account suspension appeal (incl. incomplete cure/confirm steps)
+|
+Proceed to the
+
+=====
+
+
+Proceed to Identify the reason for the appeal.
+
+
+=====
+
+
+
+-
+Reconfirm their preferred follow-up method
+
+-
+Let them know you'll continue investigating and follow up via their preferred method
+
+-
+Thank them for reporting
+
+
+
+=====
+
+>Safety refund and payout guidelines for reservations article
+
+-
+If the reporter is a host and is requesting reimbursement for:
+
+-
+Property damage, loss, or additional cleaning:
+
+-
+Refer to the
+
+=====
+
+
+Example script: "Hi [user name], my name is [agent name] from Airbnb's Safety team. We received your report about a [neglect/endangerment] concern at a recent reservation and we're calling to gain a better understanding and provide support. Is now a good time to speak?"
+
+
+=====
+
+>
+
+-
+Assess any evidence provided
+
+-
+Find the scenario that fits your case in the table below
+
+-
+Then proceed to the relevant linked section
+
+
+
+=====
+
+>Enforcement if SOP met
+
+|
+Endangerment
+|
+Violating:
+
+-
+Drunk driving with a Vulnerable Individual aboard
+
+-
+Pointing a firearm at a Vulnerable Individual
+
+=====
+
+
+
+-
+You'll ask questions to understand what happened
+
+-
+The call should take under 10 minutes
+
+-
+They can pause or stop at any time if uncomfortable
+
+
+
+=====
+
+
+
+-
+Reconfirm their email for follow-up
+
+-
+Let them know a thorough investigation will be conducted
+
+-
+Thank them for their time and cooperation
+
+
+
+=====
+
+>Suggestions will show after typing in the search input. Use the up and down arrows to review. Use enter to select. If the selection is a phrase, that phrase will be submitted to search. If the suggestion is a link, the browser will navigate to that page.
+
+
+
+=====
+
+>Boundaries to check if the reported violation falls under another policy
+
+- If another workflow applies, proceed with the applicable workflow
+
+- If this workflow applies, continue this workflow
+
+
+
+=====
+
+>Safety case handling guidelines > Resolution if the user continues pushing back
+
+-
+Solve the case
+
+
+
+=====
+
+
+A neglect and endangerment safety issue occurs when a Caregiver leaves a Child, Vulnerable Adult, or animal without the appropriate care or supervision or exposes them to dangerous conditions in connection with an Airbnb reservation.
+
+
+=====
+
+>Transfers and consultations > Claims section
+
+-
+A lock change (not related to damage):
+
+-
+Refer to the
+
+=====
+
+
+Use this section once you’ve confirmed:
+
+-
+You are the correct owner,
+
+-
+The case is in scope for safety appeals.
+
+
+
+=====
+
+>Safety/Claims - Reimbursements for hosts article
+
+-
+Apply the correct macro to notify the reporter of the outcome:
+
+-
+If no violation was found:
+
+=====
+
+>Safety case handling guidelines workflow > Admin notes section to select the most relevant admin note macro.
+
+
+
+=====
+
+>Nova cancellation reasons workflow
+
+-
+If the reservation starts within 48 hours:
+
+-
+Assist the impacted guest with rebooking:
+
+-
+Refer to the
+
+=====
+
+>Then
+
+|
+The reported violation is a Moderate violation
+|
+
+-
+Don't restrict the account
+
+-
+Proceed to
+
+=====
+
+>Communication and information gathering
+
+|
+The reported violation is a Severe violation
+|
+
+-
+Continue to
+
+=====
+
+>Communication and information gathering
+
+|
+Yes
+|
+
+-
+For an active reservation or one starting within 24 hours, refer to the
+
+=====
+
+>LERT Call Out Requests form.
+
+If the SOP is not met
+
+-
+After completing any required CPP consultation, proceed to
+
+=====
+
+[Note] User reported neglect or endangerment, but standard of proof not met. Ref case#: [case_number]. Listing ID: [Listing_ ID].”
+
+-
+If a violation was found:
+
+=====
+
+>Safety communication guidelines in the General Information tab.
+
+
+
+=====
+
+>Enforcement if SOP met
+
+|
+No violation
+|
+The reported issue does not violate policy.
+|
+
+
+=====
+
+>Violations table > General information tab for more examples of violations.
+
+
+
+=====
+
+>
+
+-
+If a user reopens the case to push back on the final decision:
+
+-
+Apply macro:
+
+=====
+
+
+Once you have determined the violation, severity, and enforcement from the previous section, apply the applicable enforcement to solve the case.
+
+
+=====
+
+
+Who handles this contact reason: Tier 2 Internal Safety Specialists.
+
+
+=====
+
+
+Tier 3 only: Follow the  article.

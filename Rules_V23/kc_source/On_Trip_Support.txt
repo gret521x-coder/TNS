@@ -1,0 +1,3733 @@
+
+
+|
+Sub-category
+|
+Violation tag
+|
+Tool tips
+
+|
+Misclassified Listing
+|
+Listing type or privacy not as advertised
+|
+When validating this violation, check the property type classification (entire home, private room) on the listing page and select if the documentation shows this to be inaccurate and does not match. Includes inaccurate representation of bathroom privacy.
+
+- Ex: Bathroom was advertised as private, but is shared with other guests
+
+|
+Unexpected people present
+|
+The Listing does not fully disclose who else will be present, occupying, or using the space.
+
+- Ex: The host, host’s friends or roommates, or other guests.
+
+|
+Inaccurate location
+|
+The listing address/location is incorrect, to the extent that the listing is not in the same general vicinity as anticipated by the guest (i.e. more than 250m away from the given location).
+
+|
+Material change to house rules
+|
+The host does not allow a feature that was listed as “allowed” in their House Rules, and the guest is unable to stay as a result.
+
+- Ex: Listing is set as “Pets Allowed” at time of booking, but the host refuses to allow dogs at check-in.
+
+|
+Unconfirmed reservation change
+| The host has made a substantive change to the reservation without communicating the change to the guest and without receiving consent to make the change prior to check-in. This includes unconfirmed date change or unconfirmed price change.
+
+|
+Occupancy misclassification
+|
+The listing has fewer than the number of bathrooms, bedrooms, or beds noted on the Listing page or documentation shows that the listing cannot reasonably accommodate the number of guests advertised.
+
+|
+Missing Critical Amenity
+|
+Lock on bedroom door
+|
+A lock is missing on a bedroom door in a Private Room listing.
+
+|
+Critical amenities for children
+|
+The listing is lacking this feature or amenity that was highlighted on the listing page at the time of booking or was promised by the host and is likely to be critical to a successful stay.
+
+- Ex: A crib and/or pack-and-play. Does not include things like board games or other non-critical amenities.
+
+|
+Gym
+| The listing is lacking this feature or amenity that was highlighted on the listing page at the time of booking or was promised by the host and is likely to be critical to a successful stay.
+
+|
+Pool
+
+Example of AI-generated inaccuracy:
+
+Modified listing photo
+
+Actual listing photo
+
+|
+Hot tub
+
+|
+Wifi as advertised
+
+|
+Kitchen appliances
+
+|
+Washer/dryer
+
+|
+TV
+
+|
+Dedicated workspace
+
+|
+Heating
+| The listing is lacking this feature or amenity that was highlighted on the listing page at the time of booking or was promised by the host and is likely to be critical to a successful stay.
+
+|
+Safety feature
+
+|
+Towels, bed sheets, bed linens
+
+|
+Free parking
+
+|
+Electric vehicle charging
+| The listing is lacking any access to electric vehicle charging that was highlighted on the listing page at the time of booking or was promised by the host and is likely to be critical to a successful stay.
+
+|
+Home safety amenities
+| The listing is lacking a fire extinguisher, carbon monoxide alarm, smoke alarm, and/or first aid kit that was highlighted on the listing page at the time of booking or was promised by the host and is likely to be critical to a successful stay.
+
+|
+Other critical amenity
+| When selecting this category, record the critical amenity that is being reported as missing. This amenity should have been highlighted on the listing page at the time of booking or promised by the host and is likely to be critical to a successful stay.
+
+|
+Missing Additional Amenity
+|
+House essentials: soap, toilet paper, etc.
+| The evidence should show that the listing is lacking these house essentials and they were highlighted on the listing page at the time of booking or promised by the host. These are typically easily resolvable or replaceable as they are common items.
+
+|
+Dishes and silverware
+| The evidence should show that the Listing is lacking utensils including dishes (mugs, plates, bowls, glasses, spoons, forks). Ensure that it was highlighted on the listing page at the time of booking or promised by the host.
+
+|
+Cooking basics
+| The evidence should show that the listing is lacking the cooking basics such as knives, utensils, pots, pans and that were highlighted on the listing page at the time of booking or promised by the host, but is easily resolvable or replaceable.
+
+|
+Other additional amenity
+| Document what additional amenity the listing is lacking, ensure it was highlighted on the listing page at the time of booking or promised by the host and is easily resolvable or replaceable.
+
+|
+Low Functioning Amenity
+|
+Amenity not working as expected
+|
+A host did not disclose that a critical or additional amenity isn't at full functionality, but the amenity is still able to be used and the host has been given a chance to address the issue but can not fix it within a reasonable timeframe.
+
+Ex:
+
+- Wi-Fi was advertised as high speed, but the signal strength is extremely weak due to an incident outside of the host’s control.
+
+- Hot tub that won’t heat properly
+
+|
+Undisclosed Access Restrictions
+|
+Unexpected access restrictions
+|
+An amenity was not disclosed to have access limitations or other rules undisclosed before booking which have a significant impact on the guest experience.
+
+- Ex: The hot tub is temporarily closed for routine cleaning, or closed from 6:00 PM–10:00 AM
+
+|
+Undisclosed Prolonged and Disruptive Noise
+|
+Unexpected noise
+|
+The level of noise in or around the listing is prolonged (i.e., not a single incident), is disruptive to the point that it interferes with the comfort and/or sleep of a guest inside the property, and was not disclosed to the guest prior to booking.
+
+|
+Major Aesthetic Discrepancy
+|
+Major aesthetic discrepancy
+
+Examples of AI-generated inaccuracies:
+Modified listing photo
+
+Actual listing photoModified listing photo
+
+Actual listing photo
+
+Modified listing photoActual listing photo |
+Compare the documentation with the photos in the listing. There should be clear signs of furniture and decor that have been significantly changed such that the in-person experience is significantly inconsistent with the listing page. This includes inaccuracies attributable to the use of AI or other digital technology in generating the listing photos.
+
+If the inaccuracies reflect minor redecorating choices and are not attributable to the use of AI or other digital technologies, choose Minor Decor Variations instead.
+
+|
+Minor Decor Variations
+| Minor decor variations | The documentation should show that the listing varies slightly from photos, but the inaccuracies reflect minor redecorating choices, not material changes to the overall style of the listing. This refers to physical changes, not inaccuracies attributable to the use of AI or other digital technology. If it is more likely than not that AI or other digital technology created the inaccuracy (ex: AI watermarks, garbled text in images, inaccuracies that can’t be explained by physical changes to the listing) or the in-person experience is significantly inconsistent with the listing page, refer to Major Aesthetic Discrepancy above.
+
+|
+Unexpected Amenity Issue
+|
+Unexpected amenity issue
+|
+A missing critical amenity or missing additional amenity that would usually be deemed a violation, but the issue is unexpected. Only apply this violation if the guest wasn't notified in advance of check-in, if possible, and if the issue hasn't previously been reported.
+
+- Ex: The dishwasher broke during the last stay and the host didn't notify the guest of the issue prior to check-in.
+
+|
+Minor Undisclosed Rules
+|
+Minor undisclosed rules
+|
+Documentation should show there were undisclosed rules which have a minor impact on the quality of the guest's stay
+
+- Ex: A rule requiring guests to remove shoes inside the house.
+
+| Bait and switch | Misleading listing |
+Deliberately misleading guests by listing and advertising a space (or a significant feature of a space) which is not provided to the guest on arrival, with an inferior space being provided instead; or requests for additional payment to access/use features of a space that were advertised as part of the listing at the time of booking.
+
+Examples:
+
+- Missing major critical amenity that was promised in listing, such as a pool or A/C.
+
+- Guest reports being switched to a different listing than the one booked and is dissatisfied with the listing.
+
+- Listing is in a different location than advertised.
+
+- Listing advertised the whole home and is actually just a room or shared space.
+
+
+
+=====
+
+
+
+|
+Sub-category
+|
+Violation tag
+|
+Tool tips
+
+|
+Mold
+|
+High health risk mold
+
+|
+
+- Mold which could reasonably risk the health of guests and will require professional inspection to resolve.
+
+- If the mold is located near frequently running water such as the sink, shower, and can be easily resolved by wiping down the area then go back and select the Mold in a natural location tag.
+
+|
+Pests
+|
+High health risk pest
+|
+A pest that is either a known carrier of disease, or has a bite or sting which can cause severe harm. Ex:
+
+- Nuisance animals/rodents such as rodents, bats, raccoons, skunks, etc.
+
+- Parasites such as ticks, fleas, lice, mites, etc.
+
+- Stinging insects such as bees, wasps, hornets, fire ants, scorpions, etc.
+
+- Poisonous spiders such as black widow, brown recluse, wolf spiders, etc.
+
+|
+Infestations
+
+|
+The state of being invaded or overrun by pests.
+
+- Some part of the interior of the listing is invaded or overrun by pests and/or has an unexpectedly large number of pests such that it significantly impacts the guest's stay.
+
+|
+Incomplete Turnover
+|
+Dirty linens
+|
+Unlaundered linens (this includes linens that are visibly unwashed or have an odor). Linens are fabric household goods intended for daily use, such as bedding, tablecloths, and towels.
+
+|
+Bodily fluids
+|
+Bodily fluids are present in the listing. Look for clear evidence that may show that no cleaning was done between reservations and the listing is left in a condition that poses immediate health risks.
+
+- Ex: Bodily fluids in an unclean bathroom or bodily fluids in uncleaned linens and towels. Bodily fluids include, but are not limited to: blood, urine, semen (seminal fluid), vaginal secretions, saliva, nasal fluid and breast milk
+
+|
+Furniture stains
+|
+Look for furniture items that have stains, spills, etc. in the documentation provided. Includes old or worn upholstery.
+
+|
+Noticeable smell
+|
+This violation may be difficult to provide supporting documentation but there may be cases where the user is able to provide documentation around the source of the odor
+
+- Ex: Leftover food that has expired or a pervasive odor throughout the place or in a sleeping area). Look for patterns in the Listing Issues Page as there may be previous noticeable smell complaints.
+
+|
+Trash around the listing
+|
+The state of the Listing makes it unreasonable for the guest to stay and multiple pieces of trash are found inside the listing (not in trash receptacles). Documentation should show that no cleaning was done between reservations. If there is trash left within the listing in trash receptacles utilize the "Trash left behind in trash barrels" violation.
+
+|
+Trash left behind in trash barrels
+|
+Trash is left in receptacles within the listing
+
+- Ex: The cleaner forgot to take the trash out. If trash is strewn throughout the listing, outside of trash receptacles/trash barrels, utilize the "Trash around the listing" violation.
+
+|
+Unswept floors or unvacuumed carpets
+
+|
+The floors are unswept or carpets are unvacuumed. Documentation should show a clear neglect to the floors/carpet. Look for debris on the floors. Doesn't apply if there is only natural amounts of dust or if the floors are dirty in spaces not immediately visible (ex: under the couch, behind the fridge).
+
+|
+Dirty appliance(s)
+
+|
+Includes all large appliances (oven, dishwasher, refrigerator) that have visible signs that they have not been well cleaned (ex: spills, grease).
+
+|
+Significant amount of hair or pet hair
+|
+Unreasonable amounts of pet hair/dander that makes it unreasonable for the guest to stay. Includes pet waste within the listing.
+
+|
+Messy kitchen
+|
+Documentation should show unclean counters, spills and crumbs left which show that it was not properly cleaned for the next guest (ex: unwashed dishes in dishwasher).
+
+|
+Dirty bathroom
+|
+Documentation should show unclean bathroom counters, toilets, or tubs/showers that have not been wiped down (ex: hair, makeup residue, excessive soap and scum).
+
+|
+Personal belongings scattered around listing or excessive clutter
+|
+Documentation should show personal belongings or items untidy or strewn about the Listing. Does not include personal belongings that are put away (ex: stored on shelves, in cupboards) or personal belongings in common spaces of shared space/private room listings.
+
+|
+Mold
+|
+Mold in a natural location
+
+|
+Mold found in a natural location such as the bathroom or kitchen where moisture is typically present that can easily be resolved by wiping the area down. This is usually found in areas where water is exposed such as sinks, showers, tubs, windows, etc.
+
+|
+Pests
+|
+Low health risk pests
+
+|
+Documentation should show the types of pests that aren't likely to harm humans but are often found in homes, causing nuisance and inconvenience.
+
+Ex:
+
+- Cockroaches, non-poisonous spiders such as daddy longlegs, grass spiders, etc.
+
+- Occasional invaders such as crickets, centipedes, geckos/small lizards, silverfish, earwigs, ladybugs, etc.
+
+- Stored product pests such as moths, ants, etc.
+
+|
+Cleanliness Oversight
+|
+Moderate amounts of pet hair in a pet friendly listing
+
+|
+The listing is a pet-friendly listing and there is a small to moderate amount of pet hair that a guest should reasonably expect in a pet friendly listing even if the listing had been cleaned prior to the stay. If the amount of hair indicates a significant lack of cleaning, select "Significant amount of hair or pet hair".
+
+|
+Natural amounts of dust
+
+|
+The documentation should show visible amounts of dust that may have been missed during a clean.
+
+|
+Smell that is not strong
+|
+There may not be documentation to support this violation, check the Listing issues page to see if there is a pattern of this violation.
+
+|
+Listing dirty in spaces not immediately visible
+|
+Examples of this may be under the couch, behind the fridge, usually in harder to reach spaces.
+
+|
+Worn Furnishings
+|
+Worn furnishings
+|
+Look for signs of wear and tear within the interior of the listing due to use and not due to a lack of cleaning.
+
+
+
+=====
+
+
+
+| Change log | Published date
+
+| PN-5066 | Resolutions 2/Resolutions 2 SE & Elevated Support tabs | Updated info on goodwill reason alignments | Sarah Miller | Nov 11, 2026
+
+| KM-45782 | Resolutions 2/Resolutions 2 SE tab > Follow the On Trip Support Nova guide section | Corrected the sequence as per the CJK feedback | Sagar Basnate | Nov 11, 2026
+
+| PN-4409| Res 2/Res 2 SE tab| First late reports updates to refund guidance and other sections for resolutions and elevated| Aakansha  | Nov 11, 2026
+
+| PN-4409| Merged Resolutions 2/R2 SE and ES tab| Aakansha  | Nov 11, 2026
+
+| KM-45782 | Resolutions 2/Resolutions 2 SE tab > Follow the On Trip Support Nova guide section | Added info about issues that cannot be documented | Sagar Basnate | Nov 6, 2026
+
+| KM-46492 | Resolutions 2/Resolutions 2 SE tab > Guest wants to leave the listing or has already left section | Added info about first time no documentation or FTB exemption admin flag | Sagar Basnate | Nov 5, 2026
+
+| PN-4409 | Ongoing Training article created | Aakansha  | Oct 15, 2026
+
+| PN-3158 | Updated  R2 > contact the host section | Kumar S | Oct 7, 2026
+
+| PN-2578 | Resolutions 2/Resolutions 2 SE tab & Elevated Support tab | Updated goodwill sections for smart spend guidance rollout w/ NG | Sarah Miller | Sep 30, 2026
+
+| KM-46650| Resolutions 2 tab > Mediate with the guest and host section > Check the Resolution Center (RC) section > If there is no ongoing Resolution Center case section updated| Sayan | Sep 11, 2026
+
+| PP-32964: Under Elevated tab : Follow the On Trip Support Nova guide section > updated 1 step and Contact the host section steps updated | Arpit | Sep 7, 2026
+
+| KM-46051 | Resolutions 2 tab > Mediate with the guest and host section > Check the Resolution Center (RC) sub section > Clarified the workflow steps | K Niveditha | Sep 3, 2026
+
+| KM-46446 | Workflow coverage (click to expand...) > This workflow covers > Fixed Typo | + KM-46138 | Resolutions 2/Resolutions 2 SE and Premium Support tab > When to transfer to Trust > Updated CR - Listing doesn’t match online description | Aabha Nath  | Sep 2, 2026
+
+| KM-46393| added Listing type or privacy not as advertised in the violations table and Resolutions 1 tab| Priya | Aug 18, 2026
+
+| TU-16928 | Check in/out's Transfer Heading Audit | PS tab | Kumar S | Aug 12, 2026
+
+| Project Unity | Added "Hotel on Airbnb On Trip guest issue" section in the ES and PS tabs | Jyotsana | Aug 12, 2026
+
+| Project Unity | Added anchors in the "Hotel on Airbnb On Trip guest issue" section in the ES and PS tabs | Jyotsana | Aug 12, 2026
+
+| KM-45630 | General Information tab > Violation guidance section | Amended an example | Shobhit | Jun 24, 2026
+
+| PN-3030| Launched cancellation scam updates to R1/R2 and R2 SE/PS tab| Aakansha  | Jun 17, 2026
+
+| KM-45916 | Elevated Support tab > Goodwill gestures | Offering a goodwill gesture > Updated HC routing in point 3b | Aabha Nath  | Jun 17, 2026
+
+| PN-3886 | Added CS to Trust transfer modal | Res 2/SE tab | Bonnie C | Jun 16, 2026
+
+| PN-2975 | Resolutions 2 tab > Removed LQH contact instructions from 'Follow NG' section and added mention to include LQH when contacting hosts in 'Confirm and submit violations' section | Lisa S | Jun 5, 2026
+
+| Search enhancements | Subject terms added | Emma Wolman | Jun 3, 2026
+
+| PN-2975 | Resolutions 2 tab > Added info for handling cases with Low Quality Hosts | Lisa S | May 27, 2026
+
+| PN-2578 | Leadership tab | Streamlining of expense approval guidelines for the Make Goods project and related article's leadership tabs | Sarah Miller | May 21, 2026
+
+| KM-45672 | R2/R2SE  | Typo fix from the previous updates  | "If there is no ongoing Resolution Center case"  |  Mayu Frank | May 19, 2026
+
+| KM-45672 | R2/R2SE > If there is no ongoing Resolution Center case: | Clarified mediation step when no RC case exists (added guidance to mediate with host before continuing the guide) |  Mayu Frank | May 15, 2026
+
+| PN-2578| R2/R2SE | Discretionary compensation term update (Proposed value to suggested value)| Aakansha | May 12, 2026
+
+| PP-32964 | Elevated tab > Contact the host section > Calling process for urgent and non-urgent cases | Jyotsana | May 11, 2026
+
+| KM-45609 | GI tab > Violations guidance | Pests > High health risk pest > fixes typo error | Aabha Nath | May 7, 2026
+
+| KM-45312| General information tab> Ground Rules for Homes Hosts > Under communication, corrected the time line| Prakriti | May 6, 2026
+
+| Project Unity | R2/R2SE tab > Added section, "Hotel on Airbnb On Trip guest issue". Mediate with the guest and host Check the Resolution Center (RC) > Added step 1.a | Patrick Anderson | May 2, 2026
+
+| [Pilot] Asana feedback | Elevated tab > Removal of FTB flag, process refinement, additional service refund guidelines | Jyotsana | Apr 30, 2026
+
+| PN-2578| Make goods GBV% updates | R2 and Leads tab | Aakansha  | Apr 29, 2026
+
+| PP-32844 | AI inaccuracies related guidelines added to the workflow | Kumar S | Apr 29, 2026
+
+| PN-2578: Make Goods| Updated the "Check the Resolution Center (RC)" section in the R2 tab| Sayan Chatterjee | Apr 16, 2026
+
+| PP-32447 | Updated Boundaries of this workflow to include routing information for the booking on behalf of / unauthorized third party check-in workflows | Kelsey Sigle | Apr 13, 2026
+
+| Taxonomy labeling task | Added subjects in the metadata | Aakansha  | Apr 10, 2026
+
+| KM-45245 | Premium Support tab > Cure and confirm | Updated point 2.c.iii.1 | Aabha Nath | Apr 8, 2026
+
+| PP-32557| [Resolutions 2 /Resolutions 2 SE] | Reverted to previous version | Trishna | Mar 27, 2026
+
+| PP-32557 | Resolutions 2/Resolutions 2 SE tab | Article update+ soft closure added | Priya | Mar 26, 2026
+
+| PP-32557| [Resolutions 2 /Resolutions 2 SE] | Reverted to previous version | Trishna | Mar 26, 2026
+
+| PP-32964: Post launch changes in ES tab — Changes done from 30 minutes to an hour in the Contact the host & Host contact attempt was unsuccessful section  | Mar 20, 2026
+
+| PP-33907 | Resolutions 2/2 SE tab > When to transfer to Trust section  | Added info on attaching a reservation ID to the case | Bonnie C | Mar 16, 2026
+
+| MG updates | Reverting last change, re-added CR "Disputing a violation of the ground rules for Hosts" | Patrick Anderson | Mar 3, 2026
+
+| PP-32964: New Elevated Support tab added | Arpit | Mar 2, 2026
+
+| MG update | Removed the CR "Disputing a violation of the ground rules for Hosts" from article | Patrick Anderson | Mar 2, 2026
+
+| KM-44674 | Resolutions 2 (Appeals) tab > Violation disputes section | Workflow > Minor formatting | Aabha Nath | Feb 9, 2026
+
+| Make Goods feedback | Removed newly added RR tab. R2/R2SE > Confirm and submit violations > Added step 3.a.i and steps 3.b. R2/R2SE > Cure and confirm > changed "4 days" to "48 hours" to match Nova Guide. | Patrick Anderson | Jan 23, 2026
+
+| Update for RR request from BPI | Added RR tab for old WF steps for Cure and confirm since they can't access NG | Patrick Anderson | Jan 15, 2026
+
+| Atrium frontline update Features 104 | R2 Tab > Contact the host | Updated the calling hours | Aakansha   | Jan 12, 2026
+
+| KM-44031 | R2/R2SE tab > Refund guidance | Column Violation / Issue type > Added Infestations bullets | Aabha Nath | Dec 23, 2025
+
+| Make Goods alignment | R2/R2SE > Mediate with the guest and host > Check the Resolution Center (RC) > Added 1.b. "Confirm any Resolution Center case for on-trip issues has the correct on-trip contact reason and use the on-trip Nova Guide" | Patrick Anderson | Dec 16, 2025
+
+| OCM-8577 | R2/R2SE > Goodwill gestures > Added section, "Goodwill for low/none severity violations limited to coupons in NG". Edited/added headers | Patrick Anderson | Nov 19, 2025
+
+| OCM-8575 | R2/R2SE tab > Goodwill gestures > Added section, "Reservation spend cap for goodwill gestures" | Patrick Anderson | Nov 19, 2025
+
+| PP-33334 | Updated instructions on when/how to transfer to Trust and Bait and switch scenarios | Kelsey Sigle | Nov 18, 2025
+
+| Codify/MG | R2/R2SE tab > Offering a goodwill gesture table > Issue was disclosed in the listing description > Added, "A loss to bridge the gap where the guest's issue was clearly disclosed in the host's listing description" | Patrick Anderson | Nov 14, 2025
+
+| MG NG Goodwill reasons update | R2/R2SE tab > Offering a goodwill gesture > Table updated with new Goodwill reasons and definitions | Patrick Anderson | Nov 13, 2025
+
+| OCM-8607 | Added case handling best practices for On Trip Support and updated guidance to not give a percentage amount when discussing refunds. | Kelsey Sigle | Nov 11, 2025
+
+| OCM-7511 | Added about the contents around HGR violation "Unmet financial commitments" for homes | Kumar S | Oct 29, 2025
+
+| KM-43355 feedback | R2/R2SE tab > Refund guidance table > The guest did not provide valid proof or documentation of the issue. > Update flag to "First Time pass - no documentation" and note | Patrick Anderson | Oct 29, 2025
+
+| Leadership tab | Removed the section, "Hotel rebooking guidance". All relevant content for this tab should be in the "Discretionary compensation for homes" article | Patrick Anderson | Oct 20, 2025
+
+| OCM-7794 | R2/R2SE > Offering a goodwill gesture | Added, "Beginning October 2025, the goodwill section of the On Trip Support Nova Guide will only show coupon and reimbursement options" | Patrick Anderson | Oct 13, 2025
+
+| OCM-7794 | Leadership tab | Removed content and redirect to "Discretionary compensation for homes" article | Patrick Anderson | Oct 10, 2025
+
+| KM-43054: Removed the Transfer steps for Premium Support to specialty team section in the PS tab and replaced it with the Transfer to Safety (Urgent) callout | Arpit | Oct 7, 2025
+
+| General information tab > Exceptions to the Nova Guide | Removed section, no longer applicable | Patrick Anderson | Oct 7, 2025
+
+| R2/R2SE tab > Offering a goodwill gesture | Minor organizational/grammar updates | Patrick Anderson | Oct 2, 2025
+
+| OCM-7679 | Resolutions2/2SE | Removed GTI France article reference | Yuvraj Thakur | Oct 1, 2025
+
+| OCM-8401: Premium Support Tab > Transfer steps for Premium Support to specialty team > Updated the pend timeline to 24 hours | Aakansha K | Sep 30, 2025
+
+| R2/R2SE tab > Follow the On Trip Support Nova guide | Updated formatting | Patrick Anderson | Sep 29, 2025
+
+| OCM-7679 | Resolutions 2/Resolutions 2 SE | Removed Transfer to CSI Section | Pardeep Malik | Sep 18, 2025
+
+| OCM-7794 | Introduction > Callout snippet | Removed/archived pilot info | Patrick Anderson | Sep 3, 2025
+
+| Updated summary: This article was previously called 'Material Defects' | Aug 7, 2025
+
+
+
+=====
+
+
+
+| Scenario | Violation / Issue type | Refund amount
+
+|
+The host has offered a refund amount and the guest agrees to it.
+
+This may happen whether the guest stays, leaves, or has already left.
+| All | If a monetary refund has been agreed to through mediation, help the host process the refund.
+
+|
+There is proof that the issue / violation has occurred.
+
+AND
+
+The guest stays in the listing, or stayed the full reservation
+|
+
+- High risk mold*
+
+- Bodily fluids*
+
+- Listing room type or privacy not as advertised
+
+- Unexpected people present
+
+- Inaccurate location
+
+- Undisclosed house rules
+
+- Unconfirmed reservation change
+
+- Occupancy misclassification
+
+- High health risk pest
+
+- Infestations
+
+- Dirty linens*
+
+- Trash around the listing*
+
+- Unswept floors or unvacuumed carpets*
+
+- Significant amount of pet hair*
+
+- Gym
+
+- Pool
+
+- Hot tub
+
+- Wifi as advertised
+
+- Kitchen appliances
+
+- Washer dryer
+
+- TV
+
+- Dedicated workspace
+
+- Air conditioning
+
+- Heating
+
+- Safety feature
+
+- Home safety amenities
+
+- Towels / bed sheets / bed linens
+
+- Electric vehicle charging
+
+- Free parking
+
+- Critical amenities for children
+
+- Other critical amenity
+
+- Lock on bedroom door
+
+- Hard to locate
+
+- Unclear instructions
+
+- Trouble with lock
+
+- Unresponsive Host
+
+- Noticeable smell*
+
+- Messy kitchen*
+
+- Dirty bathroom*
+
+- Personal belongings scattered around listing or excessive clutter*
+
+- Amenity not working as expected
+
+- Unexpected access restrictions
+
+- Unexpected noise
+
+- Major aesthetic difference
+
+- Unexpected amenity issue
+
+|
+30% of the impacted nights as a refund from the Host
+
+In addition, you may refer to Offering a goodwill gesture, if you deem it necessary.
+
+|
+There is proof that the issue / violation has occurred.
+
+AND
+
+The guest leaves/left the listing early.
+|
+
+- High risk mold*
+
+- Bodily fluids*
+
+- Listing room type
+
+- Unexpected people present
+
+- Inaccurate location
+
+- Undisclosed house rules
+
+- Unconfirmed reservation change
+
+- Occupancy misclassification
+
+- High health risk pest
+
+- Infestations
+
+- Dirty linens*
+
+- Trash around the listing*
+
+- Unswept floors or unvacuumed carpets*
+
+- Significant amount of pet hair*
+
+- Gym
+
+- Pool
+
+- Hot tub
+
+- Wifi as advertised
+
+- Kitchen appliances
+
+- Washer dryer
+
+- TV
+
+- Dedicated workspace
+
+- Air conditioning
+
+- Heating
+
+- Safety feature
+
+- Home safety amenities
+
+- Towels / bed sheets / bed linens
+
+- Electric vehicle charging
+
+- Free parking
+
+- Critical amenities for children
+
+- Other critical amenity
+
+- Lock on bedroom door
+
+- Hard to locate
+
+- Unclear instructions
+
+- Trouble with lock
+
+- Unresponsive Host
+
+- Noticeable smell*
+
+- Messy kitchen*
+
+- Dirty bathroom*
+
+- Personal belongings scattered around listing or excessive clutter*
+
+- Amenity not working as expected
+
+- Unexpected access restrictions
+
+- Unexpected noise
+
+- Major aesthetic difference
+
+- Unexpected amenity issue
+
+|
+30% of the impacted nights as a refund from the Host
+
+100% refund from the host of all nights not spent
+
+In addition, you may refer to the Offering a goodwill gesture, if you deem it necessary.
+
+|
+The guest did not provide valid proof or documentation of the issue.
+
+AND
+
+The guest stays in the listing, or stayed the full reservation or left early
+
+AND
+
+The guest does not have the “first time no documentation”, “first late report”, or "FTB exemption" admin flag
+|
+
+- High risk mold*
+
+- Bodily fluids*
+
+- Listing room type
+
+- Unexpected people present
+
+- Inaccurate location
+
+- Undisclosed house rules
+
+- Unconfirmed reservation change
+
+- Occupancy misclassification
+
+- High health risk pest
+
+- Infestations
+
+- Dirty linens*
+
+- Trash around the listing*
+
+- Unswept floors or unvacuumed carpets*
+
+- Significant amount of pet hair*
+
+- Gym
+
+- Pool
+
+- Hot tub
+
+- Wifi as advertised
+
+- Kitchen appliances
+
+- Washer dryer
+
+- TV
+
+- Dedicated workspace
+
+- Air conditioning
+
+- Heating
+
+- Safety feature
+
+- Home safety amenities
+
+- Towels / bed sheets / bed linens
+
+- Electric vehicle charging
+
+- Free parking
+
+- Critical amenities for children
+
+- Other critical amenity
+
+- Lock on bedroom door
+
+- Hard to locate
+
+- Unclear instructions
+
+- Trouble with lock
+
+- Unresponsive Host
+
+- Noticeable smell*
+
+- Messy kitchen*
+
+- Dirty bathroom*
+
+- Personal belongings scattered around listing or excessive clutter*
+
+- Amenity not working as expected
+
+- Unexpected access restrictions
+
+- Unexpected noise
+
+- Major aesthetic difference
+
+- Unexpected amenity issue
+
+|
+30% of the impacted nights as a refund from Airbnb - Loss ID: Policy Exception - Non-Eligible AirCover - Refund and 100% refund from Airbnb of all nights not spent.
+Educate the guest on the policy and that we need proof and timely reporting in order to ensure we apply a fair outcome.
+In addition, you may refer to the Offering a goodwill gesture
+
+| There is proof that the issue / violation has occurred, regardless of whether the guest stayed for the full reservation or left early |
+
+- Had to wait
+
+- Hard to get inside
+
+- Trash left behind in trash barrels
+
+- Dirty appliance
+
+- House essentials
+
+- Dishes and silverware
+
+- Cooking basics
+
+- Other additional amenity
+
+- Mold in a natural location
+
+- Low health risk pests
+
+- Moderate amounts of pet hair in a pet friendly listing
+
+- Natural amounts of dust
+
+- Smell that is not strong
+
+- Listing dirty in spaces not immediately visible
+
+- Worn furnishings
+
+- Furniture stains
+
+- Minor decor variations
+
+- Minor undisclosed rules
+
+|
+10% of the impacted nights as a refund from the host
+
+|
+The guest did not provide valid proof or documentation of the issue, regardless of whether the guest stayed for the full reservation or left early
+
+AND the guest stayed for the full reservation or spent some nights at the listing
+
+AND
+
+The guest does not have the “first time no documentation”, “first late report”, or "FTB exemption" admin flag applied from a previous case
+
+The guest has the First Late Report (FLR), First Time No Documentation (FTND) or First Time Booker (FTB), flag available to select in the NG.
+
+(Reminder if the guest has no evidence and there are no exceptions available, they cannot get a policy refund but may you may offer them goodwill, if you deem it appropriate in your case.)
+
+|
+
+- Had to wait
+
+- Hard to get inside
+
+- Trash left behind in trash barrels
+
+- Dirty appliance
+
+- House essentials
+
+- Dishes and silverware
+
+- Cooking basics
+
+- Other additional amenity
+
+- Mold in a natural location
+
+- Low health risk pests
+
+- Moderate amounts of pet hair in a pet friendly listing
+
+- Natural amounts of dust
+
+- Smell that is not strong
+
+- Listing dirty in spaces not immediately visible
+
+- Worn furnishings
+
+- Furniture stains
+
+- Minor decor variations
+
+- Minor undisclosed rules
+
+|
+10% of the impacted nights as a refund from Airbnb - Loss ID: Policy Exception - Non-Eligible AirCover - Refund
+
+Educate the guest on the policy and that we need proof and timely reporting in order to ensure we apply a fair outcome.
+
+In addition, you may refer to Offering a goodwill gesture, if you deem it necessary
+
+|
+The guest did not provide valid proof or documentation of the issue
+
+AND, the guest did not spend any night at the listing
+
+AND
+
+The guest does not have the “first time no documentation” , “first late report” or "FTB exemption" admin flag applied from a previous case
+
+The guest has the First Late Report (FLR), First Time No Documentation (FTND) or First Time Booker (FTB), flag available to select in the NG.
+
+(Reminder if the guest has no evidence and there are no exceptions available, they cannot get a policy refund but may you may offer them goodwill, if you deem it appropriate in your case.)
+|
+
+- Had to wait
+
+- Hard to get inside
+
+- Trash left behind in trash barrels
+
+- Dirty appliance
+
+- House essentials
+
+- Dishes and silverware
+
+- Cooking basics
+
+- Other additional amenity
+
+- Mold in a natural location
+
+- Low health risk pests
+
+- Moderate amounts of pet hair in a pet friendly listing
+
+- Natural amounts of dust
+
+- Smell that is not strong
+
+- Listing dirty in spaces not immediately visible
+
+- Worn furnishings
+
+- Furniture stains
+
+- Minor decor variations
+
+- Minor undisclosed rules
+
+|
+The guide will process this scenario as a CBG with 100% refund from Airbnb of all nights not spent.
+
+Educate the guest on the policy and that we need proof and timely reporting in order to ensure we apply a fair outcome.
+
+In addition, you may refer to Offering a goodwill gesture, if you deem it necessary
+
+|
+The guest did not provide valid proof or documentation of the issue, regardless of whether the guest stayed for the full reservation or left early
+
+AND
+
+The guest has used "first time no documentation", “first late report”, or "FTB exemption" admin flag already
+
+| All |
+Do not take a refund from the Host unless the Host already agreed to it.
+
+Educate the guest on the policy and that we need proof and timely reporting in order to ensure we apply a fair outcome
+
+In addition, you may refer to Offering a goodwill gesture, if you deem it necessary
+
+| Host didn’t provide a promised refund or compensation | Unmet financial commitments | Process a refund of the promised amount, adjusted from the host payout.*Cleaning fee will be refunded by the Host to the guest only in asterisk-marked cases.
+
+
+
+=====
+
+
+
+|
+Scenario
+|
+Violation / Issue type
+|
+Refund amount
+
+|
+
+- The host has offered a refund amount and the guest agrees to it.
+
+- This may happen whether the guest stays, leaves, or has already left.
+
+|
+All
+|
+If the host needs help to process the refund for the agreed amount, help them process the refund.
+
+|
+
+- The host has offered a refund amount, but the guest wants more.
+
+- This may happen whether the guest stays, leaves, or has already left.
+
+|
+All
+|
+You may take up to $10,000 USD as a loss to make up the difference between the host and the guest. If you think the guest should receive more than $10,000 USD, consult with your Team Lead.
+
+If the host needs help to process the refund for the agreed amount, help them process the refund.
+
+|
+There is proof that the issue / violation has occurred.
+
+AND
+
+The guest stays in the listing, or stayed the full reservation
+|
+Bed bugs
+|
+
+- 30% of the impacted nights as a refund from Airbnb - Loss ID: Policy Exception - Non-Eligible AirCover - Bed Bugs
+
+- Full refund of the cleaning fee from the host
+
+You may take up to $10,000 as a discretionary loss as “Goodwill” loss reason
+
+|
+There is proof that the issue / violation has occurred.
+
+AND
+
+The guest stays in the listing, or stayed the full reservation
+|
+
+- High risk mold
+
+- Bodily fluids
+
+- Listing room type
+
+- Unexpected people present
+
+- Inaccurate location
+
+- Undisclosed house rules
+
+- Unconfirmed reservation change
+
+- Occupancy misclassification
+
+- High health risk pest
+
+- Infestations
+
+- Dirty linens
+
+- Trash around the listing
+
+- Unswept floors or unvacuumed carpets
+
+- Significant amount of pet hair
+
+- Gym
+
+- Pool
+
+- Hot tub
+
+- Wifi as advertised
+
+- Kitchen appliances
+
+- Washer dryer
+
+- TV
+
+- Dedicated workspace
+
+- Air conditioning
+
+- Heating
+
+- Safety feature
+
+- Home safety amenities
+
+- Towels / bed sheets / bed linens
+
+- Electric vehicle charging
+
+- Free parking
+
+- Critical amenities for children
+
+- Other critical amenity
+
+- Lock on bedroom door
+
+- Hard to locate
+
+- Unclear instructions
+
+- Trouble with lock
+
+- Unresponsive host
+
+- Noticeable smell
+
+- Messy kitchen
+
+- Dirty bathroom
+
+- Personal belongings scattered around listing or excessive clutter
+
+- Amenity not working as expected
+
+- Unexpected access restrictions
+
+- Unexpected noise
+
+- Major aesthetic difference
+
+- Unexpected amenity issue
+
+|
+
+- 30% of the impacted nights as a refund from the host
+
+- You may take up to $10,000 USD as a discretionary loss as “Goodwill” loss reason
+
+|
+There is proof that the issue / violation has occurred.
+
+AND
+
+The guest leaves/left the listing early.
+|
+Bed bugs
+|
+
+- 50% of the impacted nights as a refund from Airbnb - Loss ID: Policy Exception - Non-Eligible AirCover - Bed Bugs
+
+- 100% refund from the host of all nights not spent (CBH)
+
+- You may take up to $10,000 as a discretionary loss as “Goodwill” loss reason
+
+|
+There is proof that the issue / violation has occurred.
+
+AND
+
+The guest leaves/left the listing early.
+|
+
+- High risk mold
+
+- Bodily fluids
+
+- Listing room type
+
+- Unexpected people present
+
+- Inaccurate location
+
+- Undisclosed house rules
+
+- Unconfirmed reservation change
+
+- Occupancy misclassification
+
+- High health risk pest
+
+- Infestations
+
+- Dirty linens
+
+- Trash around the listing
+
+- Unswept floors or unvacuumed carpets
+
+- Significant amount of pet hair
+
+- Gym
+
+- Pool
+
+- Hot tub
+
+- Wifi as advertised
+
+- Kitchen appliances
+
+- Washer dryer
+
+- TV
+
+- Dedicated workspace
+
+- Air conditioning
+
+- Heating
+
+- Safety feature
+
+- Home safety amenities
+
+- Towels / bed sheets / bed linens
+
+- Electric vehicle charging
+
+- Free parking
+
+- Critical amenities for children
+
+- Other critical amenity
+
+- Lock on bedroom door
+
+- Hard to locate
+
+- Unclear instructions
+
+- Trouble with lock
+
+- Unresponsive host
+
+- Noticeable smell
+
+- Messy kitchen
+
+- Dirty bathroom
+
+- Personal belongings scattered around listing or excessive clutter
+
+- Amenity not working as expected
+
+- Unexpected access restrictions
+
+- Unexpected noise
+
+- Major aesthetic difference
+
+- Unexpected amenity issue
+
+|
+
+- 30% of the impacted nights as a refund from the host
+
+- 100% refund from the host of all nights not spent (CBA)
+
+- You may take up to $10,000 USD as a discretionary loss as “Goodwill” loss reason
+
+|
+The guest did not provide valid proof or documentation of the issue.
+
+AND
+
+The guest stays in the listing, or stayed the full reservation or left early
+
+AND
+
+The guest does not have the “first time no documentation” admin flag
+|
+
+- High risk mold
+
+- Bodily fluids
+
+- Listing room type
+
+- Unexpected people present
+
+- Inaccurate location
+
+- Undisclosed house rules
+
+- Unconfirmed reservation change
+
+- Occupancy misclassification
+
+- High health risk pest
+
+- Infestations
+
+- Dirty linens
+
+- Trash around the listing
+
+- Unswept floors or unvacuumed carpets
+
+- Significant amount of pet hair
+
+- Gym
+
+- Pool
+
+- Hot tub
+
+- Wifi as advertised
+
+- Kitchen appliances
+
+- Washer dryer
+
+- TV
+
+- Dedicated workspace
+
+- Air conditioning
+
+- Heating
+
+- Safety feature
+
+- Home safety amenities
+
+- Towels / bed sheets / bed linens
+
+- Electric vehicle charging
+
+- Free parking
+
+- Critical amenities for children
+
+- Other critical amenity
+
+- Lock on bedroom door
+
+- Hard to locate
+
+- Unclear instructions
+
+- Trouble with lock
+
+- Unresponsive host
+
+- Noticeable smell
+
+- Messy kitchen
+
+- Dirty bathroom
+
+- Personal belongings scattered around listing or excessive clutter
+
+- Amenity not working as expected
+
+- Unexpected access restrictions
+
+- Unexpected noise
+
+- Major aesthetic difference
+
+- Unexpected amenity issue
+
+|
+
+- 30% of the impacted nights as a refund from Airbnb - Loss ID: Policy Exception - Non-Eligible AirCover - Refund
+
+- 100% refund from Airbnb of all nights not spent (CBA)
+
+- You may take up to $10,000 USD as a discretionary loss as “Goodwill” loss reason
+
+- Add a Note flag to the guest's Nova Case profile with the following note:
+
+- Material Defects: Guest has been educated on documentation requirements and been granted a one-time exception
+
+- Educate the guest on the policy and that we need proof in order to ensure we apply a fair outcome.
+
+|
+There is proof that the issue / violation has occurred, regardless of whether the guest stayed for the full reservation or left early
+|
+
+- Had to wait
+
+- Hard to get inside
+
+- Trash left behind in trash barrels
+
+- Dirty appliance
+
+- House essentials
+
+- Dishes and silverware
+
+- Cooking basics
+
+- Other additional amenity
+
+- Mold in a natural location
+
+- Low health risk pests
+
+- Moderate amounts of pet hair in a pet friendly listing
+
+- Natural amounts of dust
+
+- Smell that is not strong
+
+- Listing dirty in spaces not immediately visible
+
+- Worn furnishings
+
+- Furniture stains
+
+- Minor decor variations
+
+- Minor undisclosed rules
+
+|
+
+- 10% of the impacted nights as a refund from the host
+
+- You may take up to $10,000 USD as a discretionary loss as “Goodwill” loss reason
+
+|
+The guest did not provide valid proof or documentation of the issue, regardless of whether the guest stayed for the full reservation or left early
+
+AND
+
+The guest does not have the “first time no documentation” admin flag
+|
+
+- Had to wait
+
+- Hard to get inside
+
+- Trash left behind in trash barrels
+
+- Dirty appliance
+
+- House essentials
+
+- Dishes and silverware
+
+- Cooking basics
+
+- Other additional amenity
+
+- Mold in a natural location
+
+- Low health risk pests
+
+- Moderate amounts of pet hair in a pet friendly listing
+
+- Natural amounts of dust
+
+- Smell that is not strong
+
+- Listing dirty in spaces not immediately visible
+
+- Worn furnishings
+
+- Furniture stains
+
+- Minor decor variations
+
+- Minor undisclosed rules
+
+|
+
+- 10% of the impacted nights as a refund from Airbnb - Loss ID: Policy Exception - Non-Eligible AirCover - Refund
+
+- 100% refund from Airbnb of all nights not spent (CBA)
+
+- You may take up to $10,000 USD as a discretionary loss as “Goodwill” loss reason
+
+- Educate the guest on the policy and that we need proof in order to ensure we apply a fair outcome
+
+|
+The guest did not provide valid proof or documentation of the issue, regardless of whether the guest stayed for the full reservation or left early
+|
+All
+|
+
+- Do not take a refund from the host unless the host already agreed to it.
+
+- You may take up to $10,000 USD as a discretionary loss as “Goodwill” loss reason
+
+- Educate the guest on the policy and that we need proof in order to ensure we apply a fair outcome.
+
+| Host didn’t provide a promised refund or compensation | Unmet financial commitments | Process a refund of the promised amount, adjusted from the host payout.
+
+
+
+=====
+
+
+
+Open the On Trip Support Nova guide at the start of the case. The first few questions in the Nova guide will determine the eligibility of the report.
+
+- Did the guest either:
+
+- Report the issue to Airbnb or the host within 72 hours of discovery, or
+
+- Report an unmet financial commitment by the host, which is not subject to the 72-hour limit?
+
+- Guests can report issues within 72 hours via:
+
+- Message thread or Resolution Center
+
+- A third-party messaging system (ex: iMessaging, WhatsApp)
+
+- If yes—Proceed to step 2
+
+-
+If this is the guest's first issue reported outside of the 72-hour discovery window, they will qualify for a first time late report (FLR) exemption. When eligible, the Nova guide automatically provides the appropriate flow.
+
+-
+If the specialist is following First Late Report (FLR), proceed to step 3
+
+- If the issue isn’t unmet financial commitment and they have already used their FLR exception reported outside the 72 hours of discovery, apply macro  and using your discretion, proceed to Offering a goodwill gesture
+
+- Did the guest provide adequate documentation to support their report?
+
+- If the guest has not yet provided any documentation
+
+- Apply macro: .
+
+- Do not request documentation if the issue cannot be documented (ex: odor concerns, smoke concerns, lack of hot water, etc.)
+
+- For issues that cannot be documented, continue the Nova Guide and assess the refund outcome using the applicable no-valid-proof or no-documentation refund guidance.
+
+- If the guest has not yet provided any documentation and it is their first time reporting an issue as a guest on Airbnb or they are qualified for the First Time Booker, they may be eligible for an exemption from providing evidence. The Nova guide will automatically provide the applicable flow if eligible.
+
+- If the specialist is following First Time No Documentation (FTND) or First Time Booker, proceed to step 3.
+
+- If the guest has provided adequate documentation to support their report, and the host has been identified as a Low Quality Host:
+
+- Check whether the guest and host reached an agreement in the message thread or Resolution Center.
+
+- If the guest and host have reached an agreement, support the host to process any refund.
+
+- If the guest and host have not reached an agreement, do not mediate with the host any further and proceed to step 3.
+
+- If the guest has provided adequate documentation to support their report AND the host is NOT a Low Quality Host, proceed to Mediate with the guest and host section
+
+- If a guest's issue is only verbal and inadequate to support their report, direct them to the Resolution Center to resolve the concern with their host.
+(Note:  If a guest does not have documentation or evidence to support their issue. Support Specialists may issue goodwill if appropriate for the situation.)
+
+- Select all of the violations the guest is reporting. Use the violation tool tips to better understand and select the correct violations. It’s important to assess the validity of the documentation for each violation. You can also refer to the violation definitions in the General Information tab.
+
+- Was the issue disclosed in the listing description at the time of booking? Refer to Nova - Reservation snapshot codes
+
+- If the issue was not disclosed, proceed to follow the Nova Guide.
+
+- If the issue was disclosed, follow the steps below:
+
+-
+
+- Does the home reservation have a service or experience attached?
+
+- If yes, complete the guide for the home reservation and then handle the service or experience reservation outside the Nova Guide under the service or experience related contact reason.
+
+- Refer to the Resolutions 2 SE tab in the Canceling a service or experience due to a homes-related cancellation workflow
+
+- If no, proceed to follow the Nova Guide.
+
+- If Low Quality Host:
+
+- Proceed to Determine what the guest wants to do next
+
+
+
+=====
+
+
+
+|
+Scenario
+|
+Action
+|
+Rebooking coupon
+
+|
+Guest needs help finding a listing to rebook
+|
+
+- Help the guest find a new place
+
+- Apply macro:
+
+- Ask them what they are looking for as must have and nice to have features / location
+
+- Apply macro:
+
+- Search using those filters
+
+|
+
+- You may provide a 20% (of the original booking value) rebooking coupon for the guest.
+
+- Your Team Lead can provide guidance if you think you need more than a 20% coupon.
+
+|
+Guest finds their own listing on Airbnb and needs help rebooking
+|
+
+- If it’s not instant book, reach out to the new host to ensure they’re able to accept
+
+- Provide the coupon to the guest to cover the additional amount
+
+|
+
+- You may provide a rebooking coupon for the guest. A good starting point is 20% (of the original booking value), but you should adjust as needed to ensure the guest is happy with their replacement listing.
+
+- Your Team Lead can provide guidance if you think you need to issue a coupon that exceeds your loss limit.
+
+|
+Guest already left the listing and booked a new listing (Airbnb or Hotel) on their own
+
+OR
+
+Guest finds their own hotel and wants to book
+|
+Reimburse the guest for the additional cost
+|
+
+- Offer to reimburse up to 20% of the original booking value.
+
+- If more than that is needed, your Team Lead can provide guidance.
+
+|
+There are no Airbnb listings that the guest prefers but the guest is willing to stay at a hotel
+|
+
+- Direct the guest to book a Hotel of their choosing
+
+- Inform the guest of up to 20% reimbursement (if needed to reach out to Team Lead for more)
+
+- Set the case to Pending until the guest provides receipt
+
+|
+
+- Offer to reimburse up to 20% of the original booking value.
+
+- If more than that is needed to ensure a positive resolution, adjust the reimbursement amount, consulting your Team Lead as needed for guidance.
+
+|
+The reservation has ended already and the guest did not rebook
+|
+You may offer a rebooking coupon to help recover their experience
+|
+
+- You may provide a 20% (of the original booking value) rebooking coupon for the guest.
+
+- Your Team Lead can provide guidance if you think you need more than a 20% coupon.
+
+|
+Unable to contact the host as it’s outside of 8am–8pm in the location of the listing
+
+AND
+
+There is valid documentation proving there is a violation that is impacting the guest from staying the night
+|
+
+- Cancel the current reservation
+
+- Help the guest find a new place
+
+- Apply macro:
+
+- If there are no instant book and self check-in listings, proceed to booking a Hotel for the guest
+
+- Set the case to Pending until the guest provides receipt for reimbursement
+
+- Offer a make-good to help with the transportation or meal
+
+|
+
+- You may provide a 20% (of the original booking value) rebooking coupon for the guest.
+
+- Due to the last minute cancellation, your Team Lead can provide guidance if you think you need more than a 20% coupon.
+
+- For special events that in your discretion require additional support to save their experience you can offer up to 50% (of the original booking value) rebooking coupon for the guest. Ex:
+
+- Special occasions such as weddings and funerals
+
+- Special events in the area such as concerts or sporting events
+
+
+
+=====
+
+
+
+|
+Definition
+
+|
+Sufficient evidence
+|
+The reported issue violates our policy and we believe it is more likely (meaning our confidence is greater than 50%) that a policy violation did occur than the violation did not occur.
+
+- Examples of relevant information supporting an allegation include, but are not limited to:
+
+- Likely conclusive evidence that the violation did occur:
+
+- A photo or video recording taken during the incident that reflects the alleged incident
+
+- An admission, either explicit or implicit, by the accused through video or the Airbnb platform that supports that the alleged incident occurred
+
+- Maybe conclusive evidence (depending on circumstances) that the violation did occur:
+
+- Information in an Airbnb message thread or review history that substantiates or corroborates the allegation
+
+- Statements by other individuals that witnessed the purported violation
+
+Violation cannot be documented
+
+If there are issues where evidence is not possible, those should be considered as "Evidence not possible" for the Host Quality System - Ground Rules for Hosts Nova Guide.
+
+- When it is not possible for the guest to provide sufficient evidence of an issue because the issue does not allow for documentation, videos, etc. (ex: odor), the guest should be supported as if the sufficient evidence has been provided
+
+- Do not record a violation against the Host in such cases, unless there is additional evidence suggesting the violation occurred
+
+|
+Insufficient evidence
+|
+The reported issue violates our policy but we do not believe it likely occurred. Instead we believe that the policy violation likely did not occur (meaning our confidence is below 50%).
+
+or
+
+The reported issue violates our policy but we believe it is just as likely that the policy violation did occur than it did not occur (meaning it is a tie)
+
+- Examples of relevant information supporting that the policy violation did not occur include, but are not limited to:
+
+- Evidence that strongly suggests a violation did not occur
+
+- A photo or video recording reflecting that what was alleged did not occur or information demonstrating the photo or video submitted by the person filing the allegation is materially incomplete, doctored, or in some other way manipulated
+
+- Evidence that may suggest a violation did not occur, depending on the circumstance
+
+- A statement by the reporter, through video or the Airbnb platform stating the alleged incident did not occur
+
+- Information in an Airbnb message thread or review history contradicting the allegation
+
+| No Evidence Required |
+In cases where the guest qualifies as First Time No Documentation (FTND) or First Time Booker (FTB), it is possible to continue with the On Trip Nova Guide without documented proof of the issue.
+
+Even in these cases, specialists should always attempt to get documented proof from the guest.
+
+- If the guest does not have any documentation, the specialist should ask the guest if it is possible for them to gather any.
+
+If the guest cannot provide any documentation, the specialist should still contact the host and explain the issue.
+
+- If the host accepts that the issue(s) is present, the specialist should treat this as ‘sufficient evidence.’
+
+- If the host does not accept the issue and either FTND or FTB applies, the specialist should not mediate any further with the host and continue with the Nova Guide.
+
+
+
+=====
+
+
+
+|
+Goodwill reason
+|
+Definition
+
+| Backlog impact | A loss associated with a case which has no resolution with multiple contacts within 5 days of user contact.
+
+| Bridging Refund Discrepancies |
+A loss associated with a case where the guest was expecting to receive additional compensation or a platform limitation restricted the ability to provide proper compensation.
+
+Please note: It is still up to you to determine when a discretionary loss is appropriate.
+
+| CS Mistake | A loss associated with a CS handling error
+
+| First Time Undocumented/FTB |
+A loss associated with a case where the guest is reporting an issue without documentation for the first time or the guest is a first time booker.
+
+Please note: The Nova Guide checks the account flag to determine whether this exception has already been used. If it has, select No compensation.
+
+| Host-Related Check-In Issues | A loss associated with a case where the guest was experiencing issues with check-in due to a host's behavior.
+
+| Hotel Reimbursement |
+A loss associated with reimbursing a guest for their off-platform hotel rebooking expenses, where the guest has already paid the hotel.
+
+Please note: Rebooking support must be provided in the rebooking section of the guide and not as a discretionary loss. Do not select this reason for off-platform hotel rebooking support.
+
+| Issue was disclosed in the listing description |
+A loss associated with a case where the guest’s issue was disclosed in the host’s listing description, and either the host is unable to resolve it or the guest declines to cancel.
+
+Please note: Do not use this reason where the host is able to resolve the issue, or the guest cancels.
+
+| Meal or Transportation Reimbursement | A reimbursement for transportation or a meal while guests wait, or transfer to a new place to stay.
+
+| Rebooking Assistance |
+A loss associated with providing a guest with support to rebook their cancelled reservation.
+
+Please note: Rebooking support must be provided in the rebooking section of the guide, not as a discretionary loss. When you select the guest wants to leave and rebook on the "what does the guest want to do next" screen, then the rebooking portion of the guide can be accessed.
+
+| Service Quality Issue / Bad Reservation Experience | A loss associated with a case where the guest experienced low quality service or had a negative experience.
+
+| Social Media Threat | Guest is threatening retaliation on social media, or has already retaliated on social media.
+
+| Special Event(s)/Occasion | A coupon or reimbursement to save the guest's experience if the reservation is for a special event (i.e. wedding, concert).
+
+| Frequent traveller  | Guest with 4 check-ins or more in the past 12 month
+
+| Other | Select this option only when no listed reason applies. Entering a detailed explanation in the open text field is required.
+
+
+
+=====
+
+
+
+The type of cancellation applicable will depend on the violation severity, the validity of the evidence (or applicable exemption), and when it was reported. The Nova guide may offer a partial refund for any nights spent at listing or goodwill gesture depending on the violation and the evidence provided or exemptions applicable.
+
+If the guest wants to leave:
+
+- Follow the Nova guide to determine the amount of the refund that would apply if the guest leaves
+
+- Confirm the refund amount with the guest before processing. Use the appropriate macros from the table below when communicating with the Guest
+
+If the guest has already left and the reservation is currently on-going
+
+- Follow the Nova guide to determine the amount of the refund.
+
+-
+Determine if the guest wants to proceed with the cancellation/alteration
+
+- If yes, the cancellation/alteration action will be suggested in the guide. Complete the cancellation/ alteration in Atrium and refresh the Nova Guide.
+
+- If the guest has already left, it's important to know when they left for the alteration and select that new date in the guide
+
+- The guest may be eligible for a partial refund for the impacted nights depending on the violation(s) and evidence provided or exemptions applicable
+
+- The guest is eligible for a full refund for any nights not spent
+
+- If the guest has the first time no documentation or FTB exemption admin flag, do not take a refund from the host unless the host already agreed to it, follow the Refund guidance table.
+
+- The guest may also be eligible for a rebooking coupon
+
+- If no, proceed to Guest wants a different resolution
+
+- For high severity violations reported on time with supporting documentation or exemption, always provide rebooking support to the guest
+
+- Follow Reservation rebooking for homes
+
+- If the guest rebooked in an Airbnb, return to the Nova Guide to proceed with Rebooking an Airbnb listing to issue a coupon.
+
+-
+If the Nova Guide shows the message “You can’t provide any refunds/coupons at this time,” further compensation has been disabled
+
+- Don’t take additional losses outside the Guide
+
+- If additional compensation is needed, your Team Lead must make the adjustments
+
+- If guest rebooked in an off-platform hotel, return to NG to issue a reimbursement for hotel booking once a receipt has been provided
+
+- If the guest left the listing early and it is now past the checkout date
+
+- It's important to know when they left for the alteration and select that new date in the guide as the guest is eligible for a full refund for any nights not spent depending on the violation(s)
+
+- If the guest has the first time no documentation or FTB exemption admin flag, do not take a refund from the host unless the host already agreed to it, follow the Refund guidance table.
+
+- The guest may be eligible for a partial refund for the impacted nights depending on the violation(s) and evidence provided or exemptions applicable
+
+
+
+=====
+
+
+
+|
+Example scenarios (not all inclusive)
+|
+Loss guidance
+
+|
+For Resolution Center cases where mediation was unsuccessful
+|
+You may choose to provide up to a $10,000 USD discretionary loss (and less than the total Gross Booking Value of the booking) as "Goodwill.”
+
+Once you have provided the refund, close the resolution center case and inform the users of your resolution.
+
+|
+
+- If the workflow instructs that mediation should occur and the host has already stated that they will not be providing a refund or is unresponsive
+
+- If the guest has successfully checked in but is experiencing an issue and the host is unresponsive
+
+- If the guest is requesting a refund from Airbnb for a guest cancellation
+
+|
+You may choose to provide up to $10,000 USD discretionary loss (and less than the total Gross Booking Value of the booking) as "Goodwill.”
+
+|
+If the guest is requesting a refund for a reservation which is past the check-out date
+|
+Contact the host to mediate a refund. If the host is unwilling to provide the desired refund amount, consider a discretionary loss of up to $10,000 as necessary. If the guest is requesting a higher amount, consult your team leader for further guidance
+
+|
+Guest is requesting travel insurance premium refund for host or admin-initiated cancellation before guest's check-in.
+
+Ex: A host canceled a guest's reservation last minute but the guest didn't receive the refund for travel insurance premium because it was outside the free look period.
+|
+100% travel insurance premium amount as coupon
+
+- If the specialist got the error Unfortunately, a server error prevented your request from being completed:
+
+- Don’t report it as a Bug
+
+- Travel insurance is not refundable, and thus, the system is saying exceeds refundable amount, which confirms this error as expected
+
+- In order to proceed with the loss, exclude the GTI amount
+
+|
+Guest is uncomfortable with the neighborhood in which the listing is located and wants to leave
+|
+
+- Sometimes hosts are willing to allow the guest to cancel and may provide a refund or partial refund. If the host has not yet been asked, try to mediate one time if possible.
+
+- You may take up to a $10,000 USD discretionary loss (and less than the Total Gross Booking Value of the booking) as “Goodwill” if you believe it is warranted.
+
+- If you believe the guest should be provided more than $10,000 USD, consult with your Team Lead.
+
+| Guest has checked in and does not believe this home matches the online description, their documentation proves it, and guest has not stayed a night yet. |
+Offer to cancel their booking as a CBA and provide a rebooking coupon of up to 50% of the Total Gross Booking Value as “Goodwill”
+
+
+
+=====
+
+
+
+- If the host provides the documentation that confirms the issue is fixed:
+
+- Remove the Cannot be Activated flag from the host’s affected listings
+
+- Educate the host that this was a violation of our Ground rules for hosts
+
+- Apply Note flag to the host’s account with a note: Material Defects issue resolved, listing restored (__CASE_ID__) (__LISTING_ID__)
+
+- Apply macro:
+
+- Unfreeze any remaining host payout (if it had been frozen at the start of the case)
+
+- Solve the case
+
+- If the host doesn’t respond within 48 hours from the date you requested the documentation:
+
+- Attempt to reach the host by phone and email to provide a final notice that we'll cancel all future reservations at the affected listings unless they provide a timeframe to fix the issue (with documentation) within the next 48 hours, and that those listings will also remain blocked
+
+- Apply macro:
+
+- If the host responds within the next 48 hours but requests more time, inform them that they can have up to 1 extra week
+
+-
+Inform them that we'll have to cancel any reservations including in-home services or experience with check-in dates during this period
+
+-
+For steps on canceling an in-home service or experiences reservation, refer to Canceling a service or experience due to a homes-related cancellationworkflow.
+
+- If additional time is granted to the host, cancel the reservations as CBA that are due for check-in during that time
+
+- Offer proactive rebooking assistance to the guests whose reservations begin in 48 hours (refer to the Reservation rebooking for homesworkflow)
+
+- Apply macro:
+
+- If the host responds within the deadline and with a timeframe to fix the issue (with documentation):
+
+- Follow the steps mentioned in step 2.b.i. above
+
+- If the host doesn't respond within the 48-hour deadline (or during the 1 extra week, if they were granted additional time):
+
+- Proceed with CBA all upcoming reservations in the affected listings
+
+- Inform the host of the cancellations
+
+- Inform the host that those listings remain blocked until the host provides documentation that the issue has been resolved
+
+- Offer proactive rebooking to the guest with check-in in the next 48 hrs (refer to the Reservation rebooking for homesworkflow)
+
+- Apply macro:
+
+- Apply Note flag to the host’s account with a note: Resolution of Material Defects issue required before listing can be restored: (__CASE_ID__), (__LISTING_ID__)
+
+- Apply macro:
+
+- Solve the case
+
+
+
+=====
+
+
+
+The Nova guide may offer a partial refund or goodwill gesture depending on the violation, the evidence provided, and if First Time No Documentation or Low Quality Host treatment is applied.
+
+- Apply the appropriate macro:
+
+-
+
+-
+
+-
+
+-
+
+-
+
+- If the guest wants to stay and wait for the host’s resolution and there is supporting documentation reported within 72 hours of discovery (or the Nova guide indicates the First-time-no-documentation/First-time-booker exemption is applicable), wait for the host to resolve the situation.
+
+- If the host is able to resolve the issue, confirm that the guest is satisfied
+
+- If yes, apply a goodwill gesture if appropriate
+
+- If not, proceed to step 3
+
+- If the host offers a partial refund to compensate for the inconvenience caused, check if the guest agrees to the offer. Apply macro:
+
+- If the guest agrees, complete the money actions in the Nova guide on behalf of the host
+
+-
+After this has been completed, complete the Nova guide
+
+- Note: We will not be logging violations for hosts that are able to successfully mediate
+
+-
+If the host was not able to resolve the issue, proceed to step 3
+
+- Confirm how many nights will be impacted based on the conversations between the guest and the host
+
+- The Nova guide will calculate the partial refund (10% per impacted night for low severity and 30% per impacted night for high severity)
+
+- Confirm the partial refund amount with the guest
+
+- Apply macro:
+
+- If the guest agrees, select Confirm and issue in the Nova guide to issue the partial refund
+
+- If the guest does not agree, they may choose to stay with a partial refund. Otherwise, proceed to the appropriate workflow:
+
+- Guest wants to leave the listing or has already left
+
+- Guest wants a different resolution
+
+
+
+=====
+
+
+
+|
+Sub-category
+|
+Violation tag
+|
+Tool tips
+
+|
+Host Missed Check-in or On-trip Listing Access Issue
+|
+Hard to locate
+|
+Documentation should show that the guest couldn't check-in within an hour after the stated check-in time; the guest can't find the listing due to the listing being difficult to locate and address being incorrect.
+
+|
+Unclear instructions
+| Documentation should show that the guest couldn't check-in within an hour after the stated check-in time the guest can't access the listing with because the instructions they've received from the host are unclear. If the instructions are unclear to you they will likely be unclear to the guest.
+
+|
+Trouble with lock
+|
+
+- The guest couldn't check-in within an hour after the stated check-in time due to issues with the listing lock.
+
+- Scenarios include where the guest reaches out, and they are in front of the listing and are unable to check-in due to a locked entrance or door or when the guest reaches out and they are in front of the listing and the key or code they have been given to enter is not working.
+
+- Additionally where the guest reaches out about past reservations because they couldn't physically check-in to the property and the guest is seeking a refund.
+
+|
+Unresponsive Host
+| Documentation should show the guest could not check-in within an hour after the stated check-in time where a guest has a confirmed reservation and the host is not responding, ensuring there were attempts made by the guest to contact the host or co-host.
+
+|
+Had to wait
+| Documentation should show that the guest is or was unable to enter the listing in a timely manner within an hour after the stated check-in time or the guest is unable to access the listing for more than 1 hour at any time during the stay after check-in and the access issue is due to a host controlled circumstance.
+
+|
+Hard to get inside
+|
+Documentation shows that the guest couldn't check-in within an hour after the stated check-in time due to there being a physical barrier or limitation that made it difficult for the guest to enter the listing that was not previously disclosed.
+
+
+
+=====
+
+
+
+- Confirm that the reported violations are not yet resolved.
+
+- These violations will be added to the listing via the Nova Guide and enforced under the Ground Rules for Host policy
+
+- Where no evidence is possible we will not log the violation against the host, unless there is additional evidence suggesting that the violation occurred (similar reports from past bookings, etc)
+
+- Submit the violations
+
+- Once these violations have been added, you will not be able to go back to the previous screen in the Nova Guide
+
+-
+If the violation submission fails, or if you're unable to access the Nova Guide, you'll need to manually add the violation by following the steps below:
+
+-
+If the violation doesn’t require a cure and confirm, add the violation manually:
+
+- Add a note flag: Host Ground Rules violation recorded: __VIOLATION_TYPE__ (severity_level), documentation required in order to reactivate listing(s): __CASE_NUMBER__
+
+-
+If the violation requires a cure and confirm, take action on the listing:
+Ex: if the violation for bed bugs wasn't added by the Guide, you should add the violation manually on the listing
+
+-
+Only block listings if the host hasn’t already resolved the issue.
+
+- Select the affected listing on the host’s Nova page and open the Listing details page
+
+- Select the Flags tab
+
+- Select Add CBA flag
+
+- Add a note: Listing blocked due to __VIOLATION_TYPE__ (severity_level), documentation required in order to reactivate listing(s): __CASE_NUMBER__
+
+- Communicate with the host (including Low Quality Hosts)
+
+- Let the host know that you’ve blocked their listing(s), and all upcoming reservations for those listing(s) will be cancelled if the host doesn’t resolve the issue
+
+- Inform the host they must provide documentation within 48 hours to prove they’ve resolved the issue to have their listing(s) restored
+
+-
+Apply macro:
+
+-
+Set the case to pending for 48 hours while awaiting documentation or confirmation from the host
+
+For contacts related to appealing past Host violations, apply contact reason: Safety, discrimination, and violations reports > Reporting violations of Airbnb's standards > Disputing a violation of the ground rules for Hosts
+
+
+
+=====
+
+
+
+Look for any ongoing or closed requests in the Resolution Center related to the issue.
+
+-
+Confirm this is for a Homes or Hotels as Homes reservation
+
+- If it’s for a Hotel on Airbnb reservation, go to Hotel on Airbnb On Trip guest issue
+
+- If there is an ongoing RC case:
+
+- Check if an agreement has been reached.
+
+- If yes:
+
+- Determine if the host has completed all refunds.
+
+- If the host has completed all refunds:
+
+-
+Add a Goodwill gesture as appropriate (not usually necessary if they’ve come to an agreement)
+
+-
+Solve the case
+
+- If the host has not completed the refunds:
+
+-
+Process the necessary refunds from the host payout
+
+-
+Inform the host and the guest
+
+-
+Solve the case
+
+-
+If no agreement has been reached between the host and the guest proceed to the Contact the host section
+
+- Confirm any Resolution Center case for on-trip issues has the correct on-trip contact reason and use the on-trip Nova Guide
+
+- If there is no ongoing Resolution Center case:
+
+- If the guest has provided evidence or the issue cannot be documented:
+
+- Mediate with the host on behalf of the guest and aim to reach an agreement before continuing the guide.
+
+- As needed, refer to the Mediation process article for guidance
+
+- No host violations will be recorded if an agreement is achieved during mediation
+
+- Proceed to the Contact the host section
+
+- If the guest has not provided any evidence (unless it is an issue that can't be documented), do not mediate with the host
+
+
+
+=====
+
+
+
+- Certain violations are very severe and we need to take stronger actions, therefore it’s important to complete the following steps when the Nova Guide instructs you to apply a cure and confirm to the listing.
+
+-
+All inaccuracies related to AI-generated or AI-edited imagery or other imagery altered or generated by digital technology are subject to the cure and confirm process with some exceptions:
+
+- For violations that typically do not lead to reservation cancellations (as instructed by Nova Guide), reservation cancellation isn’t required. This means:
+
+- Upcoming reservations will not be canceled.
+
+- Hosts won’t face deadlines to remove the inaccurate imagery.
+
+- Regardless of severity, the listing will remain blocked until all inaccuracies related to AI-generated or AI-edited imagery or other imagery altered or generated by digital technology are resolved.
+
+- Refer below for the documentation requirement to resolve a cure and confirm:
+
+|
+Scenario
+|
+Examples of acceptable documentation
+
+|
+Accuracy or amenity issues
+|
+
+- Confirm that the Host has corrected the inaccurate information on their listing description (the host must also notify all upcoming guests via the message threads that may also be impacted)
+
+- The host confirms they have has removed all inaccurate AI-generated or AI-edited imagery or imagery altered or generated by other digital technology
+
+- Confirms this by reviewing the listing page (if available, this can be cross-verified with the guest-provided documentations or images)
+
+The Host must submit documentation that shows that:
+
+- The Host has fixed the amenity issue in their listing (through photos, recordings, receipt showing the amenity was repaired or replaced, etc.)
+
+|
+Cleanliness issues
+|
+
+- The Host provides an official cleaning or inspection documentation
+
+
+
+=====
+
+
+
+Inform the host about the issue and mediate on behalf of the guest:
+
+- Determine the type of host and refer to the Appropriate host contact hours section before calling them
+
+-  If it is within the host contact hours:
+
+- Call the host
+
+- If the host answers:
+
+- Inform them that the guest has reported an on-trip issue, and you are working with the guest to assess the issue
+
+- If the host has counter-evidence to what the guest provided, you can choose to not log the violation at the end of the Nova Guide or you can update your selections in the guide
+
+- If the host doesn't answer:
+
+- Send a message to the host
+
+- Set the deadline of 1 hour for urgent issues and or 24 hours for less urgent issues (ex: unmet financial commitment report)
+
+- Apply macro:
+
+- If it is outside the host contact hours:
+
+- Inform the guest that you will attempt to contact the host on their behalf and mention that a reply may be delayed because we are outside of host contact hours
+
+- If the guest is dealing with an emergency late at night, cannot access the property, or any other urgent situation and the host remains unreachable, offer a hotel rebooking for the night
+
+- Refer to the Hotel rebooking article
+
+- If the guest is not dealing with a situation requiring host’s urgent attention, inform the guest that it is past contact hours, a message has been sent to the host, and you will provide an update as soon as one becomes available
+
+- Send a message to the host to flag the issue
+
+- Macros:
+
+- Host:
+
+- Guest:
+
+- If you were able to reach the host by phone or message, proceed to host was contacted successfully section
+
+
+
+=====
+
+
+
+| If | Macros
+
+| Educating the host about the issue |
+
+-
+
+| The host is able to fix the issue |
+
+-
+
+| The host is willing to provide the promised refund |
+
+-
+
+| Mediation |
+
+-
+
+-
+
+-
+
+| The host is unable to fix the issue |
+
+-
+
+-
+
+-
+
+| The host offers a partial refund to the guest to resolve the situation |
+
+-
+
+| Reservation alteration |
+
+-
+
+-
+
+-
+
+| Reservation cancellation |
+
+-
+
+-
+
+-
+
+-
+
+-
+
+
+
+=====
+
+
+
+|
+Sub-category
+|
+Violation tag
+|
+Tool tips
+
+| Unmet financial commitment | Unmet financial commitment |
+Documentation shows that the host does not provide a promised refund or compensation to the guest.
+
+Note: Verified verbal statements may be accepted to satisfy evidence requirements.
+
+|
+Poor Host Communication
+|
+Slow to respond
+|
+Documentation should show that the host doesn't respond to a material question related to the reservation from a guest with an accepted reservation within a reasonable time frame.
+
+Check the timestamps of the communication attempts, reasonable timeframes for response are defined as follows:
+
+If it is pre-trip
+
+- Check-in is more than 7 days away, response within 5 days of initial guest contact
+
+- Check-in is within 5-7 days, response within 3 days of initial guest contact
+
+- Check-in is less than 5 days away, response within 12 hours of initial guest contact
+
+If it is on-trip:
+
+- Check-in is within 72 hours or the trip is ongoing, response within 12 hours of initial guest contact
+
+- If it is within 1 hour of check-in or if a trip issue arises, response within 1 hour
+
+|
+Host encouraged cancellation
+|
+Documentation should prove that the host asks the guest to cancel a reservation that should be canceled by the host.
+
+- Ex: A host’s listing is no longer available during the reservation dates. Instead of the host canceling the reservation, the host asks the guest to cancel.
+
+
+
+=====
+
+
+
+If the host contacts to appeal the previous specialist's decision for the first time:
+
+- Determine the reason why the host is appealing the previous decision
+
+- If the host states that the original action was not accurate because of one of the below reasons, proceed to the Inaccurate policy enforcement section
+
+- Policy was applied incorrectly
+
+- Evidence wasn’t properly evaluated
+
+- If the host provides new or corrected information (or documentation) that might change the previous decision on the violation, proceed to the Corrected or new information section
+
+- Ex: Had the information been provided during the original investigation, the outcome would have been different
+
+- If the host informs that there was an exceptional circumstance (one of the below) which has led to violation(s), proceed to the Qualifying circumstances section
+
+- Death in the host’s family
+
+- Illness or injury affecting the host, co-host, property manager
+
+- Government mandated obligations that impact a host’s ability to host legally
+
+- Large-scale, unforeseeable incidents outside the host’s reasonable control
+
+- Severe weather or natural disaster
+
+- Pandemic
+
+- Act of terrorism, violence, or civil unrest
+
+- Safety/security threat advisories
+
+- Restrictions or outages of essential utilities
+
+
+
+=====
+
+
+
+If the workflow calls for a refund, follow that guidance.
+
+Determine if the user is requesting a refund outside the scope of the workflow. For example, if the user did not report the incident (except unmet financial commitments) within 72 hours, or the user is asking for more refund than the workflow has provided. Then use the following guidance:
+
+- Premium specialists can take up to $10,000 as a discretionary loss, as long as it is less than the total Gross Booking Value of the original booking.
+
+- If you feel that a discretionary loss is warranted and appropriate:
+
+- Use the Nova Guide as usual to capture details for all violations and supporting documentation
+
+- Once all violation and documentation details have been captured, process the discretionary loss refund manually (refer to Nova reservations user guide)
+
+The first few questions in the Nova guide will help determine the eligibility of the report. It is important to thoroughly investigate the following:
+
+- Select all of the violations the guest is reporting. Use the violation tool tips to better understand and select the correct violations
+
+- Check Nova case to see if the guest reported the issue to Airbnb or the host within 72 hours. If the guest didn’t report it within 72 hours, continue to assist the guest.
+
+- Guests can reach out through the message thread or Resolution Center
+
+- Guests can also reach out through a third-party messaging system (ex: iMessaging, WhatsApp)
+
+- Check Nova case > attachments to find if the guest has added documentation.
+
+- If the guest has not yet provided any documentation and you feel that documentation is required to resolve the case, advise the guest what you need them to do.
+
+
+
+=====
+
+
+
+- Check the previous cases related to the violation
+
+- Determine if the decision was applied correctly as per the Resolutions 2 tab
+
+- If the decision was applied incorrectly:
+
+- Remove the violation through the Violation disputes Nova Guide
+
+- If the original decision resulted in a CBH and it should have been a CBA or CBG:
+
+- Change the reservation status from CBH to CBA
+
+- Inform the Host that the violation will be removed within 72 hours
+
+- Apply macro:
+
+- If the previous decision was incorrect about the severity level of the violation (applies to material defects only):
+
+- If the violation severity should be downgraded (ex: high severity violation was added by the previous specialist which should have been a low severity violation):
+
+- Remove the violation through the Violation disputes Nova Guide and apply the applicable (downgraded) violation with the corrected severity level
+
+- Add notes: Removed the __HIGH_OR_LOW__ severity issue and added the __LOW_OR_NO_VIOLATION__ severity issue
+
+- If the original decision resulted in a CBH and it should have been a CBA or CBG:
+
+- Change the reservation status from CBH to CBA
+
+- If the previous decision was applied correctly:
+
+- Deny the appeal
+
+- Apply macro:
+
+- If the appeal was successful and the Host requests compensation for the lost income:
+
+- Proceed to the Compensation for lost income section
+
+
+
+=====
+
+
+
+- Check the previous cases related to the same violation
+
+- With the new information or documentation provided by the Host, determine whether the outcome should change as per the Resolutions 2 tab
+
+- If the new or corrected information confirms there was no violation:
+
+- Remove the violation through the Violation disputes Nova Guide
+
+- If the original decision resulted in a CBH and it should be a CBA or CBG:
+
+- Change the reservation status from CBH to CBA
+
+- Inform the Host that the violation will be removed within 72 hours
+
+- Apply macro:
+
+- For material defects only:
+
+- If the new or corrected information shows there was a violation but the violation severity should be downgraded (ex: the corrected or new information changes the high severity violation to a low severity violation):
+
+- Remove the violation through the Violation disputes Nova Guide and apply the applicable (downgraded) violation
+
+- Add notes: Removed the __HIGH_OR_LOW__ severity issue and added the __LOW_OR_NO_VIOLATION__ severity issue
+
+- If the original decision resulted in a CBH and it should be a CBA or CBG:
+
+- Change the reservation status from CBH to CBA
+
+- If the outcome should remain the same:
+
+- Deny the appeal
+
+- Apply macro:
+
+- If the appeal was successful and the Host requests compensation for the lost income:
+
+- Proceed to the Compensation for lost income section
+
+
+
+=====
+
+
+
+- If the Host has not shared documentation supporting their appeal, ask the Host to provide documentation
+
+- Apply macro:
+
+-
+
+- After the Host provides documentation:
+
+- Determine if all or some of the violation(s) recorded for that listing are during the dates when the incident (qualifying circumstance) happened
+
+- Example: Host has 2 Ground rules violations' that happened 6 months ago in quick succession. Host shares that they lost their partner during that period. Those 2 violations should be considered for removal.
+
+- If the violation(s) are during the dates when the incident happened:
+
+- Remove the corresponding violation(s) through the Violation disputes Nova Guide
+
+- If the original decision resulted in a CBH and it should be a CBA or CBG:
+
+- Change the reservation status from CBH to CBA
+
+- Inform the Host that the violation(s) will be removed within 72 hours
+
+- Apply macro:
+
+- If the violation(s) aren't during the dates when the incident happened:
+
+- Deny the appeal
+
+- Apply macro:
+
+- If the appeal was successful and the Host requests compensation for the lost income:
+
+- Proceed to the Compensation for lost income section
+
+
+
+=====
+
+
+
+If the Host requests compensation for the lost income:
+
+- If the appeal was successful under the Inaccurate policy enforcement criteria:
+
+- Inform the Host that they will get the full payout or remaining payout for the affected reservation
+
+- Take a loss to issue the full payout or remaining payout that the Host should've received from the affected reservation
+
+- Loss reason:
+
+- CS Mistake - Internal for specialists from internal sites
+
+- CS Mistake - External for specialists from partner sites
+
+- Team responsible: CX Trip Cases
+
+- Apply macro:
+
+- If the appeal was successful under the Corrected or new information criteria or the Qualifying circumstances criteria:
+
+- Do not take any loss for the lost income
+
+- Inform the Host that they are not eligible for the additional payout
+
+- Apply macro:
+
+
+
+=====
+
+
+Specialists should determine, based on all the evidence, whether the reported issue more likely occurred than it did not occur.
+
+If a guest does not have documentation, Specialists should always ask the guest if they can take pictures or videos, or provide correspondence screenshots.
+
+- In some cases, conclusive evidence alone (ex: a video showing the violation) is sufficient evidence.
+
+- In other cases, specialists may need to consider multiple pieces of evidence in order to determine what happened. Specialists should weigh all the available evidence, such as the reporter’s and the accused's statements, corroborating or conflicting evidence, credibility, and other relevant information or circumstances, before making a decision.
+
+- Factors that we consider when assessing credibility include but are not limited to:
+
+- Patterns of similar behavior
+
+- Ex: Prior findings or reports of similar issues by the accused or prior unsubstantiated allegations by the reporter.
+
+- Independent information supporting or contradicting the report
+
+- Ex: Neighbor report, law enforcement report noting that the violating behavior was reported but unverified by the law enforcement
+
+- The depth of detail in the allegation or denial.
+
+- First Time No Documentation (FTND) - If a Guest does not have documentation, they will get a one time exemption in the Nova Guide. You should confirm with the guest if it’s possible to gather any evidence.
+
+
+
+=====
+
+
+
+- Determine if the guest wants to stay or leave
+
+- If the guest wants to stay, see if the host is able to resolve the issue
+
+- If the host is able to resolve the issue:
+
+- Do not offer goodwill
+
+- Solve the case
+
+- If the host is not able to resolve the issue, proceed to Offering a Goodwill gesture
+
+- If the guest wants to leave, inform the guest that the issue was explained in the listing description at the time of booking
+
+- Advise the guest that if they cancel, the host's cancellation policy will apply.
+
+- Do not offer goodwill
+
+- Apply macro:
+
+- If the guest wants to proceed with the cancellation:
+
+- Update the host, informing them that their cancellation policy will apply. Apply macro:
+
+- Proceed with CBG action provided in the Nova Guide
+
+- Solve the case
+
+- If the guest does not want to proceed with the cancellation, proceed to Offering a Goodwill gesture
+
+
+
+=====
+
+
+
+- Confirm this is for a Hotel on Airbnb reservation
+
+- If the guest reports the room does not look as advertised
+
+- Educate the guest that they booked a room type and not an exact room
+
+- If the guest says they did not receive the room type they booked, they should speak with the hotel front desk.
+
+- Do not message the hotel host. Call if needed.
+
+- If the guest complaint is something else (cleanliness, amenities, etc.)
+
+- Direct the guest to speak with the hotel front desk
+
+- The Resolution Center is unavailable for Hotel on Airbnb reservations—guests must physically visit the hotel front desk or call the hotel host.
+
+- Solve the case
+
+- If the issue is not resolved after the guest has met with the hotel front desk
+
+- Call to mediate with the hotel host
+
+- Reminder: Resolution Center is unavailable for Hotel on Airbnb reservations
+
+- If the hotel host agrees to issue compensation, assist the hotel host by following the Missing refund workflow
+
+- If the hotel host does not agree to issue compensation, review the case as a normal On Trip Support case
+
+- Proceed to the Refund guidance section
+
+
+
+=====
+
+
+
+- Determine what action the Host is taking to resolve the situation:
+
+- If the Host is willing to fix the problem, find out how long it will take to resolve the issue. Consider offering a goodwill gesture while the guest waits.
+
+- If the Host is willing to offer monetary compensation to resolve the issue, determine if the host has already provided this.
+
+- If yes, confirm with the guest if they would be satisfied with the amount and then proceed to complete the transfer by clicking “Add Refund” from the host and send.
+
+- If not, inform the host you can assist in completing this transfer on their behalf and then proceed to complete the transfer by clicking “Add Refund” from the host and send.
+
+- If the host is not willing to resolve the issue or provide the monetary compensation proceed to Determine what the guest wants to do next.
+
+- Similarly, if the host has not replied, or is unwilling to do anything to resolve the situation, proceed to Determine what the guest wants to do next.
+
+
+
+=====
+
+
+
+|
+This workflow covers
+
+|
+This workflow does not cover
+
+|
+This workflow enforces the Ground Rules for Host policy for homes including:
+
+- Cleanliness issues
+
+- Accuracy and amenity issues
+
+- Check-in issues (Check-in and listing access issues)
+
+- Communication issues
+
+- Host is late or unresponsive
+
+- Rebooking when the guest has an on-trip issue (Reservation rebooking for homes)
+
+- Bed bugs
+
+-
+Unmet financial commitments
+
+|
+
+- Issues with listing accessibility features
+
+- Host asked a guest to cancel a home reservation
+
+- Security cameras and recording devices
+
+- Guest reports issues with services and experiences
+
+- Major disruptive event cancellations
+
+
+
+=====
+
+
+
+- Confirm this is for a Hotels on Airbnb reservation
+
+- If the guest reports the room does not look as advertised
+
+- Educate the guest that they booked a room type and not an exact room
+
+- If the guest says they did not receive the room type they booked, they should speak with the hotel front desk.
+
+- Do not message the hotel host. Call if needed.
+
+- If the guest complaint is something else (cleanliness, amenities, etc.)
+
+- Direct the guest to speak with the hotel front desk
+
+- The Resolution Center is unavailable for Hotel on Airbnb reservations—guests must physically visit the hotel front desk or call the hotel host.
+
+- If the issue is not resolved after the guest has met with the hotel front desk
+
+- Call to mediate with the hotel host
+
+- Reminder: Resolution Center is unavailable for Hotel on Airbnb reservations
+
+- If the hotel host agrees to issue compensation, assist the hotel host by following the Missing refund workflow
+
+- If the hotel host does not agree to issue compensation, review the case as a normal On Trip Support case (following the appropriate section in this workflow)).
+
+- Solve the case
+
+
+
+=====
+
+
+
+|
+If
+|
+Macro
+
+|
+High severity violation AND reported on time AND evidence provided if applicable AND no nights spent
+|
+
+|
+High severity violation AND reported on time AND evidence provided if applicable AND 1 or more nights spent
+|
+
+|
+Refund confirmed
+|
+
+|
+Low/no severity violation (with or without evidence)
+|
+
+|
+No evidence OR no exemption OR not reported on time
+|
+
+
+
+=====
+
+
+Discretionary compensation goodwill (coupons, reimbursements, refunds) for on-trip contact reasons must be issued in the On Trip Nova Guide.
+
+The On Trip Nova Guide will suggest a compensation range based on factors such as Gross Booking Value (GBV) and issue severity, not a specific dollar amount. Anything above the upper limit will require lead approval.
+
+- You can consider offering more or less than the amount suggested by the guide. Only consider offering more than the limit if the situation warrants a higher amount (ex: For a special event or for a frequent guest). Consider offering less than the amount suggested if the reservation value is lower or very close to the lower amount suggested by the guide
+
+- Offer coupons first before other forms of discretionary compensation.
+
+- Offering more than the limit should be the exception, not the rule, and should be done rarely.
+
+- Your TL will check to see if you offered/negotiated a discretionary amount within the suggested range before reviewing requests over the limit.
+
+
+
+=====
+
+
+
+- If a homes host or guest reports property damage, refer to the Transfers to Claims workflow > All Services tab
+
+-
+If an issue will cause the cancellation of a future reservation, refer to the Cancellations by host for homes workflow
+
+- If a service or experience reservation is attached with a home reservation and the service or experience can’t be fulfilled due to issues with the home reservation, refer to the Resolutions 2 SE tab in the Canceling a service or experience due to a homes-related cancellation workflow.
+
+-
+If an issue involves an authorized booking on behalf of someone else (i.e., BOBO), refer to the Booking for someone else (Business or personal) workflow.
+
+- If an issue involves unauthorized third-party booking, refer to the Third-party bookings: Host cancellations and guest violations workflow.
+
+
+
+=====
+
+
+Use the Nova Guide in your case to ensure you are using the correct refund amount. The Nova Guide will display the refund amount when you select the violations which helps reduce the chance of making a mistake. The Nova Guide will help ensure any refund amount due is paid out from the correct source, the host or Airbnb or in some cases a combination of both.
+
+You will always be able to request additional funds for your guest when issuing money. Simply select Request additional refund at the bottom of the money issuance page and provide a detailed reason for the request. This will then go to your team lead for approval.
+While canceling a future or an active reservation as Canceled by Host (CBH) or Canceled by Admin (CBA) or Canceled by Guest (CBG) refer to Nova cancellation reasons article on cancellation actions
+The table below can be used as a reference to determine the refund amount:
+
+
+=====
+
+
+
+If a guest is reporting an on-trip issue related to a homes reservation:
+
+- Check-in issues
+
+- Communication issues
+
+- Host is late or unresponsive
+
+- Cleanliness issues, including:
+
+- Mold or allergens
+
+- Messy or dirty listings
+
+- Smoke or odors
+
+- Pests in the listing
+
+- Noise or construction issues
+
+- Accuracy and amenity issues
+
+- Missing or broken amenities
+
+- Inaccurate listing descriptions Ex: Wrong listing type, incorrect number of bedrooms, privacy not as advertised etc.
+
+- Bait and switch: Guest has been moved to or offered a different place to stay (which is not the same place as advertised in the listing photos), or the Host asks for additional payment to use the listed amenities or advertised space
+
+
+
+=====
+
+
+
+If the Host appeals the decision for the same violation the third time or more through a new case:
+
+- Check if they have provided new information or documentation
+
+- If they have provided new information or documentation:
+
+- Follow the most appropriate section to determine if the violation should be removed or not
+
+- Corrected or new information section
+
+- Qualifying circumstances section
+
+- If they haven't provided new information or documentation:
+
+- Deny the appeal
+
+- Apply macro:
+
+
+
+=====
+
+
+
+With any on-trip issue, it’s important to inform the host about the issue and mediate on behalf of the guest:
+
+- Call the host between 8:00 AM and 8:00 PM local time in the location of the listing
+
+- If the host answers:
+
+- Inform the host that:
+
+- The guest has reported a travel issue
+
+- You are working with the guest to assess the issue
+
+- If the host doesn't answer:
+
+- Set the deadline of 1 hour
+
+- Apply macro:
+
+- If the host doesn't respond, doesn't resolve the issue, or cannot be contacted because it's outside the hours of 8am-8pm at the location of the listing, proceed to Determine the guest's interests
+
+
+
+=====
+
+
+
+Confirm with the guest how they would like to proceed. Apply macro: .
+
+Once the guest replies, proceed to the appropriate workflow:
+
+- Guest wants to stay with a partial refund
+
+- Guest wants to leave the listing or has already left
+
+- Guest wants a different resolution
+
+
+
+=====
+
+
+
+- For contacts related to appealing past Host violations, apply contact reason: Safety, discrimination, and violations reports > Reporting violations of Airbnb's standards > Disputing a violation of the ground rules for Hosts
+
+- Resolutions 2 specialists must use the Violation disputes Nova Guide for these cases. The guide will help determine the action that should be taken on the Host's account.
+
+How it looks
+
+
+
+=====
+
+
+
+If the host appeals the decision for the same violation the second time through a new case:
+
+- Follow the most appropriate section to determine if the violation should be removed or not
+
+- Inaccurate policy enforcement section
+
+- Corrected or new information section
+
+- Qualifying circumstances section
+
+
+
+=====
+
+
+
+Confirm with the guest how they would like to proceed (ex: Have the host resolve it, rebook at another location, get a refund, reimbursement, etc) and use the appropriate workflow:
+
+- Guest wants to stay and wait for the host's resolution
+
+- Guest wants to leave the listing or has already left
+
+- Guest wants a different resolution
+
+
+
+=====
+
+
+
+Follow the Nova Guide process for the appropriate cancellation or alteration steps according to whether the guest has spent any nights in the listing
+
+- The cancellation action will be provided and needs to be applied in the cancellation flow
+
+- If the guest has already left, it's important to know when they left
+
+- The guest may be eligible for a refund for the impacted nights depending on the violation(s)
+
+- The guest would be eligible for a full refund for any nights not spent
+
+- The guest may also be eligible for a rebooking coupon
+
+Always provide rebooking support to the guests, unless the violation is due to unmet financial commitments.
+
+Use the table below for guidance on what level of support to provide:
+
+
+
+=====
+
+
+The Ground Rules for Homes Hosts Policy sets minimum quality standards for hosts in 4 areas:
+
+- Cleanliness: Hosts are responsible for ensuring the listing is clean and free of health hazards (ex: mold) prior to the guest’s check-in.
+
+- Accuracy: Listing pages must be accurate. This includes any use of AI or other digital technology to augment or edit a listing.
+
+-
+
+- Communication: Hosts and / or co-hosts should be responsive to guest inquiries before and during stays and honor their promises to refund or compensate guests in a timely manner.
+
+- Access: Hosts must provide guests consistent access to the listing throughout the duration of the stay.
+
+
+
+=====
+
+
+
+Bait and switch cases should be transferred to Trust, see the General Information tab for more information.
+
+Examples:
+
+- Location not as advertised (listing said beachfront but far from beach)
+
+- Promised entire home but shared space/room
+
+- Pool or other major amenity missing/inoperable
+
+If the guest has documentation that shows the listing is significantly different (and inferior) from the online description then:
+
+- Apply Contact reason: Listing doesn’t match online description
+
+- Attach a reservation ID to case
+
+- Apply macro:
+
+- Update notes
+
+- Complete the transfer flow
+
+
+
+=====
+
+
+
+We’re limiting goodwill gestures for low/none severity violations to coupons only in the Nova Guide.
+
+Additionally, any violations where a violation is not being logged (ex: first time no documentation), the only goodwill option will be a coupon.
+
+Total goodwill spend (coupons, reimbursements, refunds) is limited by a reservation’s gross-booking value (GBV).
+
+Our system tracks and limits how much we can give a customer in goodwill spend as a total of each reservation’s gross booking value (GBV) across all their related contacts. This is active in both Nova Guide (NG) and the Money Transfer Tool (MTT).
+
+
+
+=====
+
+
+This is a thin cross-reference for leadership teams approving compensation requests that came through the On-trip Support Nova Guide. The full approval logic lives in two places:
+
+- For the leadership expense approval review checklist, go to Expense approvals guidelines
+
+- Refer to Discretionary compensation for homes for:
+
+- signals of when to likely approve or not approve discretionary compensation
+
+- exception rules
+
+- Frequent user definitions
+
+- Guidance on Airbnb’s versus host’s responsibilities
+
+
+
+=====
+
+
+
+If you were not able to reach the host:
+
+- Continue waiting for the host's response
+
+-
+If the host responds, proceed to the next section, Host was contacted successfully
+
+- If either:
+
+- The host doesn’t respond or doesn’t resolve the issue, or
+
+- If it's outside of 8am–8pm local time in the location of the listing
+
+- Proceed to Determine what the guest wants to do next
+
+
+
+=====
+
+
+The Host Quality System (HQS) at Airbnb is designed to maintain high standards across our platform. As part of this system, we are launching a pilot program to communicate proactively with the top 20% of Hosts. This initiative aims to support and educate our best Hosts, ensuring they continue to provide exceptional experiences for guests.
+
+To learn more about the initiative and the workflow to follow if a Host contacts Support regarding an email they’ve received on the Host Quality System, refer to the Updates hub.
+
+
+=====
+
+
+
+- Host failed to provide promised refund
+
+- Listing doesn't match online description
+
+- Mold or other allergens in listing
+
+- Broken or missing amenities
+
+- Pests in listing
+
+- Smoke or other odors in listing
+
+- Messy or dirty listing
+
+- Reporting noise or construction
+
+- Disputing a violation of the ground rules for Hosts
+
+- Reporting a payment scam
+
+- Home host is late or unresponsive at check-in time
+
+- Host isn't responding to messages
+
+- Listing isn't ready for check-in
+
+- You don't know how to check in
+
+
+
+=====
+
+
+
+The Nova guide may offer a make-good opportunity depending on the violation (ex. the guest may be eligible for a partial refund)
+
+- Apply the appropriate macro:
+
+-
+
+-
+
+-
+
+-
+
+-
+
+
+
+=====
+
+
+The purpose of this article is to provide assistance to guests when they report a cleanliness, accuracy, check-in or communication issue which violates the Ground Rules for Host policy for homes.
+
+AirCover for guests supports guests if they report their issue within 72 hours of discovery to:
+
+- Airbnb,
+
+- their host,
+
+- or through the Resolution Center.
+
+This 72-hour reporting window doesn’t apply to unmet financial commitments.
+
+
+=====
+
+
+
+- AI-generated inaccuracies
+
+- Bed bugs
+
+- Bodily fluids
+
+- Gym missing
+
+- Heating missing
+
+- High health risk mold
+
+- Hot tub missing
+
+- Inaccurate location
+
+- Infestations
+
+- Kitchen appliances missing
+
+- Listing type or privacy not as advertised
+
+- Material change to house rules
+
+- Occupancy misclassification
+
+- Other critical amenity missing
+
+- Pool missing
+
+- Unconfirmed reservation change
+
+- Unexpected people present
+
+- Washer/dryer missing
+
+
+
+=====
+
+
+
+If a guest contacts us again after we have completed the Nova Guide and closed the case:
+
+- Do not duplicate the case to begin a new Nova Guide
+
+- Mediate with the guest and Host
+
+- Start the follow-up guide if available and if you require to issue additional discretionary compensation
+
+- If the follow-up guide has already been completed, work with your team lead to process any additional funds as necessary
+
+
+
+=====
+
+
+
+- Home host is late or unresponsive at check-in time
+
+- Listing doesn't match online description
+
+- Mold or other allergens in listing
+
+- Smoke or other odors in listing
+
+- Messy or dirty listing
+
+- Broken or missing amenities
+
+- Pests in listing
+
+- Reporting noise or construction
+
+- Host isn't responding to messages
+
+- Listing isn't ready for check-in
+
+- You don't know how to check in
+
+
+
+=====
+
+
+
+- The On-Trip Nova Guide approval prompts apply first—going beyond those limits should be rare and reserved for exceptional circumstances
+
+- Always confirm the specialist used the guide before considering any exception
+
+- Deny any exception request where the specialist changed the contact reason to bypass the Nova Guide, refer to the leadership tab of Expense approvals guidelines
+
+
+
+=====
+
+
+
+If a guest is experiencing an active safety issue happening in real life, in addition to the cleanliness issue, vermin issue, accuracy or amenity issue, or the bait and switch issue:
+
+
+
+=====
+
+
+
+If the host didn’t agree or failed to respond:
+
+- Inform the guest that we’ll issue the promised refund
+
+- Complete the money actions in the guide to process the promised refund adjusted from the host payout
+
+- For multiple violations along with unmet financial commitments, process the promised refund amount via the Nova Guide
+
+
+
+=====
+
+>Ground Rules for Host policy for homes.
+
+AirCover for guests supports guests if they report their issue within 72 hours of discovery to:
+
+- Airbnb,
+
+- their host,
+
+- or through the Resolution Center.
+
+This 72-hour reporting window doesn’t apply to unmet financial commitments.
+
+
+
+=====
+
+
+
+- Set group associated with your case:
+
+- Service
+
+- Experience
+
+- Complete the transfer flow
+
+Note: During calls, transfer via Warm Transfer, if possible. As needed, refer to the Inbound and outbound calls (Nova Case) > Transfer call tab
+
+
+=====
+
+
+
+- Apply macro:
+
+- Set group: Resolution 2
+
+- Complete the transfer flow
+
+Note: During calls, transfer via Warm Transfer, if possible. As needed, refer to the Inbound and outbound calls (Nova Case)workflow > Transfer call tab
+
+
+=====
+
+
+
+- If the reservation has:
+
+- Travel insurance attached, proceed to Guest travel insurance - USA
+
+- Stay protection attached, proceed to Stay Protection in Australia
+
+- If scenarios falls under cancellations scam, proceed to Fraudulent Listings & Behavior
+
+
+
+=====
+
+
+
+- Consult with your team lead on the situation and add the resolution required
+
+- Take any applicable actions such as cancellation or alteration and proceed with the guide
+
+- Determine if violation(s) need to be logged against the Host profile
+
+-
+Determine if cure and confirm needs to be completed
+
+- Provide the feedback
+
+
+
+=====
+
+
+
+- Open the Transfer tool
+
+- Apply macro:
+
+- Update the contact reason
+
+- Add a relevant reservation code
+
+- Set group: SAFETY_TIER1_ESC or SAFETY_TIER2_ESC  based on the contact reason selected
+
+- Add notes and complete the transfer flow
+
+
+
+=====
+
+
+If AI or other digital technology is used to edit flaws, hide damages, add amenities or attributes that are not part of a listing, or otherwise misrepresent the listing, select the violation that best represents the underlying inaccuracy.
+
+Ex: If AI is used to show a pool when one doesn’t exist, log a Missing Critical Amenity violation.
+
+
+=====
+
+
+
+- Only communicate the total refund amount; never the percentage per night.
+
+- Mediate between guest and host before enforcing policy actions.
+
+- Only offer goodwill gestures (coupons/discretionary compensation) if eligible and within limits.
+
+- Follow the Nova Guide for workflow, policy, and refund calculations.
+
+
+
+=====
+
+
+
+- Open the Transfer tool
+
+- Apply macro:
+
+- Update the contact reason
+
+- Add a relevant reservation code
+
+- Set group: SAFETY_TIER1 based on the contact reason selected
+
+- Add notes and complete the transfer flow
+
+
+
+=====
+
+
+
+If the decision on the appeal is already shared and the Host objects to the action taken:
+
+- Deny the appeal
+
+- Apply macro:
+
+- If needed, refer to the Final Decision workflow
+
+
+
+=====
+
+
+
+- Open the transfer tool
+
+- Apply macro:
+
+- Select another team should handle it
+
+- Set group: Premium Support
+
+- If required, update AI-generated case notes and complete the transfer flow
+
+
+
+=====
+
+
+Please review Case handling for Japan Residents workflow prior to processing reservation alteration/cancellation. Depending on the specialist’s location, the case may need to be escalated to the Japan offshore team to process the rebooking, cancellation, or alteration.
+
+
+=====
+
+
+Every Host has the right to appeal within a reasonable time period. A successful appeal must include reliable evidence that the original finding of a violation through CS reports (ex: cleanliness, accuracy, or amenity issues reported by guests) was incorrect or should otherwise be overturned.
+
+
+=====
+
+
+
+Urgent transfers: If a guest is experiencing an active safety issue happening in real life, in addition to the cleanliness issue, vermin issue, accuracy or amenity issue, or the bait and switch issue
+
+
+
+=====
+
+
+
+- If scenarios falls under cancellations scam, proceed Fraudulent Listings & Behavior
+
+- If the Host appeals the previous specialist's decision which resulted in a violation being logged, follow the Resolutions 2 (Appeals) tab.
+
+
+
+=====
+
+>Suggestions will show after typing in the search input. Use the up and down arrows to review. Use enter to select. If the selection is a phrase, that phrase will be submitted to search. If the suggestion is a link, the browser will navigate to that page.
+
+
+
+=====
+
+
+
+- Follow this section if/when you need to issue discretionary compensation for this workflow—do not use any other process.
+
+-
+Beginning October 2025, the goodwill section of the On Trip Support Nova Guide will only show coupon and reimbursement options.
+
+
+
+=====
+
+
+A host cannot appeal ground rules for hosts violation logged through low review ratings unless they are disputing the review itself. If a host contacts CS to remove a review, proceed to the workflow How review removal requests work.
+
+
+=====
+
+
+For low severity AI-generated or AI-edited or other digital generated inaccuracies, the timelines below are not applicable as future reservations won’t be canceled. Follow the Nova Guide instructions to apply cure and confirm without reservation cancellations.
+
+
+=====
+
+
+For documentation requirement, refer to the Cancellations by host for homes article > General information tab > "Consequence-free cancellation reasons, definitions, and acceptable documentation" section
+
+
+=====
+
+
+
+- Only communicate the total refund amount; never the percentage per night
+
+- Host case: specialists must not accept losses or offer any coupons
+
+- Guest case: specialists may offer coupons or accept losses if necessary
+
+
+
+=====
+
+
+Resolutions 2 specialists must use the On Trip Support Nova Guide for these cases. The guide will determine which resolution is applicable, and when to offer coupons for discretionary losses and Goodwill expenses.
+
+
+=====
+
+
+
+If the Host asks for a Supervisor:
+
+- Consult the case with your Team Lead
+
+- If needed, refer to the Transfer - Supervisor call request workflow
+
+
+
+=====
+
+>What happens if a listing or account is suspended, restricted, or removed under ground rules for home hosts
+
+
+
+=====
+
+
+
+Always try to have the host resolve the issue. Set a deadline with the Host if they’re willing to fix the issue.
+
+Use the appropriate macros from the table below when communicating with the host
+
+
+
+=====
+
+
+
+Use the Nova Guide in your case to view the suggested refund amount based on the relevant violations. The table below can be used as a guide to suggested refund amounts:
+
+
+
+=====
+
+
+
+- Managed host: 9:00 AM–8:00 PM (local timezone)
+
+-
+Hotel on Airbnb host: 24/7 (anytime)
+
+- Other host: 8:00 AM–8:00 PM (local timezone)
+
