@@ -1169,8 +1169,8 @@ PROHIBITED ACTS:
 
 ### Where to transfer
 
-- Exact contact reason: Guest violation of listing access rules
-- Status line: Escalate to Safety Guest violation of listing access rules
+- Exact contact reason: Guest violation of listing access rules (Guest refuses to check out)
+- Status line: Escalate to Safety Guest violation of listing access rules (Guest refuses to check out)
 - Destination (V22): Escalate to Safety
 
 ### Definitions and general information

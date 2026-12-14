@@ -165,8 +165,6 @@ out.append('## Part 2 — Safety Contact Reasons (1 to 24)\n')
 out.append(index_part.rstrip() + '\n')
 for n, name, body in clean_blocks:
     dname, dest = dest_index[n]
-    if n == 6:
-        dname = 'Guest violation of listing access rules'  # Part 1 canonical name (V22 C-16)
     dest = dest.replace(', non-urgent', '')
     body = body.split('\n', 1)[1] if '\n' in body else ''
     body = clean_block(body, f'Reason #{n} {name}')
