@@ -2,7 +2,7 @@
 
 ## V22 header (verbatim)
 
-### Rules V22: Decision-Tree & Lookup Architecture (Gemini-Optimized)
+# Rules V22: Decision-Tree & Lookup Architecture (Gemini-Optimized)
 
 Source: `Rules V22 XML.txt` (`<rules version="V22" type="classification_reference">`), read in full (1,641 lines).
 Architecture: 6 modules, executed top to bottom. Each rule has one canonical block, referenced by ID elsewhere.
@@ -41,6 +41,52 @@ Each Safety contact reason has three parts: **Definitions & general information*
 Source of text: V22 Module 4 (verbatim), reorganized. Non-Safety, On Trip, and RR sections are still in their V22 form and are reorganized in later steps.
 
 ## Part 2 — Safety Contact Reasons (1 to 24)
+
+## MODULE 4: MASTER SAFETY DIRECTORY (Reasons #1–#24)
+
+Schema per reason (exact fields): `ID | Exact Contact Reason | Captures | Excludes | Severity Tiers | Unconfirmed Fact to Check`.
+Each reason also carries its Destination line (1.8) and its Urgency (Module 3).
+Shared canonical blocks are referenced, not repeated: Section A (community severity) lives in #2; Section D (injury) lives in #4; Section H (hazard guide) lives in #13; Q1 and Q3 live in Module 2.4.
+
+### 4.0 Index
+
+| ID | Exact Contact Reason | Destination line | Urgency |
+|---|---|---|---|
+| 1 | Community disturbance - Neighbor complaint | Escalate to Safety | Active → URGENT; inactive → NON-URGENT |
+| 2 | Community disturbance - Reporting a party or event | Escalate to Safety | Active → URGENT; inactive → NON-URGENT |
+| 3 | Dangerous animal | Escalate to Safety | Active/inactive split; injury split (mapping exception) |
+| 4 | Death of a user | Escalate to Safety | ALWAYS URGENT |
+| 5 | Drugs | Escalate to Safety (both branches) | Active → URGENT; inactive → NON-URGENT |
+| 6 | Guest violation of listing access rules (Guest refuses to check out) | Escalate to Safety, non-urgent | ALWAYS NON-URGENT |
+| 7 | Harassment and threats (Abusive behavior) | Escalate to Safety (S2 name: "Harassment and insults") | NOT automatically urgent; active → URGENT; inactive → NON-URGENT |
+| 8 | Harassment and threats (Violent threats & stalking) | Escalate to Safety (S2 name: "Threatening behavior and stalking") | ALWAYS URGENT |
+| 9 | Hidden camera in a listing | Escalate to Safety | Active → URGENT; inactive → NON-URGENT |
+| 10 | Hosting safety for services and experiences | Escalate to Safety | Service/Experience → URGENT (3.4) |
+| 11 | Intimate partner violence | Escalate to Safety (S2 name: "Intimate partner violence (Domestic violence)") | ALWAYS URGENT |
+| 12 | Listing safety - Gas leaks | Escalate to Safety | ALWAYS URGENT |
+| 13 | Listing safety - Hazards with incident or injury | Escalate to Safety (S2 name: "Other listing safety concern") | Active → URGENT; inactive → NON-URGENT |
+| 14 | Missing person | Escalate to Safety | Active → URGENT; inactive → NON-URGENT |
+| 15 | Neglect and endangerment | Escalate to Safety | Active → URGENT; inactive → NON-URGENT |
+| 16 | Physical privacy intrusions | Escalate to Safety (S2 name: "Physical privacy intrusions (Privacy violation)") | Active → URGENT; inactive → NON-URGENT |
+| 17 | Physical violence | Escalate to Safety (S2 name: "Physical violence (Physical assault)") | Active → URGENT; inactive → NON-URGENT; EIP → URGENT |
+| 18 | Restricted & prohibited listings or services | Escalate to Safety (S2: "Restricted and prohibited listings"; "Restricted and prohibited service or experience") | Listings: ALWAYS NON-URGENT; service/experience: URGENT |
+| 19 | Weapon(s) reported | Escalate to Safety (S2 name: "Weapon(s) reported, weapons and dangerous objects") | Active → URGENT; inactive → NON-URGENT |
+| 20 | Security camera or recording device in listing | Escalate to Safety (S2: "...NOT in a private space" / "...in a private space such as a bedroom or bathroom") | Active → URGENT; inactive → NON-URGENT |
+| 21 | Sex work | Escalate to Safety | ALWAYS URGENT |
+| 22 | Sexual assault and misconduct | Escalate to Safety (contact reason: "Sexual misconduct") | ALWAYS URGENT |
+| 23 | Suicide or self-harm | Escalate to Safety (S2: "Suicide and self-harm") + DISENGAGE on call (ESC-5) | ALWAYS URGENT |
+| 24 | Trafficking or exploitation | Escalate to Safety | ALWAYS URGENT |
+
+The S2 destination table is the authority for destination lines. Rows 7, 8, 11, 13, 16, 17, 18, 19, 20, and 22 carry the S2 aliases shown. The Part 1 name is the canonical reason name (Conflict C-16).
+
+---
+
+### Section B: Operational Definitions (canonical; referenced by #2, #13, and Module 3.4)
+- Offsite Booking: Use of a property listed on Airbnb without an Airbnb reservation (off-platform transactions, VRBO/other platforms, or personal use by owner/friends/family).
+- Ongoing Life Safety Incident: Any life safety situation currently happening, continuing to exist, or with potential to develop where Airbnb has an opportunity to influence the outcome.
+
+---
+
 
 Index: #1 Community disturbance - Neighbor complaint; #2 Community disturbance - Reporting a party or event; #3 Dangerous animal; #4 Death of a user; #5 Drugs; #6 Guest violation of listing access rules (Guest refuses to check out); #7 Harassment and threats (Abusive behavior); #8 Harassment and threats (Violent threats & stalking); #9 Hidden camera in a listing; #10 Hosting safety for services and experiences; #11 Intimate partner violence; #12 Listing safety - Gas leaks; #13 Listing safety - Hazards with incident or injury; #14 Missing person; #15 Neglect and endangerment; #16 Physical privacy intrusions; #17 Physical violence; #18 Restricted & prohibited listings or services; #19 Weapon(s) reported; #20 Security camera or recording device in listing; #21 Sex work; #22 Sexual assault and misconduct; #23 Suicide or self-harm; #24 Trafficking or exploitation.
 
