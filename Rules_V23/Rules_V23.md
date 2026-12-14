@@ -1,6 +1,6 @@
 # Rules V23 — Single File (organized by Contact Reason)
 
-Dispatch use: read the user's reason, jump to it in the glossary, and escalate with the status line `Escalate to Safety` followed by the exact Contact Reason name. No urgency labels and no tiers appear in this file. Dispatch steps and priority order are in the Master Prompt playbook (Master_Prompt_V23_Resolutions.md).
+Dispatch use: read the user's reason, jump to it in the glossary, and escalate with the status line `Escalate to Safety` followed by one space and the exact Contact Reason name (example: `Escalate to Safety Physical violence`). No urgency labels and no tiers appear in this file. Dispatch steps and priority order are in the Master Prompt playbook (Master_Prompt_V23_Resolutions.md).
 
 ## Jump index (glossary): why the user is contacting Airbnb
 
@@ -247,7 +247,7 @@ Same-thread upgrade example (§3 #13): insults (#7) followed by "I will find you
 ```
 ESC-1  Every Safety contact reason escalates the SAME WAY, whatever its severity.
        No tiers, no variants, no exceptions. Call and written case are identical.
-ESC-2  Status line text (exact): "Escalate to Safety"
+ESC-2  Status line text (exact): "Escalate to Safety" followed by one space and the exact Contact Reason name (example: "Escalate to Safety Physical violence").
 ESC-4  Write nothing on the status line except the status text.
        No tier number, no second element, at any point, for any reason.
 ESC-5  Suicide and self-harm (#23) ONLY: disengage the call.
@@ -980,7 +980,7 @@ The S2 destination table is the authority for destination lines. Rows 7, 8, 11, 
 ### Where to transfer
 
 - Exact contact reason: Community disturbance - Neighbor complaint
-- Status line: Escalate to Safety, followed by the exact Contact Reason name above
+- Status line: Escalate to Safety Community disturbance - Neighbor complaint
 - Destination (V22): Escalate to Safety
 
 ### Definitions and general information
@@ -1003,7 +1003,7 @@ The S2 destination table is the authority for destination lines. Rows 7, 8, 11, 
 ### Where to transfer
 
 - Exact contact reason: Community disturbance - Reporting a party or event
-- Status line: Escalate to Safety, followed by the exact Contact Reason name above
+- Status line: Escalate to Safety Community disturbance - Reporting a party or event
 - Destination (V22): Escalate to Safety
 
 ### Definitions and general information
@@ -1078,7 +1078,7 @@ NON-VIOLATING EXAMPLES (Disturbance Factors):
 ### Where to transfer
 
 - Exact contact reason: Dangerous animal
-- Status line: Escalate to Safety, followed by the exact Contact Reason name above
+- Status line: Escalate to Safety Dangerous animal
 - Destination (V22): Escalate to Safety
 
 ### Definitions and general information
@@ -1110,7 +1110,7 @@ Injury severity: use the #4 block (§D) for Severe / Moderate injury classificat
 ### Where to transfer
 
 - Exact contact reason: Death of a user
-- Status line: Escalate to Safety, followed by the exact Contact Reason name above
+- Status line: Escalate to Safety Death of a user
 - Destination (V22): Escalate to Safety
 
 ### Definitions and general information
@@ -1140,7 +1140,7 @@ MODERATE / NON-SEVERE INJURY: injury generally requiring treatment NOT involving
 ### Where to transfer
 
 - Exact contact reason: Drugs
-- Status line: Escalate to Safety, followed by the exact Contact Reason name above
+- Status line: Escalate to Safety Drugs
 - Destination (V22): Escalate to Safety (both branches)
 
 ### Definitions and general information
@@ -1169,8 +1169,8 @@ PROHIBITED ACTS:
 
 ### Where to transfer
 
-- Exact contact reason: Guest violation of listing access rules (Guest refuses to check out)
-- Status line: Escalate to Safety, followed by the exact Contact Reason name above
+- Exact contact reason: Guest violation of listing access rules
+- Status line: Escalate to Safety Guest violation of listing access rules
 - Destination (V22): Escalate to Safety
 
 ### Definitions and general information
@@ -1188,7 +1188,7 @@ PROHIBITED ACTS:
 ### Where to transfer
 
 - Exact contact reason: Harassment and threats (Abusive behavior)
-- Status line: Escalate to Safety, followed by the exact Contact Reason name above
+- Status line: Escalate to Safety Harassment and threats (Abusive behavior)
 - Destination (V22): Escalate to Safety (S2 name: "Harassment and insults")
 
 ### Definitions and general information
@@ -1218,7 +1218,7 @@ INSULTS AND DEMEANING CONDUCT: demeaning/belittling comments mocking intelligenc
 ### Where to transfer
 
 - Exact contact reason: Harassment and threats (Violent threats & stalking)
-- Status line: Escalate to Safety, followed by the exact Contact Reason name above
+- Status line: Escalate to Safety Harassment and threats (Violent threats & stalking)
 - Destination (V22): Escalate to Safety (S2 name: "Threatening behavior and stalking")
 
 ### Definitions and general information
@@ -1254,7 +1254,7 @@ STALKING: subjecting someone to Harassing Behavior to the point of reasonable fe
 ### Where to transfer
 
 - Exact contact reason: Hidden camera in a listing
-- Status line: Escalate to Safety, followed by the exact Contact Reason name above
+- Status line: Escalate to Safety Hidden camera in a listing
 - Destination (V22): Escalate to Safety
 
 ### Definitions and general information
@@ -1272,7 +1272,7 @@ STALKING: subjecting someone to Harassing Behavior to the point of reasonable fe
 ### Where to transfer
 
 - Exact contact reason: Hosting safety for services and experiences
-- Status line: Escalate to Safety, followed by the exact Contact Reason name above
+- Status line: Escalate to Safety Hosting safety for services and experiences
 - Destination (V22): Escalate to Safety
 
 ### Definitions and general information
@@ -1290,7 +1290,7 @@ STALKING: subjecting someone to Harassing Behavior to the point of reasonable fe
 ### Where to transfer
 
 - Exact contact reason: Intimate partner violence
-- Status line: Escalate to Safety, followed by the exact Contact Reason name above
+- Status line: Escalate to Safety Intimate partner violence
 - Destination (V22): Escalate to Safety (S2 name: "Intimate partner violence (Domestic violence)")
 
 ### Definitions and general information
@@ -1321,7 +1321,7 @@ THREATS OF PHYSICAL VIOLENCE (IPV): threatening to hurt/kill an Intimate Partner
 ### Where to transfer
 
 - Exact contact reason: Listing safety - Gas leaks
-- Status line: Escalate to Safety, followed by the exact Contact Reason name above
+- Status line: Escalate to Safety Listing safety - Gas leaks
 - Destination (V22): Escalate to Safety
 
 ### Definitions and general information
@@ -1338,7 +1338,7 @@ THREATS OF PHYSICAL VIOLENCE (IPV): threatening to hurt/kill an Intimate Partner
 ### Where to transfer
 
 - Exact contact reason: Listing safety - Hazards with incident or injury
-- Status line: Escalate to Safety, followed by the exact Contact Reason name above
+- Status line: Escalate to Safety Listing safety - Hazards with incident or injury
 - Destination (V22): Escalate to Safety (S2 name: "Other listing safety concern")
 
 ### Definitions and general information
@@ -1420,7 +1420,7 @@ Q2 Severe rule applies to all eight categories: a risk that could reasonably res
 ### Where to transfer
 
 - Exact contact reason: Missing person
-- Status line: Escalate to Safety, followed by the exact Contact Reason name above
+- Status line: Escalate to Safety Missing person
 - Destination (V22): Escalate to Safety
 
 ### Definitions and general information
@@ -1438,7 +1438,7 @@ Q2 Severe rule applies to all eight categories: a risk that could reasonably res
 ### Where to transfer
 
 - Exact contact reason: Neglect and endangerment
-- Status line: Escalate to Safety, followed by the exact Contact Reason name above
+- Status line: Escalate to Safety Neglect and endangerment
 - Destination (V22): Escalate to Safety
 
 ### Definitions and general information
@@ -1477,7 +1477,7 @@ MODERATE — MODERATE NEGLECT (Final Warning):
 ### Where to transfer
 
 - Exact contact reason: Physical privacy intrusions
-- Status line: Escalate to Safety, followed by the exact Contact Reason name above
+- Status line: Escalate to Safety Physical privacy intrusions
 - Destination (V22): Escalate to Safety (S2 name: "Physical privacy intrusions (Privacy violation)")
 
 ### Definitions and general information
@@ -1510,7 +1510,7 @@ NO VIOLATION EXCLUSIONS: shared common spaces; Host entering entire-place listin
 ### Where to transfer
 
 - Exact contact reason: Physical violence
-- Status line: Escalate to Safety, followed by the exact Contact Reason name above
+- Status line: Escalate to Safety Physical violence
 - Destination (V22): Escalate to Safety (S2 name: "Physical violence (Physical assault)")
 
 ### Definitions and general information
@@ -1537,7 +1537,7 @@ NO VIOLATION EXCLUSIONS: reasonable self-defense against imminent harm; incident
 ### Where to transfer
 
 - Exact contact reason: Restricted & prohibited listings or services
-- Status line: Escalate to Safety, followed by the exact Contact Reason name above
+- Status line: Escalate to Safety Restricted & prohibited listings or services
 - Destination (V22): Escalate to Safety (S2: "Restricted and prohibited listings"; "Restricted and prohibited service or experience")
 
 ### Definitions and general information
@@ -1555,7 +1555,7 @@ NO VIOLATION EXCLUSIONS: reasonable self-defense against imminent harm; incident
 ### Where to transfer
 
 - Exact contact reason: Weapon(s) reported
-- Status line: Escalate to Safety, followed by the exact Contact Reason name above
+- Status line: Escalate to Safety Weapon(s) reported
 - Destination (V22): Escalate to Safety (S2 name: "Weapon(s) reported, weapons and dangerous objects")
 
 ### Definitions and general information
@@ -1587,7 +1587,7 @@ PERMITTED vs VIOLATING:
 ### Where to transfer
 
 - Exact contact reason: Security camera or recording device in listing
-- Status line: Escalate to Safety, followed by the exact Contact Reason name above
+- Status line: Escalate to Safety Security camera or recording device in listing
 - Destination (V22): Escalate to Safety (S2: "...NOT in a private space" / "...in a private space such as a bedroom or bathroom")
 
 ### Definitions and general information
@@ -1614,7 +1614,7 @@ PROHIBITED DEVICES (Safety): hidden or indoor security cameras/recording devices
 ### Where to transfer
 
 - Exact contact reason: Sex work
-- Status line: Escalate to Safety, followed by the exact Contact Reason name above
+- Status line: Escalate to Safety Sex work
 - Destination (V22): Escalate to Safety
 
 ### Definitions and general information
@@ -1647,7 +1647,7 @@ NON-VIOLATION: sex worker using Airbnb solely for normal travel/accommodation an
 ### Where to transfer
 
 - Exact contact reason: Sexual assault and misconduct
-- Status line: Escalate to Safety, followed by the exact Contact Reason name above
+- Status line: Escalate to Safety Sexual assault and misconduct
 - Destination (V22): Escalate to Safety (contact reason: "Sexual misconduct")
 
 ### Definitions and general information
@@ -1672,7 +1672,7 @@ SURVIVOR-CENTRIC AND ACCUSED NO-CONTACT RULES:
 ### Where to transfer
 
 - Exact contact reason: Suicide or self-harm
-- Status line: Escalate to Safety, followed by the exact Contact Reason name above
+- Status line: Escalate to Safety Suicide or self-harm
 - Destination (V22): Escalate to Safety (S2: "Suicide and self-harm") + DISENGAGE on call (ESC-5)
 
 ### Definitions and general information
@@ -1691,7 +1691,7 @@ SURVIVOR-CENTRIC AND ACCUSED NO-CONTACT RULES:
 ### Where to transfer
 
 - Exact contact reason: Trafficking or exploitation
-- Status line: Escalate to Safety, followed by the exact Contact Reason name above
+- Status line: Escalate to Safety Trafficking or exploitation
 - Destination (V22): Escalate to Safety
 
 ### Definitions and general information

@@ -165,6 +165,8 @@ out.append('## Part 2 — Safety Contact Reasons (1 to 24)\n')
 out.append(index_part.rstrip() + '\n')
 for n, name, body in clean_blocks:
     dname, dest = dest_index[n]
+    if n == 6:
+        dname = 'Guest violation of listing access rules'  # Part 1 canonical name (V22 C-16)
     dest = dest.replace(', non-urgent', '')
     body = body.split('\n', 1)[1] if '\n' in body else ''
     body = clean_block(body, f'Reason #{n} {name}')
@@ -173,7 +175,7 @@ for n, name, body in clean_blocks:
     out.append(f'<a id="S{n:02d}"></a>\n## #{n} {name}\n')
     out.append('### Where to transfer\n')
     out.append(f'- Exact contact reason: {dname}')
-    out.append(f'- Status line: Escalate to Safety, followed by the exact Contact Reason name above')
+    out.append(f'- Status line: Escalate to Safety {dname}')
     out.append(f'- Destination (V22): {dest}\n')
     out.append('### Definitions and general information\n')
     out.append('\n'.join(l for l in body.split('\n') if l.strip()) + '\n')
@@ -195,6 +197,16 @@ WARM = [
  ('Do not warm, only disengage. Never warm transfer a Suicide or self-harm call.', 'Disengage the call. Never keep the caller on the line for a Suicide or self-harm call.'),
  ('PG-6  SUICIDE (#23): do not warm, only disengage (ESC-5).', 'PG-6  SUICIDE (#23): disengage the call (ESC-5).'),
 ]
+
+STATUS_FIX = [
+ ('escalate with the status line `Escalate to Safety` followed by the exact Contact Reason name.',
+  'escalate with the status line `Escalate to Safety` followed by one space and the exact Contact Reason name (example: `Escalate to Safety Physical violence`).'),
+ ('ESC-2  Status line text (exact): "Escalate to Safety"',
+  'ESC-2  Status line text (exact): "Escalate to Safety" followed by one space and the exact Contact Reason name (example: "Escalate to Safety Physical violence").'),
+]
+for old,new in STATUS_FIX:
+    if old in final: final=final.replace(old,new); removed.append(('Status-line wording (per user choice: Escalate to Safety + exact reason name)', old))
+    else: print('STATUS no match:', old[:50])
 for old,new in WARM:
     if old in final: final=final.replace(old,new); removed.append(('Wording change (warm transfer removed)', old))
 
