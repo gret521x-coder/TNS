@@ -212,24 +212,6 @@ Destination: Resolutions 2
   - Refer to the Guest travel insurance - USA workflow
   If the guest’s country of residence (COR) is Australia and the reservation includes stay protection:
   - Refer to the Stay Protection in Australia workflow
-  If the listing status is:
-  -  Needs attention
-  A host:
-  - Has questions about or is disputing a ground rules violation
-  - Ground rules for homes hosts - overview and appeals
-  -
-  The homes host or guest:
-  - Wants to confirm or has questions about the status of their reservations
-  - Reservation status
-  This article outlines the most common reasons for transferring contacts to Resolution 2, as well as frequent mis-transferred contact reasons. Since this team serves as the secondary support group for most cases, this page does not include every contact reason supported, as there are hundreds. You’ll also find transfer criteria and related workflow details.
-  This section lists the top contact reasons that are transferred to Resolutions 2 as well as transferred back to Resolutions 2. It doesn’t include every transfer reason. Refer to this list to help identify which contacts should be handled by Resolutions 2 from the start. Always refer to the relevant workflow to determine when and how to transfer.
-  The Resolutions Level 2 (also referred to as R2, Res2, and Resolutions Level 2) team is a specialized support group. They handle complex and escalated cases. Note that cases related to service and experience are supported by the Resolutions 2 Services and Experiences (R2SE) team.
-  If you're not trained on services and experiences and a user mentions any of the following terms, refer to the Transfers to Resolutions 2 Services and Experiences (R2SE) workflow:
-  - Experiences
-  - Services
-  - City hosts
-  - Trips
-  - Immersions
 
 <a id="R2-01"></a>
 ### Contact reason: Broken or missing amenities
@@ -334,6 +316,25 @@ Destination: Resolutions 2
   - Refund and reimbursement inquiries
   - Payment methods
 
+<a id="R2-12"></a>
+### Contact reason: Disputing a violation of the ground rules for Hosts
+- Where to transfer: Resolutions 2
+- Transfer reasons and workflow (verbatim):
+  If the listing status is:
+  -  Needs attention
+  A host:
+  - Has questions about or is disputing a ground rules violation
+  - Ground rules for homes hosts - overview and appeals
+  -
+
+<a id="R2-13"></a>
+### Contact reason: Confirming your reservation status
+- Where to transfer: Resolutions 2
+- Transfer reasons and workflow (verbatim):
+  The homes host or guest:
+  - Wants to confirm or has questions about the status of their reservations
+  - Reservation status
+
 ### General information, Resolutions 1 (article text, verbatim)
   This page provides a list of common contact reasons that are transferred back to Resolutions 1 (also known as R1, Res1, or Resolutions Level 1), along with their transfer criteria and related workflows. Since Resolutions 1 is the primary support for cases and handles hundreds of contact reasons, this page doesn’t include every reason supported by this team.
   - If the reservation includes travel insurance:
@@ -344,4 +345,13 @@ Destination: Resolutions 2
   The Resolutions 1 (also known as Res1, R1 or Resolutions Level 1) team is our primary customer support group. They handle the bulk of initial contacts, aiming to resolve routine issues and questions, and transfer complex or specialty cases as needed.
 
 ### General information, Resolutions 2 (article text, verbatim)
+  This article outlines the most common reasons for transferring contacts to Resolution 2, as well as frequent mis-transferred contact reasons. Since this team serves as the secondary support group for most cases, this page does not include every contact reason supported, as there are hundreds. You’ll also find transfer criteria and related workflow details.
+  This section lists the top contact reasons that are transferred to Resolutions 2 as well as transferred back to Resolutions 2. It doesn’t include every transfer reason. Refer to this list to help identify which contacts should be handled by Resolutions 2 from the start. Always refer to the relevant workflow to determine when and how to transfer.
+  The Resolutions Level 2 (also referred to as R2, Res2, and Resolutions Level 2) team is a specialized support group. They handle complex and escalated cases. Note that cases related to service and experience are supported by the Resolutions 2 Services and Experiences (R2SE) team.
+  If you're not trained on services and experiences and a user mentions any of the following terms, refer to the Transfers to Resolutions 2 Services and Experiences (R2SE) workflow:
+  - Experiences
+  - Services
+  - City hosts
+  - Trips
+  - Immersions
 

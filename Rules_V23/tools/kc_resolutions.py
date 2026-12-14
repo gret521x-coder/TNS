@@ -29,7 +29,7 @@ def parse(path, label):
             name = l.strip('| ').strip()
             if name.startswith('Change log'):
                 continue
-            reasons.append([name, []]); cur = reasons[-1]; continue
+            reasons.append([name, []]); cur = reasons[-1]; mode = 'list'; continue
         if MECH.search(l):
             removed.append((label + ' transfer mechanics', l)); continue
         if EXCL_START.search(l):

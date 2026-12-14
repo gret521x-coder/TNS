@@ -64,3 +64,12 @@ General article text (not part of the rule set):
 - - Refer to the Stay Protection in Australia workflow
 - This section lists the top contact reasons that are transferred back to Resolutions 1. Refer to it to help identify which contacts should be handled by Resolutions 1 from the start. Always review the relevant workflow to determine when and how to transfer.
 - The Resolutions 1 (also known as Res1, R1 or Resolutions Level 1) team is our Tier 1 customer support group. They handle the bulk of initial contacts, aiming to resolve routine issues and questions, and transfer complex or specialty cases as needed.
+- This article outlines the most common reasons for transferring contacts to Resolution 2, as well as frequent mis-transferred contact reasons. Since this team serves as the secondary support group for most cases, this page does not include every contact reason supported, as there are hundreds. You’ll also find transfer criteria and related workflow details.
+- This section lists the top contact reasons that are transferred to Resolutions 2 as well as transferred back to Resolutions 2. It doesn’t include every transfer reason. Refer to this list to help identify which contacts should be handled by Resolutions 2 from the start. Always refer to the relevant workflow to determine when and how to transfer.
+- The Resolutions Level 2 (also referred to as R2, Res2, and Resolutions Level 2) team is a specialized Tier 2 support group. They handle complex and escalated cases. Note that cases related to service and experience are supported by the Resolutions 2 Services and Experiences (R2SE) team.
+- If you're not trained on services and experiences and a user mentions any of the following terms, refer to the Transfers to Resolutions 2 Services and Experiences (R2SE) workflow:
+- - Experiences
+- - Services
+- - City hosts
+- - Trips
+- - Immersions

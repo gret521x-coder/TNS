@@ -273,6 +273,81 @@ General article text (not part of the rule set):
 - - Refer to the Stay Protection in Australia workflow
 - This section lists the top contact reasons that are transferred back to Resolutions 1. Refer to it to help identify which contacts should be handled by Resolutions 1 from the start. Always review the relevant workflow to determine when and how to transfer.
 - The Resolutions 1 (also known as Res1, R1 or Resolutions Level 1) team is our Tier 1 customer support group. They handle the bulk of initial contacts, aiming to resolve routine issues and questions, and transfer complex or specialty cases as needed.
+## Part F — Removed from the Resolutions 1 and 2 KC articles (verbatim)
+
+Transfer mechanics, navigation, change-log rows, and general article text not used as rules.
+
+- R1 article table header/change log: `| Contact reason | Transfer reason | Workflow`
+- R1 article table header/change log: `| Change log | Published date`
+- R1 article change-log row: `| PN-4175 | Consolidated all content under Introduction under a new All Teams tab | K Niveditha | Nov 4, 2026`
+- R1 article change-log row: `| Removed reference to archived 'Bottom 10% sweep' article | Lisa S | Nov 3, 2026`
+- R1 article change-log row: `| TU-19232 | Tune-up: Set default Translation/Publishing values – Transfers | AM | Nov 2, 2026`
+- R1 article change-log row: `| KM-45150 |  Booking and paying for reservations Table | Added a bullet | Prakriti | Apr 6, 2026`
+- R1 article change-log row: `| OCM-  | Refreshed full article including updating accurate CRs for transfers back to R1 | Sarah Miller | Sep 25, 2025`
+- R1 article change-log row: `| OCM-6601 | Updated page as part of Crystal Clear project | Added about the team section, updated when to to transfer section to Common transfers back to R1 list | Sarah Miller | Sep 25, 2025`
+- R1 article navigation: `>VAT, JCT or GST Inquiries`
+- R1 article navigation: `>EU taxpayer information`
+- R1 article navigation: `>`
+- R1 article navigation: `>Reservation status`
+- R1 article navigation: `>Deleting tickets or cases`
+- R1 article navigation: `>Cancellations by guest for homes`
+- R1 article navigation: `>Collecting local taxes |`
+- R1 article navigation: `>Missing payouts`
+- R1 article navigation: `>Suggestions will show after typing in the search input. Use the up and down arrows to review. Use enter to select. If the selection is a phrase, that phrase will be submitted to search. If the suggestion is a link, the browser will navigate to that page.`
+- R1 article navigation: `>Manage your listing (and service removal requests)`
+- R1 article navigation: `>Italy tax withholding`
+- R1 article navigation: `>Missing refund`
+- R1 article navigation: `>How reviews work`
+- R1 article navigation: `>Appealing a listing suspension, denial, or removal |`
+- R1 article navigation: `>Inbound and outbound calls (Nova Case) workflow > Call transfers tab`
+- R1 article navigation: `>Appeal listing removal due to Fake Inventory RAV action`
+- R1 article transfer mechanics: `During calls, transfer via Warm Transfer, if possible. As needed, refer to the Inbound and outbound calls (Nova Case) workflow > Call transfers tab`
+- R1 article navigation: `>Guest travel insurance - USA workflow`
+- R1 article transfer mechanics: `- Refer to the`
+- R1 article transfer mechanics: `- Apply macro:`
+- R1 article transfer mechanics: `- Set group: Resolution 1`
+- R1 article transfer mechanics: `- Complete the transfer flow`
+- R2 article table header/change log: `| Contact reason | Transfer reasons | Workflow`
+- R2 article table header/change log: `| Contact reason | Transfer reason | Workflow`
+- R2 article table header/change log: `| Change log | Published date`
+- R2 article change-log row: `| PN-3616: Removed the reference of Unauthorized guest and pets with Guest standard house rule violation I Yuvraj | Nov 18, 2026`
+- R2 article change-log row: `| TU-19232 | Tune-up: Set default Translation/Publishing values – Transfers | AM | Nov 2, 2026`
+- R2 article change-log row: `| KM-46509 | All Teams tab > Common transfers to Resolutions 2 section | Removed "Unknown user issues - Messaging only" article from (Internal use) Admin table | Sagar Basnate | Oct 8, 2026`
+- R2 article change-log row: `| Search enhancements | Subject terms added | Emma Wolman | Jun 3, 2026`
+- R2 article change-log row: `| KM-45753 | All teams tab > Common transfers to Resolutions 2 | Problems with your reservation > Updated CR Home doesn't match online description | Aabha Nath | May 26, 2026`
+- R2 article change-log row: `| PN-2993 | Replaced RRR related article with the new KC article | Tracey Q | Mar 4, 2026`
+- R2 article change-log row: `| OCM-6601 | Crystal Cleared- adjusted focus to top 20 transfers and transfers back & updated for accuracy | Sarah Miller | Nov 3, 2025`
+- R2 article change-log row: `| No known contact reason | If there isn’t enough info to identify the user’s issue. |`
+- R2 article navigation: `>`
+- R2 article transfer mechanics: `- Apply macro:`
+- R2 article transfer mechanics: `- Set group: Resolution 2`
+- R2 article transfer mechanics: `- Add notes and complete the transfer flow`
+- R2 article transfer mechanics: `Note: During calls, transfer via Warm Transfer, if possible. As needed, refer to the Inbound and outbound calls (Nova Case) workflow > Transfer call tab`
+- R2 article navigation: `>On Trip Support`
+- R2 article navigation: `>Suggestions will show after typing in the search input. Use the up and down arrows to review. Use enter to select. If the selection is a phrase, that phrase will be submitted to search. If the suggestion is a link, the browser will navigate to that page.`
+- R2 article navigation: `>Check-in and listing access issues`
+- R2 article navigation: `>Guest standard house rule violations`
+- R2 article navigation: `>Reporting a listing, message, or profile`
+- R2 article navigation: `>Guest violation of listing access rules`
+- R2 article navigation: `>Guest is late for check-in`
+
+General article text (not part of the rule set):
+- This page provides a list of common contact reasons that are transferred back to Resolutions 1 (also known as R1, Res1, or Resolutions Level 1), along with their transfer criteria and related workflows. Since Resolutions 1 is the primary support for cases and handles hundreds of contact reasons, this page doesn’t include every reason supported by this team.
+- - If the reservation includes travel insurance:
+- - Refer to the Guest travel insurance - USA workflow
+- - If the guest’s country of residence (COR) is Australia and the reservation includes stay protection:
+- - Refer to the Stay Protection in Australia workflow
+- This section lists the top contact reasons that are transferred back to Resolutions 1. Refer to it to help identify which contacts should be handled by Resolutions 1 from the start. Always review the relevant workflow to determine when and how to transfer.
+- The Resolutions 1 (also known as Res1, R1 or Resolutions Level 1) team is our Tier 1 customer support group. They handle the bulk of initial contacts, aiming to resolve routine issues and questions, and transfer complex or specialty cases as needed.
+- This article outlines the most common reasons for transferring contacts to Resolution 2, as well as frequent mis-transferred contact reasons. Since this team serves as the secondary support group for most cases, this page does not include every contact reason supported, as there are hundreds. You’ll also find transfer criteria and related workflow details.
+- This section lists the top contact reasons that are transferred to Resolutions 2 as well as transferred back to Resolutions 2. It doesn’t include every transfer reason. Refer to this list to help identify which contacts should be handled by Resolutions 2 from the start. Always refer to the relevant workflow to determine when and how to transfer.
+- The Resolutions Level 2 (also referred to as R2, Res2, and Resolutions Level 2) team is a specialized Tier 2 support group. They handle complex and escalated cases. Note that cases related to service and experience are supported by the Resolutions 2 Services and Experiences (R2SE) team.
+- If you're not trained on services and experiences and a user mentions any of the following terms, refer to the Transfers to Resolutions 2 Services and Experiences (R2SE) workflow:
+- - Experiences
+- - Services
+- - City hosts
+- - Trips
+- - Immersions
 
 
 ## Part E — Removed from the rules text: urgency labels, priority tiers, transfer details (verbatim)
