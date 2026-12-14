@@ -39,3 +39,10 @@ Sources: `/tmp/kc/u_*.txt` (de-duplicated extraction of the uploaded HTML); `Rul
 
 ## Baseline (added this turn)
 `Rules_V23/baseline/` holds the V22 output split by module, copied verbatim (whitespace-equal to `Rules_V22_Decision_Tree_Architecture.md`). This is the starting point for V23. KC content, V23 parsing changes and resolutions are added on top, not retyped. Not yet modified. Module 6 and Appendix A are already present in V22, so the earlier "missing Module 6" note is superseded.
+
+## Format change (this turn)
+The user asked for ONE file, organized by contact reason (definitions, general information, where to transfer). `Rules_V23/Rules_V23.md` is that file. It is built from the V22 baseline by script, and every non-empty V22 line is present in it (verified).
+- Part 2 (Safety #1–#24): each reason has "Where to transfer" (exact contact reason, status line, V22 destination, urgency) and "Definitions and general information" (V22 Module 4 fields, verbatim).
+- Part 1 (engine), Part 3 (shared Safety definitions), Parts 4–5 (Non-Safety/On-Trip, RR), Part 6 (appendices) are verbatim from V22. They still need reorganizing per contact reason.
+- KC articles are not merged yet. The 13 KC articles are the next step.
+- Old `baseline/` and the multi-file plan are superseded; `Master_Prompt_V23_Resolutions.md` stays separate, as the playbook.
