@@ -36,3 +36,6 @@ Sources: `/tmp/kc/u_*.txt` (de-duplicated extraction of the uploaded HTML); `Rul
 | 13 | Weapons and Dangerous Objects | 44,007 | No |
 
 "Processed" means the content has been read in full and its rules written into the module files. Nothing is processed yet beyond the partial Safety scan.
+
+## Baseline (added this turn)
+`Rules_V23/baseline/` holds the V22 output split by module, copied verbatim (whitespace-equal to `Rules_V22_Decision_Tree_Architecture.md`). This is the starting point for V23. KC content, V23 parsing changes and resolutions are added on top, not retyped. Not yet modified. Module 6 and Appendix A are already present in V22, so the earlier "missing Module 6" note is superseded.
