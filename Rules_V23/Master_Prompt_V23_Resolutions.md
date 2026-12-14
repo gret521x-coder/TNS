@@ -47,3 +47,97 @@ This file holds all resolutions of contradictions between sources. The rules tex
 
 ## Part C — Dispatch transfer mapping (playbook content, to be filled)
 Not yet extracted: "All other cases with a ghosting reason that meets Safety transfer criteria", "All other cases (including Premium Support, Services, or Experiences)" under Dispatch. The raw HTML holds these. Pending.
+
+
+## Part D — Moved from the rules text: transfer mechanics (verbatim)
+
+These lines described how to transfer a case (warm transfer, disengage, urgent or non-urgent handling steps, case notes, dispatch branch selection). They were removed from `Rules_V23.md` so that the rules text states only the rule. The text is kept here, unchanged, for dispatch use.
+
+### ESC-4 (ESC/warm wording)
+```
+ESC-4  NEVER write the word "ESC" and NEVER write the word "warm" on the line.
+       No tier number, no warm transfer, no second element, at any point, for any reason.
+```
+
+### ESC-5 (call disengage)
+```
+ESC-5  Suicide and self-harm (#23) ONLY: do not warm, only disengage.
+       Never warm transfer. Never keep the caller on the line. Never hand the call to anyone.
+       Disengage the call, then escalate in writing as "Escalate to Safety".
+       This rule belongs to #23 ONLY. Do NOT copy it to Privacy violation or any other reason.
+```
+
+### ESC-6 (privacy not disengage)
+```
+ESC-6  Privacy violation is NOT a disengage reason. It is "Escalate to Safety", written the same
+       as every other reason.
+```
+
+### ESC-7 (dispatch mapping branch)
+```
+ESC-7  Ignore the "Premium Support, Services, or Experiences cases" mapping branch (not us).
+       Ignore the "Non-safety teams to Safety transfer mapping" entirely (do not read or quote).
+       Use ONLY the DISPATCH TRANSFER MAPPING → "All other cases" branch.
+```
+
+### ESC-9 (case notes)
+```
+ESC-9  Always state in case notes: the contact reason, whether the reservation is active or
+       inactive, and what the reporter needs. Trust returns a case to the inbox if the contact
+       reason is not valid.
+```
+
+### ESC-1 call/case wording
+```
+       No tiers, no variants, no exceptions. Call and written case are identical.
+```
+
+### table #23 suffix
+```
+ + DISENGAGE on call (ESC-5) |
+```
+
+### destination #23 suffix
+```
+ + DISENGAGE on call (ESC-5)
+```
+
+### #23 CALL HANDLING (x2 copies)
+```
+- CALL HANDLING (the ONLY reason with a disengage rule): Do not warm, only disengage. Never warm transfer a Suicide or self-harm call. Do not keep the caller on the line and do not hand the call to anyone. Disengage the call, then escalate in writing as "Escalate to Safety". This disengage rule belongs to Suicide and self-harm ONLY. Do NOT copy it to Privacy violation or to any other reason.
+```
+
+### PG-6 suicide call handling
+```
+PG-6  SUICIDE (#23): do not warm, only disengage (ESC-5). Do NOT interrogate the caller.
+      Current physical location/reservation status ONLY if needed for emergency dispatch.
+```
+
+### PG-10 case notes
+```
+PG-10 CASE NOTES (Safety): always state the contact reason, active or inactive reservation,
+      and what the reporter needs (ESC-9).
+```
+
+### #16 ESC-6 reference
+```
+ NOT a disengage reason (ESC-6).
+```
+
+### PG-6 reference
+```
+; do NOT interrogate the caller (PG-6).
+```
+
+### trafficking reminder
+```
+TRANSFER DESTINATION REMINDER: Trafficking or exploitation is URGENT always and goes to Safety on the non-phone path.
+```
+
+### Edited lines: original V22 text (for traceability)
+Three rule lines were shortened in `Rules_V23.md` by removing transfer-mechanics wording. The original V22 text is:
+```
+| 23 | Suicide or self-harm | Escalate to Safety (S2: "Suicide and self-harm") + DISENGAGE on call (ESC-5) | ALWAYS URGENT |
+- Contact reason: Physical privacy intrusions (S2 name: "Physical privacy intrusions (Privacy violation)"). Destination: Escalate to Safety. NOT a disengage reason (ESC-6).
+- Unconfirmed Fact to Check: current physical location/reservation status ONLY if needed for emergency dispatch; do NOT interrogate the caller (PG-6).
+```

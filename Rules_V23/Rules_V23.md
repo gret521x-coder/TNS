@@ -1,5 +1,40 @@
 # Rules V23 — Single File (organized by Contact Reason)
 
+## Jump index (glossary): why the user is contacting Airbnb
+
+Read the user's reason first, then jump to its section. Each entry links to the reason's Definitions and Where to transfer blocks.
+
+| Why the user is contacting Airbnb (Contact Reason) | Jump |
+|---|---|
+| Community disturbance - Neighbor complaint | [#1](#S01) |
+| Community disturbance - Reporting a party or event | [#2](#S02) |
+| Dangerous animal | [#3](#S03) |
+| Death of a user | [#4](#S04) |
+| Drugs | [#5](#S05) |
+| Guest violation of listing access rules (Guest refuses to check out) | [#6](#S06) |
+| Harassment and threats (Abusive behavior) | [#7](#S07) |
+| Harassment and threats (Violent threats & stalking) | [#8](#S08) |
+| Hidden camera in a listing | [#9](#S09) |
+| Hosting safety for services and experiences | [#10](#S10) |
+| Intimate partner violence | [#11](#S11) |
+| Listing safety - Gas leaks | [#12](#S12) |
+| Listing safety - Hazards with incident or injury | [#13](#S13) |
+| Missing person | [#14](#S14) |
+| Neglect and endangerment | [#15](#S15) |
+| Physical privacy intrusions | [#16](#S16) |
+| Physical violence | [#17](#S17) |
+| Restricted & prohibited listings or services | [#18](#S18) |
+| Weapon(s) reported | [#19](#S19) |
+| Security camera or recording device in listing | [#20](#S20) |
+| Sex work | [#21](#S21) |
+| Sexual assault and misconduct | [#22](#S22) |
+| Suicide or self-harm | [#23](#S23) |
+| Trafficking or exploitation | [#24](#S24) |
+
+Non-Safety, On Trip, and Regulatory Response reasons are in Part 4 and Part 5 below (per-reason anchors are pending the reorganization).
+
+---
+
 ## V22 header (verbatim)
 
 # Rules V22: Decision-Tree & Lookup Architecture (Gemini-Optimized)
@@ -74,7 +109,7 @@ Shared canonical blocks are referenced, not repeated: Section A (community sever
 | 20 | Security camera or recording device in listing | Escalate to Safety (S2: "...NOT in a private space" / "...in a private space such as a bedroom or bathroom") | Active → URGENT; inactive → NON-URGENT |
 | 21 | Sex work | Escalate to Safety | ALWAYS URGENT |
 | 22 | Sexual assault and misconduct | Escalate to Safety (contact reason: "Sexual misconduct") | ALWAYS URGENT |
-| 23 | Suicide or self-harm | Escalate to Safety (S2: "Suicide and self-harm") + DISENGAGE on call (ESC-5) | ALWAYS URGENT |
+| 23 | Suicide or self-harm | Escalate to Safety (S2: "Suicide and self-harm") | ALWAYS URGENT |
 | 24 | Trafficking or exploitation | Escalate to Safety | ALWAYS URGENT |
 
 The S2 destination table is the authority for destination lines. Rows 7, 8, 11, 13, 16, 17, 18, 19, 20, and 22 carry the S2 aliases shown. The Part 1 name is the canonical reason name (Conflict C-16).
@@ -91,6 +126,7 @@ The S2 destination table is the authority for destination lines. Rows 7, 8, 11, 
 Index: #1 Community disturbance - Neighbor complaint; #2 Community disturbance - Reporting a party or event; #3 Dangerous animal; #4 Death of a user; #5 Drugs; #6 Guest violation of listing access rules (Guest refuses to check out); #7 Harassment and threats (Abusive behavior); #8 Harassment and threats (Violent threats & stalking); #9 Hidden camera in a listing; #10 Hosting safety for services and experiences; #11 Intimate partner violence; #12 Listing safety - Gas leaks; #13 Listing safety - Hazards with incident or injury; #14 Missing person; #15 Neglect and endangerment; #16 Physical privacy intrusions; #17 Physical violence; #18 Restricted & prohibited listings or services; #19 Weapon(s) reported; #20 Security camera or recording device in listing; #21 Sex work; #22 Sexual assault and misconduct; #23 Suicide or self-harm; #24 Trafficking or exploitation.
 
 
+<a id="S01"></a>
 ## #1 Community disturbance - Neighbor complaint
 
 ### Where to transfer
@@ -115,6 +151,7 @@ Index: #1 Community disturbance - Neighbor complaint; #2 Community disturbance -
 - Unconfirmed Fact to Check: whether the report is a party or event rather than an individual nuisance (this only decides #1 vs #2, never Safety vs Non-Safety).
 
 
+<a id="S02"></a>
 ## #2 Community disturbance - Reporting a party or event
 
 ### Where to transfer
@@ -191,6 +228,7 @@ NON-VIOLATING EXAMPLES (Disturbance Factors):
 - Unconfirmed Fact to Check: approximate number of attendees; whether the event is ongoing; whether any physical violence, weapons, or severe property damage has occurred. For a host saying a party is about to happen, the test is SUBSTANTIVE EVIDENCE that it will happen soon, on an active reservation or on the day of check-in.
 
 
+<a id="S03"></a>
 ## #3 Dangerous animal
 
 ### Where to transfer
@@ -225,6 +263,7 @@ Injury severity: use the #4 block (§D) for Severe / Moderate injury classificat
 - Unconfirmed Fact to Check: whether the animal made physical contact or caused an injury; whether the animal is domesticated/controlled or wild, and properly disclosed/secured.
 
 
+<a id="S04"></a>
 ## #4 Death of a user
 
 ### Where to transfer
@@ -256,6 +295,7 @@ MODERATE / NON-SEVERE INJURY: injury generally requiring treatment NOT involving
 - Unconfirmed Fact to Check: whether emergency services/law enforcement are on scene; whether the reservation is currently active.
 
 
+<a id="S05"></a>
 ## #5 Drugs
 
 ### Where to transfer
@@ -287,6 +327,7 @@ PROHIBITED ACTS:
 - Unconfirmed Fact to Check: whether identifiable drugs or paraphernalia are physically present or observed (not odor alone); whether the area is a shared common space.
 
 
+<a id="S06"></a>
 ## #6 Guest violation of listing access rules (Guest refuses to check out)
 
 ### Where to transfer
@@ -306,6 +347,7 @@ PROHIBITED ACTS:
 - Unconfirmed Fact to Check: exact number of hours past checkout; whether the guest has explicitly refused to leave.
 
 
+<a id="S07"></a>
 ## #7 Harassment and threats (Abusive behavior)
 
 ### Where to transfer
@@ -337,6 +379,7 @@ INSULTS AND DEMEANING CONDUCT: demeaning/belittling comments mocking intelligenc
 - Unconfirmed Fact to Check: exact words or conduct used (open-ended); whether PII was shared or no-contact boundaries were crossed; whether any physical or property threat was implied.
 
 
+<a id="S08"></a>
 ## #8 Harassment and threats (Violent threats & stalking)
 
 ### Where to transfer
@@ -374,6 +417,7 @@ STALKING: subjecting someone to Harassing Behavior to the point of reasonable fe
 - Unconfirmed Fact to Check: ask the caller to describe in their own words the exact words or actions used, and whether the threat was face-to-face or accompanied by intent to travel.
 
 
+<a id="S09"></a>
 ## #9 Hidden camera in a listing
 
 ### Where to transfer
@@ -393,6 +437,7 @@ STALKING: subjecting someone to Harassing Behavior to the point of reasonable fe
 - Unconfirmed Fact to Check: whether the device is physically hidden/disguised inside another object versus visibly mounted; its exact location.
 
 
+<a id="S10"></a>
 ## #10 Hosting safety for services and experiences
 
 ### Where to transfer
@@ -412,6 +457,7 @@ STALKING: subjecting someone to Harassing Behavior to the point of reasonable fe
 - Note: #10 is NOT in the §2 tier list. Apply W4 tie rules (Conflict C-08).
 
 
+<a id="S11"></a>
 ## #11 Intimate partner violence
 
 ### Where to transfer
@@ -444,6 +490,7 @@ THREATS OF PHYSICAL VIOLENCE (IPV): threatening to hurt/kill an Intimate Partner
 - Unconfirmed Fact to Check: none on frontline triage. Apply strict trauma-informed restraint and do NOT ask investigative questions (PG-3).
 
 
+<a id="S12"></a>
 ## #12 Listing safety - Gas leaks
 
 ### Where to transfer
@@ -462,6 +509,7 @@ THREATS OF PHYSICAL VIOLENCE (IPV): threatening to hurt/kill an Intimate Partner
 - Unconfirmed Fact to Check: whether there is an active smell of gas or a CO alarm sounding.
 
 
+<a id="S13"></a>
 ## #13 Listing safety - Hazards with incident or injury
 
 ### Where to transfer
@@ -545,6 +593,7 @@ Q2 Severe rule applies to all eight categories: a risk that could reasonably res
 - Unconfirmed Fact to Check: whether anyone suffered an actual physical injury, exposure, or break-in; whether the reservation is currently active.
 
 
+<a id="S14"></a>
 ## #14 Missing person
 
 ### Where to transfer
@@ -564,6 +613,7 @@ Q2 Severe rule applies to all eight categories: a risk that could reasonably res
 - Unconfirmed Fact to Check: how long the person has been unreachable; when and where they were last seen; whether law enforcement has been contacted.
 
 
+<a id="S15"></a>
 ## #15 Neglect and endangerment
 
 ### Where to transfer
@@ -604,6 +654,7 @@ MODERATE — MODERATE NEGLECT (Final Warning):
 - Unconfirmed Fact to Check: age/vulnerability of the individual or animal; duration and conditions of exposure; whether the reservation is currently active.
 
 
+<a id="S16"></a>
 ## #16 Physical privacy intrusions
 
 ### Where to transfer
@@ -615,7 +666,7 @@ MODERATE — MODERATE NEGLECT (Final Warning):
 
 ### Definitions and general information
 
-- Contact reason: Physical privacy intrusions (S2 name: "Physical privacy intrusions (Privacy violation)"). Destination: Escalate to Safety. NOT a disengage reason (ESC-6).
+- Contact reason: Physical privacy intrusions (S2 name: "Physical privacy intrusions (Privacy violation)"). Destination: Escalate to Safety.
 - Captures: unpermitted entry into any Non-Shared Space (occupied or unoccupied bedroom, bathroom, entire-home stay) or unauthorized access to Personal Items by an affiliated or known party (host, co-host, cleaner, property manager, neighbor, or mistaken overlapping guest), as well as peeping/spying into private spaces or two-way mirrors.
 - Excludes: forced/attempted unauthorized entry from outside by an unassociated stranger (Break-in under #13); presence in shared common spaces; post-checkout entry after reservation end; legitimate emergency intervention; prior documented consent; or host arrival within 1 hour of check-in for innocent greeting/prep.
 - Severity tiers (§J, canonical; definitions in Module 2.4 Q3):
@@ -638,6 +689,7 @@ NO VIOLATION EXCLUSIONS: shared common spaces; Host entering entire-place listin
 - Unconfirmed Fact to Check: whether the space was a private non-shared area or shared common space; who entered; whether prior consent or an emergency existed.
 
 
+<a id="S17"></a>
 ## #17 Physical violence
 
 ### Where to transfer
@@ -666,6 +718,7 @@ NO VIOLATION EXCLUSIONS: reasonable self-defense against imminent harm; incident
 - Unconfirmed Fact to Check: whether anyone sustained a physical injury; whether the reservation is active; open-ended description request if a broad label was used (PG-7).
 
 
+<a id="S18"></a>
 ## #18 Restricted & prohibited listings or services
 
 ### Where to transfer
@@ -686,6 +739,7 @@ NO VIOLATION EXCLUSIONS: reasonable self-defense against imminent harm; incident
 - Unconfirmed Fact to Check: specific prohibited activity or item offered at the listing/service.
 
 
+<a id="S19"></a>
 ## #19 Weapon(s) reported
 
 ### Where to transfer
@@ -719,6 +773,7 @@ PERMITTED vs VIOLATING:
 - Unconfirmed Fact to Check: type of weapon/object; whether it was disclosed before booking; how/where it is stored; whether the listing accommodates only one booking at a time.
 
 
+<a id="S20"></a>
 ## #20 Security camera or recording device in listing
 
 ### Where to transfer
@@ -747,6 +802,7 @@ PROHIBITED DEVICES (Safety): hidden or indoor security cameras/recording devices
 - Unconfirmed Fact to Check: exact placement (indoor vs outdoor, private vs common area); whether it was disclosed prior to booking; whether it can record or transmit audio or video.
 
 
+<a id="S21"></a>
 ## #21 Sex work
 
 ### Where to transfer
@@ -781,6 +837,7 @@ NON-VIOLATION: sex worker using Airbnb solely for normal travel/accommodation an
 - Unconfirmed Fact to Check: whether sexual services or commercial pornography are actively occurring or solicited at the listing; whether any minor (<18) or coercion/trafficking indicators are present.
 
 
+<a id="S22"></a>
 ## #22 Sexual assault and misconduct
 
 ### Where to transfer
@@ -807,25 +864,26 @@ SURVIVOR-CENTRIC AND ACCUSED NO-CONTACT RULES:
 - Unconfirmed Fact to Check: none on frontline triage. Apply strict trauma-informed restraint and NEVER question, challenge, or interrogate a Survivor (PG-3, PG-4).
 
 
+<a id="S23"></a>
 ## #23 Suicide or self-harm
 
 ### Where to transfer
 
 - Exact contact reason: Suicide or self-harm
 - Status line: Escalate to Safety, followed by the exact Contact Reason name above
-- Destination line (V22): Escalate to Safety (S2: "Suicide and self-harm") + DISENGAGE on call (ESC-5)
+- Destination line (V22): Escalate to Safety (S2: "Suicide and self-harm")
 - Urgency: ALWAYS URGENT
 
 ### Definitions and general information
 
 - Contact reason: Suicide and self-harm (S2 name). Destination: Escalate to Safety. Urgency: ALWAYS URGENT.
-- CALL HANDLING (the ONLY reason with a disengage rule): Do not warm, only disengage. Never warm transfer a Suicide or self-harm call. Do not keep the caller on the line and do not hand the call to anyone. Disengage the call, then escalate in writing as "Escalate to Safety". This disengage rule belongs to Suicide and self-harm ONLY. Do NOT copy it to Privacy violation or to any other reason.
 - Captures: any explicit or implied threat, expression of intent, or active attempt of suicide or self-harm by a guest, host, or co-traveler in connection with an Airbnb reservation or support interaction.
 - Excludes: hyperbolic idioms ("my parents are going to kill me") or wishing ill-will on someone else (#7/#8).
 - Severity tiers: none stated.
-- Unconfirmed Fact to Check: current physical location/reservation status ONLY if needed for emergency dispatch; do NOT interrogate the caller (PG-6).
+- Unconfirmed Fact to Check: current physical location/reservation status ONLY if needed for emergency dispatch.
 
 
+<a id="S24"></a>
 ## #24 Trafficking or exploitation
 
 ### Where to transfer
@@ -1094,27 +1152,14 @@ Same-thread upgrade example (§3 #13): insults (#7) followed by "I will find you
 
 ```
 ESC-1  Every Safety contact reason escalates the SAME WAY, whatever its severity.
-       No tiers, no variants, no exceptions. Call and written case are identical.
+       No tiers, no variants, no exceptions.
 ESC-2  Status line text (exact): "Escalate to Safety"
 ESC-3  Exception line (exact): "Escalate to Safety, non-urgent"
        Used for: Guest refuses to check out (Safety #6 variant; always non-urgent).
        See Conflict C-03 on this row.
-ESC-4  NEVER write the word "ESC" and NEVER write the word "warm" on the line.
-       No tier number, no warm transfer, no second element, at any point, for any reason.
-ESC-5  Suicide and self-harm (#23) ONLY: do not warm, only disengage.
-       Never warm transfer. Never keep the caller on the line. Never hand the call to anyone.
-       Disengage the call, then escalate in writing as "Escalate to Safety".
-       This rule belongs to #23 ONLY. Do NOT copy it to Privacy violation or any other reason.
-ESC-6  Privacy violation is NOT a disengage reason. It is "Escalate to Safety", written the same
-       as every other reason.
-ESC-7  Ignore the "Premium Support, Services, or Experiences cases" mapping branch (not us).
-       Ignore the "Non-safety teams to Safety transfer mapping" entirely (do not read or quote).
-       Use ONLY the DISPATCH TRANSFER MAPPING → "All other cases" branch.
+ESC-4  No tier number, and no second element, on the status line.
 ESC-8  A ghosting appeal that does NOT meet Safety transfer criteria is NOT an escalation.
        It goes to Safety Appeals per the Appeal account suspension workflow.
-ESC-9  Always state in case notes: the contact reason, whether the reservation is active or
-       inactive, and what the reporter needs. Trust returns a case to the inbox if the contact
-       reason is not valid.
 ```
 
 Safety Destination Table (S2, verbatim rows; every Safety reason, in every case, urgent or not):
@@ -1787,7 +1832,7 @@ HOTSPOT GEOGRAPHIES (note in a report; NOT a rule by themselves):
     in the Philippines: Manila, Cebu, San Antonio, Tacloban, Angeles, San Fernando, Olongapo, Pangasinan, Baguio City, Lipa City,
     Boracay, Cagayan de Oro, Puerto Princesa, Panglao, and Anilao.
   Human smuggling hotspots: US Southwest border; UK Southeast border; Chiapas Mexico; European points of entry from North Africa or the Balkans.
-TRANSFER DESTINATION REMINDER: Trafficking or exploitation is URGENT always and goes to Safety on the non-phone path.
+Trafficking or exploitation is URGENT always.
   Do NOT close it as a duplicate.
 ```
 
@@ -1920,8 +1965,6 @@ PG-5  TRAFFICKING (Section P / Q6): record survivor identity in case notes IF th
       Never use reputation/tenure to discredit a report.
       CSAM: NEVER request as evidence, share, download, screenshot, or delete CSAM or active links.
 
-PG-6  SUICIDE (#23): do not warm, only disengage (ESC-5). Do NOT interrogate the caller.
-      Current physical location/reservation status ONLY if needed for emergency dispatch.
 
 PG-7  PHYSICAL VIOLENCE (#17): if a broad label such as "attempted to assault" was used, ask an open-ended
       question for the caller to describe in their own words what exact physical actions took place.
@@ -1933,8 +1976,6 @@ PG-8  PRIVACY BOUNDARY (Q3): if the accused asks who reported them, confirm Airb
 
 PG-9  HOST-RELAYED REPORTS: always mark UNCONFIRMED in the record, with the reason stated (SPLIT-REP).
 
-PG-10 CASE NOTES (Safety): always state the contact reason, active or inactive reservation,
-      and what the reporter needs (ESC-9).
 ```
 
 ---
@@ -2308,7 +2349,7 @@ MODERATE — MODERATE NEGLECT (Final Warning):
 - Unconfirmed Fact to Check: age/vulnerability of the individual or animal; duration and conditions of exposure; whether the reservation is currently active.
 
 ### #16 Physical privacy intrusions
-- Contact reason: Physical privacy intrusions (S2 name: "Physical privacy intrusions (Privacy violation)"). Destination: Escalate to Safety. NOT a disengage reason (ESC-6).
+- Contact reason: Physical privacy intrusions (S2 name: "Physical privacy intrusions (Privacy violation)"). Destination: Escalate to Safety.
 - Captures: unpermitted entry into any Non-Shared Space (occupied or unoccupied bedroom, bathroom, entire-home stay) or unauthorized access to Personal Items by an affiliated or known party (host, co-host, cleaner, property manager, neighbor, or mistaken overlapping guest), as well as peeping/spying into private spaces or two-way mirrors.
 - Excludes: forced/attempted unauthorized entry from outside by an unassociated stranger (Break-in under #13); presence in shared common spaces; post-checkout entry after reservation end; legitimate emergency intervention; prior documented consent; or host arrival within 1 hour of check-in for innocent greeting/prep.
 - Severity tiers (§J, canonical; definitions in Module 2.4 Q3):
@@ -2435,11 +2476,10 @@ SURVIVOR-CENTRIC AND ACCUSED NO-CONTACT RULES:
 
 ### #23 Suicide or self-harm
 - Contact reason: Suicide and self-harm (S2 name). Destination: Escalate to Safety. Urgency: ALWAYS URGENT.
-- CALL HANDLING (the ONLY reason with a disengage rule): Do not warm, only disengage. Never warm transfer a Suicide or self-harm call. Do not keep the caller on the line and do not hand the call to anyone. Disengage the call, then escalate in writing as "Escalate to Safety". This disengage rule belongs to Suicide and self-harm ONLY. Do NOT copy it to Privacy violation or to any other reason.
 - Captures: any explicit or implied threat, expression of intent, or active attempt of suicide or self-harm by a guest, host, or co-traveler in connection with an Airbnb reservation or support interaction.
 - Excludes: hyperbolic idioms ("my parents are going to kill me") or wishing ill-will on someone else (#7/#8).
 - Severity tiers: none stated.
-- Unconfirmed Fact to Check: current physical location/reservation status ONLY if needed for emergency dispatch; do NOT interrogate the caller (PG-6).
+- Unconfirmed Fact to Check: current physical location/reservation status ONLY if needed for emergency dispatch.
 
 ### #24 Trafficking or exploitation
 - Contact reason: Trafficking or exploitation. Destination: Escalate to Safety. Urgency: ALWAYS URGENT. Do not close as a duplicate.

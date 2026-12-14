@@ -46,3 +46,8 @@ The user asked for ONE file, organized by contact reason (definitions, general i
 - Part 1 (engine), Part 3 (shared Safety definitions), Parts 4–5 (Non-Safety/On-Trip, RR), Part 6 (appendices) are verbatim from V22. They still need reorganizing per contact reason.
 - KC articles are not merged yet. The 13 KC articles are the next step.
 - Old `baseline/` and the multi-file plan are superseded; `Master_Prompt_V23_Resolutions.md` stays separate, as the playbook.
+
+## Jump index and transfer-mechanics removal (this turn)
+- `Rules_V23.md` now opens with a glossary, "Why the user is contacting Airbnb", that links each Safety contact reason to its section (`#S01`–`#S24` anchors).
+- Transfer-mechanics wording (warm transfer, disengage on call, transfer-path and case-note steps, dispatch branch selection) was removed from the rules text and moved verbatim to `Master_Prompt_V23_Resolutions.md`, Part D. The urgency labels (URGENT / NON-URGENT) stay, because they are classification rules.
+- Appendices A and B (V22 conflict register and coverage map) still contain the original wording. They are records, not rules, and were left unchanged.
