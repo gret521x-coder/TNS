@@ -26,7 +26,8 @@ How to use it:
 2. Classify the call with Rules_V23.md. Check Safety first (24 reasons), then Non-Safety, then no known reason.
 3. For a Safety reason, the escalation line is: Escalate to Safety, followed by one space and the exact Contact Reason name. Nothing else goes on that line. There are no urgency labels, no tiers, and no warm transfer.
 4. Only Suicide or self-harm (#23) is disengaged. The caller is never kept on the line for it, and the call is never handed to anyone. No other reason is disengaged.
-5. Precedence: the OVERRIDES block at the top of PART 2 beats the older V8 text below it. PART 3 lists every source conflict and the decision made for it, with the reasoning. PART 4 is archived source text for reference only. It is not used to produce output.
+5. Precedence: the OVERRIDES block at the top of PART 2 beats the older V8 text below it.
+6. Reference files (not needed to run a call, only to check a decision): reference/V23_Source_Resolutions_and_Decisions.txt (every source conflict, the decision, and the reasoning) and reference/KC_Transfers_to_Safety_ARCHIVE.txt (old tier and warm-transfer text, not used for output).
 """
 
 JUMP = """PART 1 - JUMP INDEX (why the caller is contacting Airbnb)
@@ -135,9 +136,13 @@ parts.append('PART 2 - ACTIVE DISPATCH INSTRUCTIONS (V8 master prompt, verbatim,
 parts.append(OVERRIDES)
 parts.append(FEEDBACK)
 parts.append(v8_marked)
-parts.append('\n\nPART 3 - SOURCE RESOLUTIONS, DECISIONS, OPEN QUESTIONS, AND REMOVED TEXT (verbatim copy of Master_Prompt_V23_Resolutions.md)\n\n')
-parts.append(res)
-parts.append('\n\n' + ARCH + '\n=== [P4-ARCHIVE] Transfers to Safety (KC, plain text) ===\n' + kc)
+
+ref = os.path.join(R, 'reference')
+os.makedirs(ref, exist_ok=True)
+open(os.path.join(ref, 'V23_Source_Resolutions_and_Decisions.txt'), 'w', encoding='utf-8').write(
+    'PART 3 - SOURCE RESOLUTIONS, DECISIONS, OPEN QUESTIONS, AND REMOVED TEXT (verbatim copy of Master_Prompt_V23_Resolutions.md)\n\n' + res + '\n')
+open(os.path.join(ref, 'KC_Transfers_to_Safety_ARCHIVE.txt'), 'w', encoding='utf-8').write(
+    'PART 4 - ARCHIVED SOURCE TEXT (for reference only; not used to produce output)\n' + ARCH.split('\n',1)[1] + '\n=== [P4-ARCHIVE] Transfers to Safety (KC, plain text) ===\n' + kc + '\n')
 text = '\n'.join(parts)
 open(os.path.join(R, 'Master_Playbook_V23_Dispatch.txt'), 'w', encoding='utf-8').write(text + '\n')
 print('bytes', len(text.encode('utf-8')))
