@@ -156,9 +156,9 @@ for n, name, _ in clean_blocks:
     out.append(f'| {dest_index[n][0]} | [#{n}](#S{n:02d}) |')
 import json
 gl = json.load(open(os.path.join(R, 'tools', 'part7_glossary.json'), encoding='utf-8'))
-for name, anc, pref, dest in gl:
+for name, anc, pref, dest in []:
     out.append(f'| {name} | [{dest}](#{anc}) |')
-out.append('\nSafety reasons are in Part 2. Resolutions 1 and Resolutions 2 reasons are in Part 7. On Trip, Trust, Claims, and Regulatory Response are in Parts 4 and 5.\n\n---\n')
+out.append('\nSafety reasons are in Part 2. On Trip, Trust, Claims, and Regulatory Response are in Parts 4 and 5.\n\n---\n')
 out.append('## Part 1 — Engine: Execution Pipeline, Splitter Tests\n')
 out.append(m1.rstrip() + '\n\n' + m2.rstrip() + '\n')
 out.append('## Part 2 — Safety Contact Reasons (1 to 24)\n')
@@ -183,11 +183,21 @@ out.append('## Part 4 — Non-Safety and On Trip\n')
 out.append(m5.rstrip() + '\n')
 out.append('## Part 5 — Regulatory Response\n')
 out.append(m6.rstrip() + '\n')
-out.append(open(os.path.join(R, 'tools', 'part7.md'), encoding='utf-8').read().rstrip() + '\n')
-out.append('## Part 7 — Appendices (V22 records, unchanged)\n')
+out.append('## Part 6 — Appendices (V22 records, unchanged)\n')
 out.append(app.rstrip() + '\n')
 final = apply_fixes('\n'.join(out))
 final = re.sub(r'Module 3(\.\d+)?', 'Playbook Part E', final)
+WARM = [
+ ('ESC-4  NEVER write the word "ESC" and NEVER write the word "warm" on the line.', 'ESC-4  Write nothing on the status line except the status text.'),
+ ('No tier number, no warm transfer, no second element, at any point, for any reason.', 'No tier number, no second element, at any point, for any reason.'),
+ ('ESC-5  Suicide and self-harm (#23) ONLY: do not warm, only disengage.', 'ESC-5  Suicide and self-harm (#23) ONLY: disengage the call.'),
+ ('Never warm transfer. Never keep the caller on the line.', 'Never keep the caller on the line.'),
+ ('Do not warm, only disengage. Never warm transfer a Suicide or self-harm call.', 'Disengage the call. Never keep the caller on the line for a Suicide or self-harm call.'),
+ ('PG-6  SUICIDE (#23): do not warm, only disengage (ESC-5).', 'PG-6  SUICIDE (#23): disengage the call (ESC-5).'),
+]
+for old,new in WARM:
+    if old in final: final=final.replace(old,new); removed.append(('Wording change (warm transfer removed)', old))
+
 final = final.replace('Note: #10 is NOT in the §2 tier list.', 'Note: #10 is NOT in the priority list (Playbook Part E).')
 # remove the Claims urgent-criteria block (kept in playbook)
 final = drop_block(final, r'^URGENT TRANSFER CRITERIA', r'^\s*$', 'Claims urgent transfer criteria (14,000 USD and other thresholds)')
@@ -195,6 +205,7 @@ final = final.replace('Never soften the urgency label, and never add a tier to i
 removed.append(('Module 1.8 / Safety destination note', 'Never soften the urgency label, and never add a tier to it.'))
 open(os.path.join(R, 'Rules_V23.md'), 'w', encoding='utf-8').write(final)
 
+removed.append(('Part 6 Resolutions 1 and 2 section (removed from rules at user direction; source HTML remains in the upload folder)', 'Transfers to Resolutions 1 and Transfers to Resolutions 2'))
 # ---------- record removals in the playbook (Part E) ----------
 mp = os.path.join(R, 'Master_Prompt_V23_Resolutions.md')
 mpt = open(mp, encoding='utf-8').read()
