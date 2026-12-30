@@ -126,23 +126,6 @@ textarea{resize:vertical;overflow-y:auto;padding:0 4px}
 <div class="card" id="formCard"></div>
 <div class="right-col">
 <div class="card">
-<div class="tabs">
-<button type="button" id="tabBtnNotes" class="tab-btn active">Notes</button>
-</div>
-<div id="panelCaseNotes">
-<span id="notesStatus" class="st"></span>
-</div>
-</div>
-<div class="card">
-<div class="sec-head"><h2>Notes</h2></div>
-<textarea id="sideNotesOutput" class="side-notes-area" placeholder="Macro-linked case notes appear here..."></textarea>
-<div class="action-bar">
-<button type="button" id="btnCopySideNotes" class="btn">Copy Notes</button>
-<button type="button" id="btnClearSideNotes" class="btn">Clear</button>
-</div>
-<div id="sideNotesStatus" class="st"></div>
-</div>
-<div class="card">
 <div class="sec-head"><h2>Notepad</h2></div>
 <textarea id="notepadArea" class="side-notes-area" placeholder="Quick scratchpad for names, numbers, or reservation codes..."></textarea>
 <div class="action-bar">
@@ -172,6 +155,7 @@ textarea{resize:vertical;overflow-y:auto;padding:0 4px}
 var el=function(id){return document.getElementById(id)};
 var KC='https://knowledgecenter.airbnb.tools/article/';
 var DISCONNECT_NOTES='Who disconnected the call?: User/Agent/System\nDescription of disconnect:\nDid we provide the Disconnect spiel: n/a\nDid we do OBC: Y\nDid we do OBC Spiel: Y\nWith TL/TC approval: reported in SP disconnected report channel';
+var PENDING_NOTES='*TNS - Safety Dispatch*\n\n+User concern not specified\n+Sent more info macro to determine the main concern of the user\n-pending case for 24 hours while waiting for user response';
 
 /* Gate listeners first, so startup access never depends on later initialization */
 window.TNSOpenInline=openWorkspaceInline;
@@ -243,7 +227,9 @@ quickStack.innerHTML='<button type="button" id="btnNSL" class="btn">NSL</button>
  '<button type="button" id="btnCopyNotes" class="btn">Copy Case Notes</button>'+
  '<button type="button" id="btnMacroCopy" class="btn">Macro</button>'+
  '<button type="button" id="btnResetAll" class="btn">Reset</button>'+
- '<button type="button" id="btnCopyDisconnect" class="btn">Copy Disconnection Notes</button>';
+ '<button type="button" id="btnCopyDisconnect" class="btn">Copy Disconnection Notes</button>'+
+ '<button type="button" id="btnCopyPending" class="btn">Copy Pending Notes</button>'+
+ '<span id="notesStatus" class="st"></span>';
 form.appendChild(quickStack);
 
 /* ---------- Spiels ---------- */
@@ -399,7 +385,6 @@ function updateMacro(){
  var sel=currentMacroKey,rep=el('repName').value.trim(),repBlank=rep?rep:'_______',out='';
  if(sel==='more_info'){
   out='Hi '+CUST+',\n\nMy name is '+repBlank+', and I am a member of Airbnb\u2019s Urgent Support team. I\u2019m contacting you because you recently reported feeling unsafe during reservation, and I\u2019d like to hear more about what happened. \n\nSo that we can connect you to the right team. \n\nThanks,';
-  el('sideNotesOutput').value='*TNS - Safety Dispatch*\n\n+User concern not specified\n+Sent more info macro to determine the main concern of the user\n-pending case for 24 hours while waiting for user response';
  }else if(sel==='transfer_safety'){
   out='Hi '+CUST+',\n\nI am taking this seriously. I\'m connecting you to a specialist team right now to help make sure you receive prompt assistance. They\'ll contact you by email. Please watch your inbox, including your spam folder.\n\n__IF_APPROPRIATE__\nIf this is an emergency or you feel that your personal safety is threatened in any way, please contact the local police or emergency services immediately.\n\nBest,'+(rep?'\n'+rep:'');
  }else if(sel==='transfer_resolutions'){
@@ -474,8 +459,6 @@ el('wfModal').addEventListener('click',function(e){if(e.target===el('wfModal'))e
 
 
 
-el('tabBtnNotes').addEventListener('click',function(){el('tabBtnNotes').classList.add('active');el('panelCaseNotes').classList.remove('hidden')});
-
 el('btnCopyNotes').addEventListener('click',function(){copyText(buildCaseNotes(),'notesStatus','Case Notes')});
 el('btnNSL').addEventListener('click',function(){
  state.transfer='Safety Tier';state.safetyTierNum='Safety Tier 1';state.safetyEsc='Non-ESC';state.wtSafety='No';state.urgency='Urgent';
@@ -498,8 +481,7 @@ el('btnMacroCopy').addEventListener('click',function(){
  if(!m){updateMacro();m=currentMacro}
  copyText(m,'notesStatus','Macro');
 });
-el('btnCopySideNotes').addEventListener('click',function(){copyText(el('sideNotesOutput').value,'sideNotesStatus','Notes')});
-el('btnClearSideNotes').addEventListener('click',function(){el('sideNotesOutput').value=''});
+el('btnCopyPending').addEventListener('click',function(){copyText(PENDING_NOTES,'notesStatus','Pending Notes')});
 el('btnCopyDisconnect').addEventListener('click',function(){copyText(DISCONNECT_NOTES,'notesStatus','Disconnection Notes')});
 el('btnCopyNotepad').addEventListener('click',function(){copyText(el('notepadArea').value,'notepadStatus','Notepad')});
 el('btnClearNotepad').addEventListener('click',function(){el('notepadArea').value=''});
