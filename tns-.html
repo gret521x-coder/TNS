@@ -105,6 +105,13 @@ textarea{resize:vertical;overflow-y:auto;padding:0 4px}
 <p class="gtxt">This workspace is restricted to Dispatch team members. You may close this browser tab.</p>
 </div></div>
 
+<div id="popupOpenedScreen" class="gate-wrap hidden"><div class="gate-card">
+<span class="badge">Resizable Window</span>
+<h1>Workspace opened in the resizable window</h1>
+<p class="gtxt">The TNS - Safety Dispatch workspace is open in the resizable window. You can close this tab, or open the workspace here instead.</p>
+<div class="gate-actions"><button type="button" id="btnOpenInlineAfterPopup" class="btn">Open Here</button></div>
+</div></div>
+
 <div id="appWorkspace" class="hidden">
 <div class="topbar">
 <div class="brand">TNS - Safety Dispatch <input type="text" id="repName" class="rep-input" placeholder="Your name..."></div>
@@ -170,6 +177,7 @@ var DISCONNECT_NOTES='Who disconnected the call?: User/Agent/System\nDescription
 window.TNSOpenInline=openWorkspaceInline;
 el('btnGateYes').addEventListener('click',launchResizablePopup);
 el('btnGateInline').addEventListener('click',openWorkspaceInline);
+el('btnOpenInlineAfterPopup').addEventListener('click',function(){el('popupOpenedScreen').classList.add('hidden');openWorkspaceInline()});
 el('btnGateNo').addEventListener('click',function(){el('disclaimerGate').classList.add('hidden');el('restrictedScreen').classList.remove('hidden');try{window.close()}catch(e){}});
 
 var state={caseType:'Call',auth:'Pre-Auth',recording:'Yes',interpreter:'No',urgency:'Non-urgent',transfer:'Resolutions 1',safetyTierNum:'Safety Tier 1',safetyEsc:'ESC',wtSafety:'Yes'};
@@ -411,13 +419,14 @@ function launchResizablePopup(){
  var win=null;
  try{win=window.open(window.location.href.split('?')[0]+'?popup=1','TNSSafetyDispatchPopup','width=440,height=740,resizable=yes,scrollbars=yes');if(win)win.focus()}catch(e){win=null}
  if(!win){el('gateMsg').textContent='Popup blocked by browser \u2014 opening workspace inline instead.';el('gateMsg').style.color='var(--er)';openWorkspaceInline();return}
- el('gateMsg').textContent='Resizable popup window opened! You can resize it as small as needed.';el('gateMsg').style.color='var(--ok)';
+ el('disclaimerGate').classList.add('hidden');
+ el('popupOpenedScreen').classList.remove('hidden');
  var tries=0,timer=setInterval(function(){
   tries++;
   try{
-   if(win.closed){clearInterval(timer);openWorkspaceInline();return}
+   if(win.closed){clearInterval(timer);return}
    if(win.TNSOpenInline){win.TNSOpenInline();clearInterval(timer);return}
-  }catch(e){clearInterval(timer);openWorkspaceInline();return}
+  }catch(e){clearInterval(timer);return}
   if(tries>30)clearInterval(timer);
  },100);
 }
