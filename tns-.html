@@ -44,6 +44,7 @@ select{appearance:none;-webkit-appearance:none;cursor:pointer}
 textarea{resize:vertical;overflow-y:auto;padding:0 4px}
 .output-area{min-height:270px}
 .side-notes-area{min-height:110px}
+.disc-template{white-space:pre-wrap;font:inherit;font-size:.85rem;line-height:var(--lh);margin:2px 0 0;padding:0}
 .tabs{display:flex;gap:18px;margin-bottom:6px}
 .tab-btn{background:none;border:none;padding:0 0 1px;font:inherit;font-weight:700;font-size:.95rem;color:var(--ink);cursor:pointer;text-decoration:underline dotted 1.5px;opacity:.72}
 .tab-btn:hover{opacity:1;text-decoration:underline solid}
@@ -134,6 +135,12 @@ textarea{resize:vertical;overflow-y:auto;padding:0 4px}
 <button type="button" id="btnClearSideNotes" class="btn">Clear</button>
 </div>
 <div id="sideNotesStatus" class="st"></div>
+<div class="sec-head"><h2>Disconnection Notes</h2></div>
+<pre class="disc-template" id="disconnectTemplate"></pre>
+<div class="action-bar">
+<button type="button" id="btnCopyDisconnect" class="btn">Copy Disconnection Notes</button>
+</div>
+<div id="disconnectStatus" class="st"></div>
 </div>
 <div class="card">
 <div class="sec-head"><h2>Notepad</h2></div>
@@ -164,6 +171,7 @@ textarea{resize:vertical;overflow-y:auto;padding:0 4px}
 'use strict';
 var el=function(id){return document.getElementById(id)};
 var KC='https://knowledgecenter.airbnb.tools/article/';
+var DISCONNECT_NOTES='Who disconnected the call?: User/Agent/System\nDescription of disconnect:\nDid we provide the Disconnect spiel: n/a\nDid we do OBC: Y\nDid we do OBC Spiel: Y\nWith TL/TC approval: reported in SP disconnected report channel';
 
 /* Gate listeners first, so startup access never depends on later initialization */
 window.TNSOpenInline=openWorkspaceInline;
@@ -171,7 +179,7 @@ el('btnGateYes').addEventListener('click',launchResizablePopup);
 el('btnGateInline').addEventListener('click',openWorkspaceInline);
 el('btnGateNo').addEventListener('click',function(){el('disclaimerGate').classList.add('hidden');el('restrictedScreen').classList.remove('hidden');try{window.close()}catch(e){}});
 
-var state={caseType:'Call',auth:'Pre-Auth',recording:'Yes',interpreter:'No',urgency:'Urgent',transfer:'Resolutions 1',safetyTierNum:'Safety Tier 1',safetyEsc:'ESC',wtSafety:'Yes'};
+var state={caseType:'Call',auth:'Pre-Auth',recording:'Yes',interpreter:'No',urgency:'Non-urgent',transfer:'Resolutions 1',safetyTierNum:'Safety Tier 1',safetyEsc:'ESC',wtSafety:'Yes'};
 
 /* ---------- Form groups: clickable words ---------- */
 var ALLURGENT='<p><strong>All cases (including Premium Support, Services, or Experiences cases)</strong></p><ul><li>Phone contacts: Warm transfer to Safety Tier 1 (urgent phone cases)</li><li>Non-phone contacts: Urgent transfer to Safety Tier 2 ESC</li></ul>';
@@ -439,7 +447,7 @@ wGroups.forEach(function(group){
    btn.classList.add('active');
    state[key]=btn.getAttribute('data-val');
    if(key==='interpreter')el('interpreterPanel').classList.toggle('hidden',state.interpreter!=='Yes');
-   if(key==='transfer'){el('safetyTierPanel').classList.toggle('hidden',state.transfer!=='Safety Tier');autoSuggestMacro()}
+   if(key==='transfer'){el('safetyTierPanel').classList.toggle('hidden',state.transfer!=='Safety Tier');state.urgency=(state.transfer==='Safety Tier')?'Urgent':'Non-urgent';syncGroups();autoSuggestMacro()}
    if(key==='caseType'){
     if(state.caseType==='Case'){
      state.auth='N/A';
@@ -467,14 +475,14 @@ el('tabBtnNotes').addEventListener('click',function(){el('tabBtnNotes').classLis
 
 el('btnCopyNotes').addEventListener('click',function(){copyText(buildCaseNotes(),'notesStatus','Case Notes')});
 el('btnNSL').addEventListener('click',function(){
- state.transfer='Safety Tier';state.safetyTierNum='Safety Tier 1';state.safetyEsc='Non-ESC';state.wtSafety='No';
+ state.transfer='Safety Tier';state.safetyTierNum='Safety Tier 1';state.safetyEsc='Non-ESC';state.wtSafety='No';state.urgency='Urgent';
  el('safetyTierPanel').classList.toggle('hidden',state.transfer!=='Safety Tier');
  syncGroups();
  autoSuggestMacro();
  copyText(buildCaseNotes(),'notesStatus','NSL Case Notes');
 });
 el('btnResetAll').addEventListener('click',function(){
- state.caseType='Call';state.auth='Pre-Auth';state.recording='Yes';state.interpreter='No';state.urgency='Urgent';state.transfer='Resolutions 1';state.safetyTierNum='Safety Tier 1';state.safetyEsc='ESC';state.wtSafety='Yes';
+ state.caseType='Call';state.auth='Pre-Auth';state.recording='Yes';state.interpreter='No';state.urgency='Non-urgent';state.transfer='Resolutions 1';state.safetyTierNum='Safety Tier 1';state.safetyEsc='ESC';state.wtSafety='Yes';
  el('langName').value='';el('interpId').value='';el('interpreterPanel').classList.add('hidden');el('safetyTierPanel').classList.add('hidden');
  syncGroups();
  autoSuggestMacro();
@@ -489,6 +497,8 @@ el('btnMacroCopy').addEventListener('click',function(){
 });
 el('btnCopySideNotes').addEventListener('click',function(){copyText(el('sideNotesOutput').value,'sideNotesStatus','Notes')});
 el('btnClearSideNotes').addEventListener('click',function(){el('sideNotesOutput').value=''});
+el('disconnectTemplate').textContent=DISCONNECT_NOTES;
+el('btnCopyDisconnect').addEventListener('click',function(){copyText(DISCONNECT_NOTES,'disconnectStatus','Disconnection Notes')});
 el('btnCopyNotepad').addEventListener('click',function(){copyText(el('notepadArea').value,'notepadStatus','Notepad')});
 el('btnClearNotepad').addEventListener('click',function(){el('notepadArea').value=''});
 
