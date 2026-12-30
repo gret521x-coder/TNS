@@ -202,11 +202,15 @@ var wfData=[
  {t:'Weapons and dangerous objects',u:KC+'393',b:'<p><strong>When to transfer to Safety:</strong></p><ul><li>Reports of the presence of any of the following in a listing: Firearms, Non-Lethal Self-Defense Devices, Dangerous Objects.</li></ul><p><strong>Do NOT transfer to Safety if:</strong></p><ul><li>Contact from users suspended with a Safety ghosting reason &rarr; Appeal account suspension.</li></ul><p><strong>Boundaries:</strong> Physical violence or attempted physical violence with a weapon towards a person or animal during a reservation, or unsure if weapon fired at someone / report that weapon was fired at someone &rarr; Physical violence. Threat involving a weapon with no physical contact or attempt to make contact &rarr; Violent threats.</p><p><strong>Dispatch transfer mapping (All cases, incl. Premium/Services/Experiences):</strong></p><ul><li>Active (urgent): Phone: Warm Safety T1 | Non-phone: Urgent Safety T2 ESC</li><li>Inactive: Non-urgent Safety T2</li></ul><p><strong>Non-safety teams to Safety:</strong> Active urgent: Phone warm Safety T1 | Non-phone Urgent Safety T1. Inactive: Non-urgent Safety T1.</p>'}
 ];
 
+var LANGS=['Afrikaans','Albanian','Amharic','Arabic','Armenian','Azerbaijani','Bengali','Bosnian','Bulgarian','Burmese','Cantonese','Catalan','Chinese','Croatian','Czech','Danish','Dutch','English','Estonian','Filipino','Finnish','French','Georgian','German','Greek','Gujarati','Haitian Creole','Hausa','Hebrew','Hindi','Hmong','Hungarian','Icelandic','Igbo','Indonesian','Italian','Japanese','Javanese','Kannada','Kazakh','Khmer','Korean','Kurdish','Lao','Latvian','Lithuanian','Macedonian','Malagasy','Malay','Malayalam','Mandarin','Marathi','Mongolian','Nepali','Norwegian','Pashto','Persian','Polish','Portuguese','Punjabi','Romanian','Russian','Serbian','Sindhi','Sinhala','Slovak','Slovenian','Somali','Spanish','Swahili','Swedish','Tamil','Telugu','Thai','Turkish','Ukrainian','Urdu','Uzbek','Vietnamese','Welsh','Yoruba','Zulu'];
+var LANG_CODES={en:'English',es:'Spanish',fr:'French',de:'German',it:'Italian',pt:'Portuguese',zh:'Chinese',cmn:'Mandarin',yue:'Cantonese',ja:'Japanese',ko:'Korean',ar:'Arabic',ru:'Russian',nl:'Dutch',hi:'Hindi',id:'Indonesian',fil:'Filipino',th:'Thai',vi:'Vietnamese',tr:'Turkish',pl:'Polish',sv:'Swedish',da:'Danish',no:'Norwegian',nb:'Norwegian',fi:'Finnish',cs:'Czech',el:'Greek',he:'Hebrew',fa:'Persian',ur:'Urdu',bn:'Bengali',ta:'Tamil',te:'Telugu',uk:'Ukrainian',ro:'Romanian',hu:'Hungarian',ca:'Catalan',hr:'Croatian',sk:'Slovak',sl:'Slovenian',lt:'Lithuanian',lv:'Latvian',et:'Estonian',bg:'Bulgarian',sr:'Serbian',sw:'Swahili',ha:'Hausa',yo:'Yoruba',ig:'Igbo',am:'Amharic',az:'Azerbaijani',ka:'Georgian',hy:'Armenian',kk:'Kazakh',uz:'Uzbek',ms:'Malay',km:'Khmer',lo:'Lao',ne:'Nepali',si:'Sinhala',my:'Burmese',ht:'Haitian Creole',ku:'Kurdish'};
+function resolveLanguage(v){var t=(v||'').trim();if(!t)return '';var low=t.toLowerCase();if(LANG_CODES[low])return LANG_CODES[low];for(var i=0;i<LANGS.length;i++){if(LANGS[i].toLowerCase()===low)return LANGS[i]}var hits=LANGS.filter(function(l){return l.toLowerCase().indexOf(low)===0});return hits.length===1?hits[0]:t}
+
 var groups=[
  {key:'caseType',label:'Inbound:',opts:[['Call','Call'],['Case','Case']]},
  {key:'auth',label:'Auth:',opts:[['Pre-Auth','Pre'],['Pin-Auth','Pin'],['Manual-Auth','Manual'],['User hasn\'t been Auth','N-Auth'],['Failed-Auth','Failed']]},
  {key:'recording',label:'Recording:',opts:[['Yes','Yes'],['No','No']]},
- {key:'interpreter',label:'Interpreter:',opts:[['No','No'],['Yes','Yes']],sub:'interpreterPanel',panel:function(){return '<div class="fg"><span class="fl">Language:</span><input type="text" id="langName" placeholder="e.g., Spanish"></div><div class="fg"><span class="fl">Interpreter ID:</span><input type="text" id="interpId" placeholder="Enter interpreter ID..."></div>'}},
+ {key:'interpreter',label:'Interpreter:',opts:[['No','No'],['Yes','Yes']],sub:'interpreterPanel',panel:function(){return '<div class="fg"><span class="fl">Language:</span><input type="text" id="langName" list="langList" autocomplete="off" placeholder="e.g., Spanish"><datalist id="langList">'+LANGS.map(function(l){return '<option value="'+l+'">'}).join('')+'</datalist></div><div class="fg"><span class="fl">Interpreter ID:</span><input type="text" id="interpId" placeholder="Enter interpreter ID..."></div>'}},
  {key:'urgency',label:'Urgency:',opts:[['Urgent','Urgent'],['Non-urgent','Non-urgent']]},
  {key:'transfer',label:'Transfer / Action Taken:',opts:[['Resolutions 1','Resolutions 1'],['Resolutions 2','Resolutions 2'],['Premium Support Team','Premium Support'],['Regulatory Response','Regulatory Response'],['Trust','Trust'],['Claims','Claims'],['Safety Appeals','Safety Appeals'],['Quality Appeals','Quality Appeals'],['Safety Tier','Safety Tier 1/2/3'],['Duplicate','Duplicate']],sub:'safetyTierPanel',panel:function(){return '<div class="fg"><span class="fl">Safety Tier:</span><span class="w-row" data-single="safetyTierNum">'+words([['Safety Tier 1','T1'],['Safety Tier 2','T2'],['Safety Tier 3','T3']],state.safetyTierNum)+'</span></div><div class="fg"><span class="fl">ESC:</span><span class="w-row" data-single="safetyEsc">'+words([['ESC','ESC'],['Non-ESC','Non-ESC']],state.safetyEsc)+'</span></div><div class="fg"><span class="fl">WT to Safety T1:</span><span class="w-row" data-single="wtSafety">'+words([['Yes','Yes'],['No','No']],state.wtSafety)+'</span></div>'}}
 ];
@@ -337,7 +341,7 @@ function buildCaseNotes(s){
  s=s||state;
  var interpLine='Language Interpreter: '+s.interpreter;
  if(s.interpreter==='Yes'){
- var lang=el('langName').value.trim(),iid=el('interpId').value.trim();
+ var lang=resolveLanguage(el('langName').value),iid=el('interpId').value.trim();
  if(lang)interpLine+=' ('+lang+')';
  if(iid)interpLine+=' - ID: '+iid;
  }
@@ -475,6 +479,8 @@ el('btnResetAll').addEventListener('click',function(){
  showStatus('notesStatus','Reset to defaults');
 });
 
+var langInput=el('langName');
+if(langInput){var tidyLang=function(){var r=resolveLanguage(langInput.value);if(r)langInput.value=r};langInput.addEventListener('change',tidyLang);langInput.addEventListener('blur',tidyLang)}
 el('repName').addEventListener('input',updateMacro);
 el('btnMacroCopy').addEventListener('click',function(){
  var m=currentMacro;
