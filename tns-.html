@@ -156,6 +156,7 @@ var el=function(id){return document.getElementById(id)};
 var KC='https://knowledgecenter.airbnb.tools/article/';
 var DISCONNECT_NOTES='Who disconnected the call?: User/Agent/System\nDescription of disconnect:\nDid we provide the Disconnect spiel: n/a\nDid we do OBC: Y\nDid we do OBC Spiel: Y\nWith TL/TC approval: reported in SP disconnected report channel';
 var PENDING_NOTES='*TNS - Safety Dispatch*\n\n+User concern not specified\n+Sent more info macro to determine the main concern of the user\n-pending case for 24 hours while waiting for user response';
+var NO_RESPONSE_NOTES='*TNS - Safety Dispatch*\n\nno response after 24 hours\n\nsolve\n\n'+KC+'586';
 
 /* Gate listeners first, so startup access never depends on later initialization */
 window.TNSOpenInline=openWorkspaceInline;
@@ -233,6 +234,7 @@ quickStack.innerHTML='<button type="button" id="btnNSL" class="btn">NSL</button>
  '<button type="button" id="btnResetAll" class="btn">Reset</button>'+
  '<button type="button" id="btnCopyDisconnect" class="btn">Copy Disconnection Notes</button>'+
  '<button type="button" id="btnCopyPending" class="btn">Copy Pending Notes</button>'+
+ '<button type="button" id="btnCopyNoResponse" class="btn">Copy No Response Macro</button>'+
  '<span id="notesStatus" class="st"></span>';
 form.appendChild(quickStack);
 
@@ -440,6 +442,7 @@ wGroups.forEach(function(group){
    state[key]=btn.getAttribute('data-val');
    if(key==='interpreter')el('interpreterPanel').classList.toggle('hidden',state.interpreter!=='Yes');
    if(key==='transfer'){el('safetyTierPanel').classList.toggle('hidden',state.transfer!=='Safety Tier');state.urgency=(state.transfer==='Safety Tier')?'Urgent':'Non-urgent';syncGroups();autoSuggestMacro()}
+   if(key==='safetyEsc'&&state.transfer==='Safety Tier'){state.urgency=(state.safetyEsc==='ESC')?'Urgent':'Non-urgent';syncGroups()}
    if(key==='caseType'){
     if(state.caseType==='Case'){
      state.auth='N/A';
@@ -488,6 +491,7 @@ el('btnMacroCopy').addEventListener('click',function(){
  copyText(m,'notesStatus','Macro');
 });
 el('btnCopyPending').addEventListener('click',function(){copyText(PENDING_NOTES,'notesStatus','Pending Notes')});
+el('btnCopyNoResponse').addEventListener('click',function(){copyText(NO_RESPONSE_NOTES,'notesStatus','No Response Macro')});
 el('btnCopyDisconnect').addEventListener('click',function(){copyText(DISCONNECT_NOTES,'notesStatus','Disconnection Notes')});
 el('btnCopyNotepad').addEventListener('click',function(){copyText(el('notepadArea').value,'notepadStatus','Notepad')});
 el('btnClearNotepad').addEventListener('click',function(){el('notepadArea').value=''});
