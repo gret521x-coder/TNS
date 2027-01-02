@@ -234,7 +234,8 @@ quickStack.innerHTML='<button type="button" id="btnNSL" class="btn">NSL</button>
  '<button type="button" id="btnResetAll" class="btn">Reset</button>'+
  '<button type="button" id="btnCopyDisconnect" class="btn">Copy Disconnection Notes</button>'+
  '<button type="button" id="btnCopyPending" class="btn">Copy Pending Notes</button>'+
- '<button type="button" id="btnCopyNoResponse" class="btn">Copy No Response Macro</button>'+
+ '<button type="button" id="btnCopyNoResponse" class="btn">Copy No Response Notes</button>'+
+ '<button type="button" id="btnCopyNoResponseSolve" class="btn">Copy No Response Solve Macro</button>'+
  '<span id="notesStatus" class="st"></span>';
 form.appendChild(quickStack);
 
@@ -335,7 +336,7 @@ function buildTransferBlock(s){
  if(t==='Safety Appeals')return 'Action Taken : Qualified for Safety Appeals\nDoes Qualify for Safety Escalation as per WF : '+KC+'387\n\nEscalated to: Safety Appeals\n\nWF Followed :\n'+KC+'387\n'+KC+'238';
  if(t==='Quality Appeals')return 'Action Taken : Qualified for Quality Appeals\nDoes NOT Qualify for Safety Escalation as per WF : '+KC+'387\n\nEscalated to: Escalate to Appeals Quality\n\nWF followed:\n'+KC+'352';
  if(t==='Duplicate')return '>Deleting my case as the User has an in queue case and is currently being assisted by an ambassador. Advise the User that will contact the case manager and will update the notes on his case.\n\n+Case duplicate link:\n+solve as duplicate:\n\nEscalated department: N/A\n\nWf used: https://confluence.airbnb.biz/display/LEN/Nova+Case+handbook';
- if(t==='Safety Tier'){var tierLabel=s.safetyTierNum+(s.safetyEsc==='ESC'?' ESC':'');return 'Does Qualify for Safety Escalation as per WF :\n'+KC+'352\n\nEscalated to: '+tierLabel+'\nWT to Safety T1(Y/N): '+s.wtSafety+'\n\nWF Followed :\n'+KC+'352'}
+ if(t==='Safety Tier'){var tierLabel=s.safetyTierNum+(s.safetyEsc==='ESC'?' ESC':'');return 'Does Qualify for Safety Escalation as per WF :\n'+KC+'352\n\nEscalated to: '+tierLabel+'\nWT to Safety T1(Y/N): '+s.wtSafety+(s.interpreter==='Yes'?'\n\nAdvise specialist will reach out\nUnable to WT due to interpreter':'')+'\n\nWF Followed :\n'+KC+'352'}
  return '';
 }
 
@@ -491,7 +492,9 @@ el('btnMacroCopy').addEventListener('click',function(){
  copyText(m,'notesStatus','Macro');
 });
 el('btnCopyPending').addEventListener('click',function(){copyText(PENDING_NOTES,'notesStatus','Pending Notes')});
-el('btnCopyNoResponse').addEventListener('click',function(){copyText(NO_RESPONSE_NOTES,'notesStatus','No Response Macro')});
+function buildNoResponseSolveMacro(){var rep=el('repName').value.trim();return 'Hi '+CUST+',\n\nAs stated in my earlier message, I will be closing this thread since I haven\'t heard from you at this time. Please contact us again if there is anything else you\u2019d like to share about the incident or if you have any questions.\n\nYou can re-open communication with us by replying to this thread or going to our website, clicking the Contact us button and following the prompts. This will ensure you get to the right team quickly.\n\nBest,'+(rep?'\n\n'+rep:'')}
+el('btnCopyNoResponseSolve').addEventListener('click',function(){copyText(buildNoResponseSolveMacro(),'notesStatus','No Response Solve Macro')});
+el('btnCopyNoResponse').addEventListener('click',function(){copyText(NO_RESPONSE_NOTES,'notesStatus','No Response Notes')});
 el('btnCopyDisconnect').addEventListener('click',function(){copyText(DISCONNECT_NOTES,'notesStatus','Disconnection Notes')});
 el('btnCopyNotepad').addEventListener('click',function(){copyText(el('notepadArea').value,'notepadStatus','Notepad')});
 el('btnClearNotepad').addEventListener('click',function(){el('notepadArea').value=''});
