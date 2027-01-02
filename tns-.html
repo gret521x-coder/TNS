@@ -469,8 +469,9 @@ el('wfModal').addEventListener('click',function(e){if(e.target===el('wfModal'))e
 
 el('btnCopyNotes').addEventListener('click',function(){copyText(buildCaseNotes(),'notesStatus','Case Notes')});
 el('btnNSL').addEventListener('click',function(){
- state.transfer='Safety Tier';state.safetyTierNum='Safety Tier 1';state.safetyEsc='Non-ESC';state.wtSafety='No';state.urgency='Non-urgent';
+ state.caseType='Case';state.auth='N/A';state.recording='No';state.interpreter='No';state.transfer='Safety Tier';state.safetyTierNum='Safety Tier 1';state.safetyEsc='Non-ESC';state.wtSafety='No';state.urgency='Non-urgent';
  el('safetyTierPanel').classList.toggle('hidden',state.transfer!=='Safety Tier');
+ el('interpreterPanel').classList.add('hidden');
  syncGroups();
  autoSuggestMacro();
  copyText(buildCaseNotes(),'notesStatus','NSL Case Notes');
